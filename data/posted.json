@@ -11495,6 +11495,38 @@
       "category": "psychology",
       "postedAt": "2026-11-28T04:02:38.479Z",
       "postId": "at://did:plc:fxfdorejxtqlwenkmfxkuqww/app.bsky.feed.post/3n3dszpmut625"
+    },
+    {
+      "platform": "threads",
+      "slug": "20261127-43039614",
+      "lang": "ja",
+      "category": "biology",
+      "postedAt": "2026-11-28T20:19:20.300Z",
+      "postId": "18141534091629330"
+    },
+    {
+      "platform": "facebook",
+      "slug": "20261125-senolytics-clinical-evidence",
+      "lang": "ja",
+      "category": "biology",
+      "postedAt": "2026-11-28T20:19:26.704Z",
+      "postId": "1103479166185406_122119098117321286"
+    },
+    {
+      "platform": "instagram",
+      "slug": "20261125-crispr-clinical-trials-evidence",
+      "lang": "ja",
+      "category": "biology",
+      "postedAt": "2026-11-28T20:19:37.166Z",
+      "postId": "18458612317126626"
+    },
+    {
+      "platform": "bluesky",
+      "slug": "20260828-41708595",
+      "lang": "ja",
+      "category": "biology",
+      "postedAt": "2026-11-28T20:19:39.879Z",
+      "postId": "at://did:plc:fxfdorejxtqlwenkmfxkuqww/app.bsky.feed.post/3n3fjmreuny2m"
     }
   ]
 }
