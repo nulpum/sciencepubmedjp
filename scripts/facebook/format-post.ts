@@ -1,63 +1,28 @@
-// Facebook Page 投稿のフォーマッタ
+// Facebook Page 投稿 の 本記事 fommater
 //
-// Threads と違い、文字数制限が実質ない (63,206 字) ので
-// 本文を Threads より長めに。link 引数を別途渡せるので、本文中に
-// サイト URL を埋めなくても OGP プレビューが自動で付く。
-//
-// 構造:
-//   1. fact (フック句込み)
-//   2. 本文要約 2-3 文
-//   3. 関連書籍 (#PR)
-//   4. 原典 PMID + URL
-//   5. ハッシュタグ
-//   (link は別途 API 引数で渡す → カードプレビュー)
+// 2026-11-29: scripts/lib/sns-common.ts に 共通 primitives を 集約 (3 本 統一)。
+// Facebook 固有: 文字数 制限 ほぼ 無し + link 引数 で カード プレビュー。
 
-import type { Category } from '../types.js';
 import type { ArticleMeta } from '../lib/select-article.js';
-import { buildHashtags } from '../lib/hashtags.js';
+import {
+  absUrl, excerptSentences, hashtagsForArticle, prBookLine, sourceLine,
+} from '../lib/sns-common.js';
 
-const SITE_URL = process.env.SITE_URL || 'https://sciencepubmed.net';
-
-function siteUrlFor(meta: ArticleMeta): string {
-  // SITE_URL の末尾スラッシュ揃え + UTM 付与 (GA4 で SNS 流入内訳が 把握できるように)
-  const base = SITE_URL.replace(/\/$/, '');
-  return `${base}/${meta.lang}/${meta.category}/${meta.slug}/?utm_source=facebook&utm_medium=social&utm_campaign=article_post`;
-}
-
-function pubmedUrl(pmid: string): string {
-  return `https://pubmed.ncbi.nlm.nih.gov/${pmid}/`;
-}
-
-// Facebook: 3-4 タグが無難 (多すぎるとリーチ落ちる)
-function categoryHashtags(category: Category, lang: 'ja' | 'en', hasAffiliate: boolean): string[] {
-  return buildHashtags({ lang, category, count: 4, includePR: hasAffiliate });
-}
-
-// 本文要約 (Markdown の最初の N 文)
-function excerpt(body: string, maxSentences: number): string {
-  const trimmed = body.trim().replace(/\*\*/g, '');
-  const sentences = trimmed.split(/(?<=[。\.\!\?])/).filter((s) => s.trim());
-  return sentences.slice(0, maxSentences).join('').trim();
-}
-
-export interface FacebookPost {
-  message: string;
-  link: string;
-}
+export interface FacebookPost { message: string; link: string; }
 
 export function formatFacebookPost(meta: ArticleMeta): FacebookPost {
-  const link = siteUrlFor(meta);
+  const link = absUrl(`/${meta.lang}/${meta.category}/${meta.slug}/`, 'facebook', 'article');
   const hasAff = !!meta.affiliateLinks && meta.affiliateLinks.length > 0;
-  const tags = categoryHashtags(meta.category, meta.lang, hasAff);
+  const tags = hashtagsForArticle({ platform: 'facebook', lang: meta.lang, category: meta.category, hasAffiliate: hasAff });
 
   const lines: string[] = [];
   lines.push(meta.fact);
   lines.push('');
-  lines.push(excerpt(meta.bodyExcerpt, 3));
+  lines.push(excerptSentences(meta.bodyExcerpt, 3));
 
   if (meta.affiliateLinks && meta.affiliateLinks.length > 0) {
     lines.push('');
-    lines.push(meta.lang === 'ja' ? '📖 関連書籍 (#PR)' : '📖 Related books (#PR)');
+    lines.push(prBookLine('facebook', meta.lang));
     for (const a of meta.affiliateLinks.slice(0, 2)) {
       lines.push(`▶ ${a.title}`);
       lines.push(`   ${a.url}`);
@@ -65,13 +30,9 @@ export function formatFacebookPost(meta: ArticleMeta): FacebookPost {
   }
 
   lines.push('');
-  lines.push(`📄 ${meta.lang === 'ja' ? '原典' : 'Source'}: PMID ${meta.pmid}`);
-  lines.push(pubmedUrl(meta.pmid));
+  lines.push(...sourceLine(meta.pmid, meta.lang, 'facebook'));
   lines.push('');
   lines.push(tags.join(' '));
 
-  return {
-    message: lines.join('\n').trim(),
-    link, // Facebook が auto-preview でカード化
-  };
+  return { message: lines.join('\n').trim(), link };
 }

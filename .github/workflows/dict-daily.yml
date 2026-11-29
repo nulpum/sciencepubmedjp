@@ -51,10 +51,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet data/dict/posted.json; then
-            echo "no changes"
+          # 2026-11-29: untracked file でも 確実に commit できる よう、 先に add してから staged diff で 判定。
+          # (旧 実装 は `git diff --quiet` が untracked を 無視 する ため 初回 commit が 永久に 発生 しなかった)
+          if [ ! -f data/dict/posted.json ]; then
+            echo "posted.json was not created (post 失敗 の 可能性) — skip"
+            exit 0
+          fi
+          git add data/dict/posted.json
+          if git diff --cached --quiet; then
+            echo "no changes to posted.json"
           else
-            git add data/dict/posted.json
             git commit -m "auto: dict SNS post record $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git pull --rebase origin main || true
             git push
           fi
