@@ -1,0 +1,91 @@
+---
+/**
+ * EvidenceComparisonTable.astro
+ *
+ * Evidence 系 記事 用 の ASP 比較表。 購買 直前 型 の コア。
+ * 各 行 は service name + 要点 2-3 + 単価 or 無料体験 + CTA link (sponsored)。
+ */
+export interface ComparisonRow {
+  name: string;
+  highlight: string;          // 一言 要点
+  bullets?: string[];         // 2-3 項 の 比較 要素
+  priceLabel?: string;        // 「 月 3,300 円 〜 」 等
+  href: string;               // sponsored link
+  ctaLabel?: string;          // 既定 「 公式 サイト へ 」
+  badge?: string;             // 「 当 サイト 推し 」 等 の バッジ
+  prNote?: string;            // 既定 「 #PR 」
+}
+export interface Props {
+  title?: string;             // 比較表 の タイトル
+  caption?: string;           // 補足 (「 2026-11 時点 」 等)
+  rows: ComparisonRow[];
+  variant: string;            // A/B 計測 用 の キー (記事 slug + section)
+}
+const { title = 'サービス 比較', caption, rows, variant } = Astro.props;
+---
+<section class="asp-compare" data-ad-variant={variant} data-ad-placement="comparison-table">
+  <h3 class="asp-compare__title">{title}</h3>
+  {caption && <p class="asp-compare__caption">{caption}</p>}
+  <div class="asp-compare__grid">
+    {rows.map((r, i) => (
+      <div class="asp-compare__row" data-ad-key={r.name}>
+        <div class="asp-compare__name">
+          {r.badge && <span class="asp-compare__badge">{r.badge}</span>}
+          <span class="asp-compare__name-text">{r.name}</span>
+        </div>
+        <p class="asp-compare__highlight">{r.highlight}</p>
+        {r.bullets && (
+          <ul class="asp-compare__bullets">
+            {r.bullets.map((b) => <li>{b}</li>)}
+          </ul>
+        )}
+        {r.priceLabel && <p class="asp-compare__price">{r.priceLabel}</p>}
+        <a
+          class="asp-compare__cta"
+          href={r.href}
+          rel="sponsored nofollow noopener"
+          target="_blank"
+        >
+          {r.ctaLabel ?? '公式 サイト へ'} →
+          <span class="asp-compare__pr">{r.prNote ?? '#PR'}</span>
+        </a>
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  .asp-compare { margin: 2rem 0; }
+  .asp-compare__title { font-size: 1.25rem; margin-bottom: 0.3rem; }
+  .asp-compare__caption { font-size: 0.85em; color: #666; margin: 0 0 1rem; }
+  .asp-compare__grid { display: grid; gap: 1rem; }
+  .asp-compare__row {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    background: #fff;
+  }
+  .asp-compare__name { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem; }
+  .asp-compare__badge {
+    background: #fff4d6; color: #a06500;
+    padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 700;
+  }
+  .asp-compare__name-text { font-weight: 700; font-size: 1.05em; }
+  .asp-compare__highlight { color: #333; margin: 0.3rem 0; }
+  .asp-compare__bullets { margin: 0.5rem 0; padding-left: 1.3rem; font-size: 0.9em; }
+  .asp-compare__bullets li { margin-bottom: 0.15rem; }
+  .asp-compare__price { font-weight: 600; color: #0a4; margin: 0.3rem 0 0.6rem; font-size: 0.95em; }
+  .asp-compare__cta {
+    display: inline-block; padding: 0.5rem 1rem; background: #0a4; color: #fff;
+    border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.95em;
+  }
+  .asp-compare__cta:hover { background: #087; }
+  .asp-compare__pr {
+    display: inline-block; margin-left: 0.5rem; font-size: 0.75em; opacity: 0.85; font-weight: 400;
+  }
+  @media (prefers-color-scheme: dark) {
+    .asp-compare__row { background: #1f1f1f; border-color: #444; }
+    .asp-compare__caption, .asp-compare__highlight { color: #ccc; }
+    .asp-compare__badge { background: #3a2f10; color: #ffcf6a; }
+  }
+</style>

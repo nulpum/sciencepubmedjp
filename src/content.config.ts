@@ -25,6 +25,25 @@ const articleSchema = z.object({
     augmented_at: z.string().optional(),
 });
 
+// Phase 3 (2026-11-29): Evidence 系 購買 直前 型 深掘り 用 schema。
+// 単一 PMID の 「 豆知識 」 型 とは 構造 が 違う ので 別 collection。
+// 複数 PMID 参照 、 比較表 metadata 、 利益 相反 開示 、 更新 履歴 を 持つ。
+const evidenceSchema = z.object({
+  lang: z.literal('ja'),
+  category: z.literal('evidence'),
+  title: z.string(),
+  hook: z.string(),                       // 検索結果 や SNS で 使う 1 行
+  description: z.string(),                // meta description
+  updated_at: z.string(),                 // ISO date (YYYY-MM-DD)
+  published_at: z.string(),               // ISO date
+  reviewed_by: z.string().optional(),     // 医学 的 監修 名義 (匿名可)
+  topics: z.array(z.string()),            // ['mental-health', 'graduate-school'] 等
+  references: z
+    .array(z.object({ pmid: z.string(), title: z.string(), year: z.number().int().optional() }))
+    .optional(),
+  noindex: z.boolean().optional(),        // 審査 中 は true で 守る
+});
+
 const ja_psychology = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/ja/psychology' }),
   schema: articleSchema,
@@ -41,10 +60,15 @@ const en_biology = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/en/biology' }),
   schema: articleSchema,
 });
+const ja_evidence = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/ja/evidence' }),
+  schema: evidenceSchema,
+});
 
 export const collections = {
   ja_psychology,
   ja_biology,
   en_psychology,
   en_biology,
+  ja_evidence,
 };

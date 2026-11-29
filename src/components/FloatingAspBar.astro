@@ -1,0 +1,158 @@
+---
+/**
+ * FloatingAspBar.astro
+ *
+ * スクロール 追従 で 画面 右下 に 1 本 career ASP を 表示。
+ * 最小化 ボタン 付き、 閉じると localStorage で 24h 覚える (スパム 防止)。
+ * mobile で は 下部 全幅 、 desktop で は 右下 の 小カード。
+ *
+ * 2026-11-29 導入: AdSense と 独立 で 即 ON 可。
+ */
+export interface Props {
+  /** 表示 する ASP の プリセット */
+  variant?: 'yumecareer' | 'prime-student' | 'kindle-unlimited';
+  /** 閉じる を 覚える 時間 (時間) */
+  dismissHours?: number;
+}
+const { variant = 'yumecareer', dismissHours = 24 } = Astro.props;
+
+interface AspItem { href: string; badge: string; title: string; cta: string; }
+const ASP_MAP: Record<string, AspItem> = {
+  yumecareer: {
+    href: '//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789847&pid=892757783',
+    badge: '🎯 20代 転職',
+    title: '大学院生 ・ 若手 研究者 向け 転職 サポート',
+    cta: '相談 する (#PR)',
+  },
+  'prime-student': {
+    href: 'https://www.amazon.co.jp/amazonprime/student?tag=sciencepubm06-22',
+    badge: '🎓 学生 限定',
+    title: 'Amazon Prime Student 6ヶ月 無料体験',
+    cta: '無料 で 試す (#PR)',
+  },
+  'kindle-unlimited': {
+    href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22',
+    badge: '📚 読み放題',
+    title: 'Kindle Unlimited 30日間 無料',
+    cta: '試す (#PR)',
+  },
+};
+const asp = ASP_MAP[variant];
+const storageKey = `pt_floating_asp_dismissed_${variant}`;
+---
+<aside
+  class="floating-asp"
+  data-ad-variant={`floating-${variant}`}
+  data-ad-key={variant}
+  data-ad-placement="floating"
+  data-storage-key={storageKey}
+  data-dismiss-hours={dismissHours}
+  hidden
+>
+  <a
+    class="floating-asp__link"
+    href={asp.href}
+    rel="sponsored nofollow noopener"
+    target="_blank"
+  >
+    <span class="floating-asp__badge">{asp.badge}</span>
+    <span class="floating-asp__title">{asp.title}</span>
+    <span class="floating-asp__cta">{asp.cta}</span>
+  </a>
+  <button class="floating-asp__close" type="button" aria-label="閉じる">×</button>
+</aside>
+
+<style>
+  .floating-asp {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 1000;
+    max-width: 320px;
+    background: rgba(255, 255, 255, 0.98);
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 12px 36px 12px 12px;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+  .floating-asp__link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+  }
+  .floating-asp__badge {
+    display: inline-block;
+    background: #f4f4f4;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+  .floating-asp__title {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .floating-asp__cta {
+    display: inline-block;
+    color: #0a4;
+    font-weight: 600;
+  }
+  .floating-asp__close {
+    position: absolute;
+    top: 4px;
+    right: 6px;
+    width: 24px;
+    height: 24px;
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    cursor: pointer;
+    color: #666;
+    line-height: 1;
+    padding: 0;
+  }
+  @media (max-width: 480px) {
+    .floating-asp {
+      left: 8px;
+      right: 8px;
+      bottom: 8px;
+      max-width: none;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    .floating-asp {
+      background: rgba(30, 30, 30, 0.98);
+      border-color: #444;
+      color: #eee;
+    }
+    .floating-asp__badge { background: #333; }
+    .floating-asp__close { color: #bbb; }
+  }
+</style>
+
+<script>
+  (() => {
+    const el = document.querySelector<HTMLElement>('.floating-asp');
+    if (!el) return;
+    const key = el.dataset.storageKey!;
+    const hours = Number(el.dataset.dismissHours || 24);
+    try {
+      const dismissedAt = Number(localStorage.getItem(key) || 0);
+      if (dismissedAt && Date.now() - dismissedAt < hours * 3600_000) return;
+    } catch { /* localStorage 無効 の 環境 */ }
+    // 1 秒 遅延 で 表示 (すぐ 出ると UX 悪い)
+    setTimeout(() => { el.hidden = false; }, 1000);
+
+    el.querySelector<HTMLButtonElement>('.floating-asp__close')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      el.hidden = true;
+      try { localStorage.setItem(key, String(Date.now())); } catch {}
+      if (typeof (window as any).gtag === 'function') {
+        (window as any).gtag('event', 'floating_asp_dismiss', { variant: el.dataset.adKey });
+      }
+    });
+  })();
+</script>

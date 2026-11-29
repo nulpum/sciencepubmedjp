@@ -244,6 +244,49 @@ const siteName = lang === 'ja' ? 'PubMed Trivia' : 'PubMed Trivia';
       })();
     </script>
 
+    {/* Global inline-ad click tracker (2026-11-29 追加, A/B 計測 基盤)
+        対象: remark-mid-article-ads.mjs が 挿入 する aside.inline-ad 配下 の a click
+              + FloatingAspBar / ReadingCompleteCta の sponsored link
+              + EvidenceComparisonTable の asp-compare__cta
+        イベント: inline_ad_click (variant / key / placement / platform を 付与) */}
+    <script is:inline>
+      (function () {
+        if (window.__inlineAdClickInit) return;
+        window.__inlineAdClickInit = true;
+        function wrapper(link) {
+          return link.closest('[data-ad-variant]');
+        }
+        function platformOf(href) {
+          if (!href) return 'unknown';
+          if (href.indexOf('valuecommerce') >= 0) return 'valuecommerce';
+          if (href.indexOf('a8.net') >= 0 || href.indexOf('a-8.net') >= 0) return 'a8';
+          if (href.indexOf('moshimo') >= 0) return 'moshimo';
+          if (href.indexOf('amazon.co.jp') >= 0 || href.indexOf('amazon.com') >= 0) return 'amazon';
+          if (href.indexOf('rakuten') >= 0) return 'rakuten';
+          if (href.indexOf('editage') >= 0) return 'editage';
+          return 'other';
+        }
+        document.addEventListener('click', function (ev) {
+          var link = ev.target && ev.target.closest ? ev.target.closest('a') : null;
+          if (!link) return;
+          var container = wrapper(link);
+          if (!container) return;
+          if (typeof gtag !== 'function') return;
+          var href = link.getAttribute('href') || '';
+          try {
+            gtag('event', 'inline_ad_click', {
+              variant: container.dataset.adVariant || '',
+              ad_key: container.dataset.adKey || link.closest('[data-ad-key]')?.dataset?.adKey || '',
+              placement: container.dataset.adPlacement || '',
+              platform: platformOf(href),
+              page_path: location.pathname,
+              transport_type: 'beacon',
+            });
+          } catch (e) {}
+        }, { capture: true, passive: true });
+      })();
+    </script>
+
         {/* Google Search Console 認証メタタグ (GA4 経由認証を使う場合は不要、
         HTML タグ認証なら content="..." の値を Search Console 側でコピペ確認用に埋める) */}
     {/* <meta name="google-site-verification" content="ここに認証文字列を入れる" /> */}

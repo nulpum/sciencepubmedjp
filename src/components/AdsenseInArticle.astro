@@ -1,0 +1,21 @@
+---
+/**
+ * AdSense In-article unit。 flag OFF の 間 は 何 も 描画 しない。
+ * remark-mid-article-ads.mjs の 位置 と 交互 配置 する の が 想定 (interleaveMultiplexInInline flag)。
+ */
+import { ADS_CONFIG } from '../config/ads';
+
+const enabled = ADS_CONFIG.enableAdsensePack && ADS_CONFIG.enableInArticle && ADS_CONFIG.slots.inArticle;
+const client = 'ca-pub-1702094040387118';
+---
+{enabled && (
+  <ins
+    class="adsbygoogle"
+    style="display:block; text-align:center;"
+    data-ad-layout="in-article"
+    data-ad-format="fluid"
+    data-ad-client={client}
+    data-ad-slot={ADS_CONFIG.slots.inArticle}
+  ></ins>
+  <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+)}

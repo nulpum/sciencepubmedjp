@@ -1,0 +1,64 @@
+---
+export const prerender = true;
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const posts = (await getCollection('ja_evidence'))
+  .filter((p) => !p.data.noindex)
+  .sort((a, b) => Date.parse(b.data.updated_at) - Date.parse(a.data.updated_at));
+---
+<BaseLayout
+  lang="ja"
+  title="Evidence — 購買 直前 型 深掘り (PubMed 根拠 付き)"
+  description="大学院生 の メンタル 、 AGA 治療 、 英文 校正 など 、 お金 と 感情 が 絡む テーマ を PubMed 論文 の 根拠 付き で 比較 ・ 解説。"
+  noindex={true}
+>
+  <main class="evidence-index">
+    <header>
+      <nav class="evidence-index__breadcrumb" aria-label="パンくず">
+        <a href="/ja/">ホーム</a> {' › '} <span>Evidence</span>
+      </nav>
+      <h1>Evidence</h1>
+      <p class="evidence-index__lead">
+        お金 や 感情 が 絡む テーマ を 、 PubMed 論文 を 根拠 に 比較 ・ 解説 する シリーズ。
+        医療 ・ 法律 ・ 金融 の 個別 判断 は 専門家 に 相談 して ください。
+      </p>
+    </header>
+
+    {posts.length === 0 ? (
+      <p>準備 中 です。</p>
+    ) : (
+      <ul class="evidence-index__list">
+        {posts.map((p) => (
+          <li>
+            <a href={`/ja/evidence/${p.id}/`}>
+              <h2>{p.data.title}</h2>
+              <p>{p.data.hook}</p>
+              <small>更新: {p.data.updated_at}</small>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </main>
+</BaseLayout>
+
+<style>
+  .evidence-index { max-width: 800px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  .evidence-index__breadcrumb { font-size: 0.85em; color: #666; margin-bottom: 0.5rem; }
+  .evidence-index__lead { color: #444; }
+  .evidence-index__list { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1rem; }
+  .evidence-index__list a {
+    display: block; padding: 1rem 1.25rem;
+    border: 1px solid #e0e0e0; border-radius: 8px; text-decoration: none; color: inherit;
+  }
+  .evidence-index__list a:hover { border-color: #4a7c9e; }
+  .evidence-index__list h2 { margin: 0 0 0.3rem; font-size: 1.15rem; }
+  .evidence-index__list p { margin: 0 0 0.3rem; color: #555; font-size: 0.95em; }
+  .evidence-index__list small { color: #888; font-size: 0.8em; }
+  @media (prefers-color-scheme: dark) {
+    .evidence-index__lead { color: #ccc; }
+    .evidence-index__list a { background: #1f1f1f; border-color: #444; }
+    .evidence-index__list p { color: #bbb; }
+  }
+</style>

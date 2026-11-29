@@ -1,0 +1,117 @@
+---
+/**
+ * ReadingCompleteCta.astro
+ *
+ * 記事 末尾 の sentinel に 到達 したら 1 回 だけ フェード 出現 する sticky CTA。
+ * 「読了 = 興味 が ある」 の 証左 なので CVR が 跳ねる 位置。
+ *
+ * mobile で は 下部 全幅 の バー 、 desktop で は 右下 の カード。
+ *
+ * 2026-11-29 導入: AdSense と 独立。
+ */
+export interface Props {
+  /** 誘導 先 URL (sponsored) */
+  href: string;
+  /** 短い 見出し */
+  title: string;
+  /** ボタン label */
+  cta: string;
+  /** PR ラベル (省略 時 "#PR") */
+  prLabel?: string;
+}
+const { href, title, cta, prLabel = '#PR' } = Astro.props;
+---
+<div
+  class="reading-cta-sentinel"
+  aria-hidden="true"
+  data-ad-variant="reading-complete"
+  data-ad-placement="reading-complete"
+></div>
+<aside class="reading-cta" hidden>
+  <a class="reading-cta__link" href={href} rel="sponsored nofollow noopener" target="_blank">
+    <span class="reading-cta__label">{prLabel}</span>
+    <span class="reading-cta__title">{title}</span>
+    <span class="reading-cta__cta">{cta} →</span>
+  </a>
+  <button class="reading-cta__close" type="button" aria-label="閉じる">×</button>
+</aside>
+
+<style>
+  .reading-cta-sentinel { height: 1px; }
+  .reading-cta {
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    z-index: 999;
+    max-width: 560px;
+    margin: 0 auto;
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    padding: 12px 40px 12px 14px;
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 240ms ease, transform 240ms ease;
+  }
+  .reading-cta[data-visible="true"] { opacity: 1; transform: translateY(0); }
+  .reading-cta__link { display: block; text-decoration: none; color: inherit; }
+  .reading-cta__label {
+    display: inline-block;
+    background: #eee;
+    color: #555;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+  .reading-cta__title { display: block; font-weight: 700; font-size: 14px; margin-bottom: 2px; }
+  .reading-cta__cta { display: inline-block; color: #0a4; font-weight: 700; font-size: 13px; }
+  .reading-cta__close {
+    position: absolute; top: 6px; right: 8px; width: 24px; height: 24px;
+    border: none; background: transparent; font-size: 18px; cursor: pointer; color: #666; padding: 0;
+  }
+  @media (prefers-color-scheme: dark) {
+    .reading-cta { background: #1f1f1f; border-color: #444; color: #eee; }
+    .reading-cta__label { background: #333; color: #ccc; }
+    .reading-cta__close { color: #bbb; }
+  }
+</style>
+
+<script>
+  (() => {
+    const sentinel = document.querySelector<HTMLElement>('.reading-cta-sentinel');
+    const cta = document.querySelector<HTMLElement>('.reading-cta');
+    if (!sentinel || !cta) return;
+
+    // 一度 閉じた セッション 中 は 再 表示 しない
+    const SESSION_KEY = 'pt_reading_cta_dismissed';
+    try {
+      if (sessionStorage.getItem(SESSION_KEY) === '1') return;
+    } catch {}
+
+    const show = () => {
+      cta.hidden = false;
+      requestAnimationFrame(() => cta.dataset.visible = 'true');
+      if (typeof (window as any).gtag === 'function') {
+        (window as any).gtag('event', 'reading_cta_impression', {});
+      }
+    };
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) { show(); io.disconnect(); break; }
+      }
+    });
+    io.observe(sentinel);
+
+    cta.querySelector<HTMLButtonElement>('.reading-cta__close')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      cta.hidden = true;
+      try { sessionStorage.setItem(SESSION_KEY, '1'); } catch {}
+      if (typeof (window as any).gtag === 'function') {
+        (window as any).gtag('event', 'reading_cta_dismiss', {});
+      }
+    });
+  })();
+</script>

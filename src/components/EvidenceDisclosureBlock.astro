@@ -1,0 +1,77 @@
+---
+/**
+ * EvidenceDisclosureBlock.astro
+ *
+ * Evidence 系 記事 の 冒頭 と 末尾 に 置く 「 著者 ・ 更新日 ・ 利益 相反 開示 」。
+ * AdSense 品質 審査 ・ YMYL 対応 ・ 読者 の 信頼 の 3 役。
+ */
+export interface Props {
+  updatedAt: string;             // ISO date (例: '2026-11-29')
+  reviewedBy?: string;           // 医学 的 な チェック が 入って いる 場合 の 名義 (匿名可)
+  references?: { pmid: string; title: string; year?: number }[];
+  showFull?: boolean;            // true: 詳細 、 false: 簡易
+}
+const { updatedAt, reviewedBy, references = [], showFull = true } = Astro.props;
+---
+<section class="evidence-disclosure" aria-label="情報源 と 開示">
+  <dl>
+    <dt>最終 更新</dt>
+    <dd>{updatedAt}</dd>
+    {reviewedBy && <>
+      <dt>監修</dt>
+      <dd>{reviewedBy}</dd>
+    </>}
+    <dt>編集 方針</dt>
+    <dd>
+      本記事 は PubMed に 登録 された 査読 済み 論文 を 主 情報源 と し、
+      可能 な 限り 一次 文献 の PMID を 明示 して います。
+      医療 ・ 法律 ・ 金融 の 個別 判断 は 専門家 に 相談 して ください。
+    </dd>
+    <dt>利益 相反 の 開示</dt>
+    <dd>
+      本記事 は アフィリエイト リンク (A8.net / バリュ コマース / Amazon アソシエイト 等) を
+      含みます。 リンク 経由 の 購入 ・ 契約 で 運営 に 紹介料 が 支払われる 場合 が あります。
+      紹介 サービス の 選定 は 編集 判断 で 行って おり 、 紹介料 の 多寡 で 推奨 順 を 変える こと は ありません。
+    </dd>
+  </dl>
+  {showFull && references.length > 0 && (
+    <details class="evidence-disclosure__refs">
+      <summary>参照 文献 ({references.length} 件)</summary>
+      <ol>
+        {references.map((r) => (
+          <li>
+            <a href={`https://pubmed.ncbi.nlm.nih.gov/${r.pmid}/`} target="_blank" rel="noopener">
+              PMID {r.pmid}
+            </a>
+            {' — '}
+            {r.title}
+            {r.year && ` (${r.year})`}
+          </li>
+        ))}
+      </ol>
+    </details>
+  )}
+</section>
+
+<style>
+  .evidence-disclosure {
+    margin: 2rem 0;
+    padding: 1rem 1.25rem;
+    background: #f8f9fb;
+    border-left: 3px solid #4a7c9e;
+    border-radius: 4px;
+    font-size: 0.9em;
+    line-height: 1.6;
+  }
+  .evidence-disclosure dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 0.3em 1em; }
+  .evidence-disclosure dt { font-weight: 700; color: #4a7c9e; }
+  .evidence-disclosure dd { margin: 0; }
+  .evidence-disclosure__refs { margin-top: 1rem; }
+  .evidence-disclosure__refs summary { cursor: pointer; font-weight: 600; }
+  .evidence-disclosure__refs ol { margin: 0.5rem 0 0; padding-left: 1.5rem; }
+  .evidence-disclosure__refs li { margin-bottom: 0.3rem; }
+  @media (prefers-color-scheme: dark) {
+    .evidence-disclosure { background: #1a1f24; border-left-color: #7fb3d5; color: #ddd; }
+    .evidence-disclosure dt { color: #7fb3d5; }
+  }
+</style>

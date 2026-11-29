@@ -1,0 +1,20 @@
+---
+/**
+ * AdSense Multiplex (関連 記事 風 unit)。
+ * flag OFF の 間 は 何 も 描画 しない。 通過 後 に ads.ts の enableAdsensePack + slots.multiplex を 設定。
+ */
+import { ADS_CONFIG } from '../config/ads';
+
+const enabled = ADS_CONFIG.enableAdsensePack && ADS_CONFIG.enableMultiplex && ADS_CONFIG.slots.multiplex;
+const client = 'ca-pub-1702094040387118';
+---
+{enabled && (
+  <ins
+    class="adsbygoogle"
+    style="display:block"
+    data-ad-format="autorelaxed"
+    data-ad-client={client}
+    data-ad-slot={ADS_CONFIG.slots.multiplex}
+  ></ins>
+  <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+)}

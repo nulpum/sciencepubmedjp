@@ -21,6 +21,9 @@ const INSERT_AT_H2_INDEXES = [2, 4, 6]; // 2本目 / 4本目 / 6本目 の H2 �
 function detectLang(filePath) {
   if (!filePath) return null;
   const norm = filePath.replace(/\\/g, '/');
+  // evidence 系 は EvidenceComparisonTable で 既に 比較 表 広告 を 多数 持つ ため
+  // inline-ad を 二重 で 入れない (ad 密度 の 過剰 防止 + AdSense 品質 審査 対策)。
+  if (norm.includes('/src/content/ja/evidence/')) return null;
   if (norm.includes('/src/content/ja/')) return 'ja';
   return null;
 }
@@ -140,14 +143,25 @@ export function remarkMidArticleAds() {
       });
     }
 
-    // 後ろ から 挿入 (index ズレ防止)
+    // 後ろ から 挿入 (index ズレ防止) + A/B 計測 用 data-ad-* 属性 を 注入
+    // variant key は 「 slug hash で 選んだ order index ( 0-9 ) 」 、
+    // placement は 「 inline-h2-<記事内 位置> 」 、
+    // key は ad.ADS の key (yahoo / prime_student / ...)。
+    const variantIdNum = hashStr(slug) % 10;
+    const variantId = `inline-order-${variantIdNum}`;
     for (let i = insertAt.length - 1; i >= 0; i--) {
       const { childIdx, adKey } = insertAt[i];
       const ad = ADS[adKey];
       if (!ad) continue;
+      const slotNo = INSERT_AT_H2_INDEXES[i]; // 2 / 4 / 6
+      // aside の 開始 タグ に data-ad-* を 注入 (元 の class 等 は 維持)
+      const injected = ad.html.replace(
+        /^<aside\s+class=/,
+        `<aside data-ad-variant="${variantId}" data-ad-key="${adKey}" data-ad-placement="inline-h2-${slotNo}" class=`,
+      );
       tree.children.splice(childIdx, 0, {
         type: 'html',
-        value: '\n' + ad.html + '\n',
+        value: '\n' + injected + '\n',
       });
     }
   };
