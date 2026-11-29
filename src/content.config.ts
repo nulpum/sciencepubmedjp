@@ -28,6 +28,24 @@ const articleSchema = z.object({
 // Phase 3 (2026-11-29): Evidence 系 購買 直前 型 深掘り 用 schema。
 // 単一 PMID の 「 豆知識 」 型 とは 構造 が 違う ので 別 collection。
 // 複数 PMID 参照 、 比較表 metadata 、 利益 相反 開示 、 更新 履歴 を 持つ。
+// 2026-11-29 Part 2: 本文 末尾 に 挿入 する ASP 比較表 を frontmatter で 定義。
+// 複数 表 が 必要 な とき は 配列 化 で 拡張 予定。
+const comparisonRowSchema = z.object({
+  name: z.string(),
+  highlight: z.string(),
+  bullets: z.array(z.string()).optional(),
+  priceLabel: z.string().optional(),
+  href: z.string().url(),
+  ctaLabel: z.string().optional(),
+  badge: z.string().optional(),
+  prNote: z.string().optional(),
+});
+const comparisonSchema = z.object({
+  title: z.string().optional(),
+  caption: z.string().optional(),
+  rows: z.array(comparisonRowSchema),
+});
+
 const evidenceSchema = z.object({
   lang: z.literal('ja'),
   category: z.literal('evidence'),
@@ -41,6 +59,7 @@ const evidenceSchema = z.object({
   references: z
     .array(z.object({ pmid: z.string(), title: z.string(), year: z.number().int().optional() }))
     .optional(),
+  comparison: comparisonSchema.optional(),  // 本文 末尾 に 自動 描画 する 比較表
   noindex: z.boolean().optional(),        // 審査 中 は true で 守る
 });
 
