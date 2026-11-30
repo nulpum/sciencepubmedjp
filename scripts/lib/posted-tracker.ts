@@ -27,7 +27,7 @@ export interface PostedRecord {
   platform: Platform;
   slug: string;
   lang: 'ja' | 'en';
-  category: 'psychology' | 'biology';
+  category: 'psychology' | 'biology' | 'relationship';
   postedAt: string;
   postId?: string;
 }
