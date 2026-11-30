@@ -16,12 +16,13 @@ const posts = (await getCollection('ja_diet'))
   <main class="diet-index">
     <header>
       <nav class="diet-index__breadcrumb" aria-label="パンくず">
-        <a href="/ja/">ホーム</a> {' › '} <span>ダイエット 科学</span>
+        <a href="/ja/">ホーム</a> {' › '} <a href="/ja/biology/">生物学</a> {' › '} <span>断食・GLP-1 ハブ</span>
       </nav>
-      <h1>ダイエット 科学</h1>
+      <h1>ダイエット 科学 <span class="diet-index__badge">テーマ別 ハブ</span></h1>
       <p class="diet-index__lead">
         断食 ・ タンパク質 ・ 肥満 薬 ・ 腸 内 細菌 ・ 代謝 など 、
         ダイエット の 「 気 に なる こと 」 を PubMed の RCT と メタ 解析 で 淡々 と 読み 直す シリーズ。
+        生物学 カテゴリ の 下 の テーマ別 ハブ と して 位置 付けて います。
         ジム 入会 や 流行 ダイエット は 推して いません 。 科学 的 に 効くと 分かって いる 介入 だけ を 整理 し ます。
         記事 中 の アフィリエイト リンク を 含み ます。
       </p>
@@ -49,6 +50,7 @@ const posts = (await getCollection('ja_diet'))
   .diet-index { max-width: 800px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
   .diet-index__breadcrumb { font-size: 0.85em; color: #666; margin-bottom: 0.5rem; }
   .diet-index__lead { color: #444; }
+  .diet-index__badge { display: inline-block; font-size: 0.55em; padding: 3px 10px; background: #fb923c; color: white; border-radius: 999px; vertical-align: middle; margin-left: 8px; font-weight: 700; letter-spacing: 0.04em; }
   .diet-index__list { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1rem; }
   .diet-index__list a {
     display: block; padding: 1rem 1.25rem;

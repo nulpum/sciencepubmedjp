@@ -85,7 +85,7 @@ export const prerender = true;
   <section class="section">
     <div class="section__head">
       <h2>📚 テーマ別ハブ</h2>
-      <p>関心の高いテーマごとに、主要記事と編集的解説をまとめました。 2026-11 に 恋愛 科学 ・ ダイエット 科学 の 2 カテゴリ を 追加。</p>
+      <p>特定 テーマ (愛着・恋愛、 断食・GLP-1、 ADHD、 睡眠…) の 切り口 で 、 心理学 ・ 生物学 の 記事 を 横断 し て 集 約。 1 つ の 記事 が 複数 ハブ に 現 れる こと も あります。</p>
     </div>
     <ul class="hub-tile-grid">
       <li><a href="/ja/hub/adhd/" class="hub-tile"><span class="hub-tile__emoji">🧠</span><span class="hub-tile__label">ADHD</span></a></li>
@@ -106,22 +106,15 @@ export const prerender = true;
     </div>
     <div class="cat-grid">
       <a href="/ja/psychology/" class="cat-card cat-card--psy">
-        <h3>心理学 <span class="cat-card__count">{visiblePsy.length} 本</span></h3>
-        <p>認知・行動・感情・発達・臨床心理・神経科学</p>
+        <h3>心理学 <span class="cat-card__count">{visiblePsy.length + visibleRel.length} 本</span></h3>
+        <p>認知・行動・感情・発達・臨床心理・神経科学 (愛着・恋愛ハブを含む)</p>
       </a>
       <a href="/ja/biology/" class="cat-card cat-card--bio">
-        <h3>生物学 <span class="cat-card__count">{visibleBio.length} 本</span></h3>
-        <p>細胞・遺伝子・進化・微生物・生理学・生態学</p>
-      </a>
-      <a href="/ja/relationship/" class="cat-card cat-card--rel">
-        <h3>恋愛 科学 <span class="cat-card__count">{visibleRel.length} 本</span></h3>
-        <p>結婚・マッチングアプリ・愛着スタイル・36の質問</p>
-      </a>
-      <a href="/ja/diet/" class="cat-card cat-card--diet">
-        <h3>ダイエット 科学 <span class="cat-card__count">{visibleDiet.length} 本</span></h3>
-        <p>間欠的断食・プロテイン・GLP-1 (semaglutide)</p>
+        <h3>生物学 <span class="cat-card__count">{visibleBio.length + visibleDiet.length} 本</span></h3>
+        <p>細胞・遺伝子・進化・微生物・生理学・生態学 (断食・GLP-1ハブを含む)</p>
       </a>
     </div>
+    <p class="cat-note">※ カテゴリ は 学問 領域 (PubMed の MeSH 第 1 階層 相当) の 2 本 柱。 愛着・恋愛 や 断食・GLP-1 は その 下 に 位置 する <strong>テーマ別 ハブ</strong> と して 上 の セクション から 入れます。</p>
   </section>
 
   {/* Recent articles */}
@@ -210,9 +203,10 @@ export const prerender = true;
     .hub-tile--diet { background: linear-gradient(180deg, #fff 0%, #ffedd5 100%); border-color: #fb923c; }
 
     /* ---- Category card ---- */
-    .cat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-    @media (min-width: 720px) { .cat-grid { grid-template-columns: repeat(4, 1fr); } }
-    @media (max-width: 420px) { .cat-grid { grid-template-columns: 1fr; } }
+    .cat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 480px) { .cat-grid { grid-template-columns: 1fr; } }
+    .cat-note { font-size: 0.78rem; color: var(--muted); margin: 12px 4px 0; line-height: 1.75; }
+    .cat-note strong { color: var(--navy); }
     .cat-card { display: block; padding: 18px 20px; border-radius: 10px; text-decoration: none; color: var(--navy); transition: transform 0.15s, box-shadow 0.15s; border: 1px solid transparent; }
     .cat-card:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,0.08); }
     .cat-card--psy { background: linear-gradient(180deg, #ede9fe 0%, #ddd6fe 100%); border-color: #a78bfa; }

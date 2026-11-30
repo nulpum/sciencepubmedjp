@@ -16,12 +16,13 @@ const posts = (await getCollection('ja_relationship'))
   <main class="relationship-index">
     <header>
       <nav class="relationship-index__breadcrumb" aria-label="パンくず">
-        <a href="/ja/">ホーム</a> {' › '} <span>恋愛 科学</span>
+        <a href="/ja/">ホーム</a> {' › '} <a href="/ja/psychology/">心理学</a> {' › '} <span>愛着・恋愛 ハブ</span>
       </nav>
-      <h1>恋愛 科学</h1>
+      <h1>恋愛 科学 <span class="relationship-index__badge">テーマ別 ハブ</span></h1>
       <p class="relationship-index__lead">
         結婚 ・ マッチング アプリ ・ 愛着 ・ 恋 の 脳 など 、
         「 恋愛 の 気 に なる こと 」 を PubMed 論文 を 引いて 淡々 と 解説 する シリーズ。
+        心理学 カテゴリ の 下 の テーマ別 ハブ と して 位置 付けて います。
         記事 中 の アフィリエイト リンク を 含み ます。
       </p>
     </header>
@@ -48,6 +49,7 @@ const posts = (await getCollection('ja_relationship'))
   .relationship-index { max-width: 800px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
   .relationship-index__breadcrumb { font-size: 0.85em; color: #666; margin-bottom: 0.5rem; }
   .relationship-index__lead { color: #444; }
+  .relationship-index__badge { display: inline-block; font-size: 0.55em; padding: 3px 10px; background: #f472b6; color: white; border-radius: 999px; vertical-align: middle; margin-left: 8px; font-weight: 700; letter-spacing: 0.04em; }
   .relationship-index__list { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1rem; }
   .relationship-index__list a {
     display: block; padding: 1rem 1.25rem;
