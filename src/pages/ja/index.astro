@@ -4,11 +4,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const psy = await getCollection('ja_psychology');
 const bio = await getCollection('ja_biology');
+const rel = await getCollection('ja_relationship');
+const diet = await getCollection('ja_diet');
 const all = [...psy, ...bio];
 // 2026-11-17: AdSense 対策、可視本数 (noindex 除外)
 const visiblePsy = psy.filter((p) => !p.data.noindex);
 const visibleBio = bio.filter((p) => !p.data.noindex);
-const totalCount = visiblePsy.length + visibleBio.length;
+const visibleRel = rel.filter((p) => !p.data.noindex);
+const visibleDiet = diet.filter((p) => !p.data.noindex);
+const totalCount = visiblePsy.length + visibleBio.length + visibleRel.length + visibleDiet.length;
 
 // Featured deep-dive slugs (最重要記事、手動キュレーション)
 const featuredSlugs = [
@@ -107,6 +111,14 @@ export const prerender = true;
         <h3>生物学 <span class="cat-card__count">{visibleBio.length} 本</span></h3>
         <p>細胞・遺伝子・進化・微生物・生理学・生態学</p>
       </a>
+      <a href="/ja/relationship/" class="cat-card cat-card--rel">
+        <h3>恋愛 科学 <span class="cat-card__count">{visibleRel.length} 本</span></h3>
+        <p>結婚・マッチングアプリ・愛着スタイル・36の質問</p>
+      </a>
+      <a href="/ja/diet/" class="cat-card cat-card--diet">
+        <h3>ダイエット 科学 <span class="cat-card__count">{visibleDiet.length} 本</span></h3>
+        <p>間欠的断食・プロテイン・GLP-1 (semaglutide)</p>
+      </a>
     </div>
   </section>
 
@@ -194,12 +206,15 @@ export const prerender = true;
     .hub-tile--more { background: #f7f9fc; }
 
     /* ---- Category card ---- */
-    .cat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    @media (max-width: 480px) { .cat-grid { grid-template-columns: 1fr; } }
+    .cat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (min-width: 720px) { .cat-grid { grid-template-columns: repeat(4, 1fr); } }
+    @media (max-width: 420px) { .cat-grid { grid-template-columns: 1fr; } }
     .cat-card { display: block; padding: 18px 20px; border-radius: 10px; text-decoration: none; color: var(--navy); transition: transform 0.15s, box-shadow 0.15s; border: 1px solid transparent; }
     .cat-card:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,0.08); }
     .cat-card--psy { background: linear-gradient(180deg, #ede9fe 0%, #ddd6fe 100%); border-color: #a78bfa; }
     .cat-card--bio { background: linear-gradient(180deg, #d1fae5 0%, #a7f3d0 100%); border-color: #34d399; }
+    .cat-card--rel { background: linear-gradient(180deg, #fce7f3 0%, #fbcfe8 100%); border-color: #f472b6; }
+    .cat-card--diet { background: linear-gradient(180deg, #ffedd5 0%, #fed7aa 100%); border-color: #fb923c; }
     .cat-card h3 { font-size: 1.15rem; margin: 0 0 6px; color: var(--navy); }
     .cat-card__count { font-size: 0.8rem; color: var(--muted); font-weight: 500; }
     .cat-card p { margin: 0; font-size: 0.86rem; color: #4a5568; line-height: 1.5; }
