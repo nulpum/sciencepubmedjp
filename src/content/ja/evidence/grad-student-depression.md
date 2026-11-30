@@ -60,7 +60,6 @@ comparison:
         - 高 単価 (20,000 円 / 月 〜 、 プラン に よる)
       priceLabel: 月額 20,000 円 〜
       href: 'https://posiwill.jp/career/'
-noindex: true
 ---
 
 深夜 に 「 博士 休学 」 「 研究 鬱 」 で 検索 した 、 その 画面 の 前 の あなた へ 。
