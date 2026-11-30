@@ -1,0 +1,70 @@
+---
+export const prerender = true;
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const posts = (await getCollection('ja_astrophysics'))
+  .filter((p) => !p.data.noindex)
+  .sort((a, b) => Date.parse(b.data.updated_at) - Date.parse(a.data.updated_at));
+---
+<BaseLayout
+  lang="ja"
+  title="宇宙 物理 — arXiv / NASA ADS で 読む JWST ・ ブラック ホール ・ 重力波"
+  description="系外 惑星 (JWST) ・ ブラック ホール 初撮影 (EHT) ・ 重力 波 検出 (LIGO) など 、 宇宙 物理 の 大発見 を arXiv ・ NASA ADS の 一次 論文 から 日本語 で 読む シリーズ。"
+  noindex={false}
+>
+  <main class="astro-index">
+    <header>
+      <nav class="astro-index__breadcrumb" aria-label="パンくず">
+        <a href="/ja/">ホーム</a> {' › '} <span>宇宙 物理</span>
+      </nav>
+      <h1>宇宙 物理 <span class="astro-index__badge">arXiv / NASA ADS 準拠</span></h1>
+      <p class="astro-index__lead">
+        系外 惑星 (JWST) ・ ブラック ホール 初撮影 (EHT) ・ 重力 波 検出 (LIGO) など 、
+        宇宙 物理 の 大発見 を 一次 論文 (arXiv ・ NASA ADS 掲載) から 日本語 で 淡々 と 読み 解く シリーズ。
+        医学 ・ 生命 科学 中心 の サイト 本体 とは 引用 DB が 異なり 、 本 カテゴリ の み arXiv ID と DOI を 併記 して います
+        (<a href="/ja/editorial-policy/">編集方針</a> も ご覧 ください)。
+        記事 中 の アフィリエイト リンク を 含み ます。
+      </p>
+    </header>
+
+    {posts.length === 0 ? (
+      <p>準備 中 です。</p>
+    ) : (
+      <ul class="astro-index__list">
+        {posts.map((p) => (
+          <li>
+            <a href={`/ja/astrophysics/${p.id}/`}>
+              <h2>{p.data.title}</h2>
+              <p>{p.data.hook}</p>
+              <small>更新: {p.data.updated_at}</small>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </main>
+</BaseLayout>
+
+<style>
+  .astro-index { max-width: 800px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  .astro-index__breadcrumb { font-size: 0.85em; color: #666; margin-bottom: 0.5rem; }
+  .astro-index__lead { color: #444; }
+  .astro-index__badge { display: inline-block; font-size: 0.55em; padding: 3px 10px; background: #6366f1; color: white; border-radius: 999px; vertical-align: middle; margin-left: 8px; font-weight: 700; letter-spacing: 0.04em; }
+  .astro-index__list { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1rem; }
+  .astro-index__list a {
+    display: block; padding: 1rem 1.25rem;
+    border: 1px solid #e0e0e0; border-radius: 8px; text-decoration: none; color: inherit;
+  }
+  .astro-index__list a:hover { border-color: #6366f1; }
+  .astro-index__list h2 { margin: 0 0 0.3rem; font-size: 1.15rem; }
+  .astro-index__list p { margin: 0 0 0.3rem; color: #555; font-size: 0.95em; }
+  .astro-index__list small { color: #888; font-size: 0.8em; }
+  @media (prefers-color-scheme: dark) {
+    .astro-index__breadcrumb { color: #aaa; }
+    .astro-index__lead { color: #ccc; }
+    .astro-index__list a { border-color: #333; }
+    .astro-index__list p { color: #bbb; }
+    .astro-index__list small { color: #888; }
+  }
+</style>

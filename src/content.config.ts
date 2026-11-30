@@ -102,6 +102,32 @@ const relationshipSchema = z.object({
   noindex: z.boolean().optional(),
 });
 
+// 2026-12-01: 宇宙 物理 category — PubMed 枠 外 (arXiv / NASA ADS 準拠)。
+// references は pmid ではなく arxiv_id / doi / title / year 。
+// 読者 層 = 大学生 ・ 研究者 ・ 科学 好き 一般 、 Kindle 宇宙 本 / 望遠 鏡 / プラネタリウム サブスク を 想定。
+const astrophysicsReferenceSchema = z.object({
+  arxiv_id: z.string().optional(),       // 例: '1602.03837' (重力 波)
+  doi: z.string().optional(),            // 例: '10.1103/PhysRevLett.116.061102'
+  title: z.string(),
+  journal: z.string().optional(),
+  year: z.number().int().optional(),
+  url: z.string().url().optional(),      // arxiv.org または 出版社 ページ
+});
+const astrophysicsSchema = z.object({
+  lang: z.literal('ja'),
+  category: z.literal('astrophysics'),
+  title: z.string(),
+  hook: z.string(),
+  description: z.string(),
+  updated_at: z.string(),
+  published_at: z.string(),
+  reviewed_by: z.string().optional(),
+  topics: z.array(z.string()),            // ['exoplanet', 'black-hole', 'gravitational-wave', 'cosmology'] 等
+  references: z.array(astrophysicsReferenceSchema).optional(),
+  comparison: comparisonSchema.optional(),
+  noindex: z.boolean().optional(),
+});
+
 const ja_psychology = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/ja/psychology' }),
   schema: articleSchema,
@@ -130,6 +156,10 @@ const ja_diet = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/ja/diet' }),
   schema: dietSchema,
 });
+const ja_astrophysics = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/ja/astrophysics' }),
+  schema: astrophysicsSchema,
+});
 
 export const collections = {
   ja_psychology,
@@ -139,4 +169,5 @@ export const collections = {
   ja_evidence,
   ja_relationship,
   ja_diet,
+  ja_astrophysics,
 };
