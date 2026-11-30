@@ -85,14 +85,16 @@ export const prerender = true;
   <section class="section">
     <div class="section__head">
       <h2>📚 テーマ別ハブ</h2>
-      <p>関心の高いテーマごとに、主要記事と編集的解説をまとめました。</p>
+      <p>関心の高いテーマごとに、主要記事と編集的解説をまとめました。 2026-11 に 恋愛 科学 ・ ダイエット 科学 の 2 カテゴリ を 追加。</p>
     </div>
     <ul class="hub-tile-grid">
       <li><a href="/ja/hub/adhd/" class="hub-tile"><span class="hub-tile__emoji">🧠</span><span class="hub-tile__label">ADHD</span></a></li>
       <li><a href="/ja/hub/gut-microbiome/" class="hub-tile"><span class="hub-tile__emoji">🦠</span><span class="hub-tile__label">腸内フローラ</span></a></li>
       <li><a href="/ja/hub/sleep/" class="hub-tile"><span class="hub-tile__emoji">😴</span><span class="hub-tile__label">睡眠</span></a></li>
-      <li><a href="/ja/hub/exercise/" class="hub-tile"><span class="hub-tile__emoji">🏃</span><span class="hub-tile__label">運動</span></a></li>
       <li><a href="/ja/hub/cbt/" class="hub-tile"><span class="hub-tile__emoji">🧘</span><span class="hub-tile__label">CBT</span></a></li>
+      <li><a href="/ja/relationship/" class="hub-tile hub-tile--rel"><span class="hub-tile__emoji">💞</span><span class="hub-tile__label">愛着・恋愛</span></a></li>
+      <li><a href="/ja/diet/" class="hub-tile hub-tile--diet"><span class="hub-tile__emoji">🥗</span><span class="hub-tile__label">断食・GLP-1</span></a></li>
+      <li><a href="/ja/hub/exercise/" class="hub-tile"><span class="hub-tile__emoji">🏃</span><span class="hub-tile__label">運動</span></a></li>
       <li><a href="/ja/hub/" class="hub-tile hub-tile--more"><span class="hub-tile__emoji">→</span><span class="hub-tile__label">全ハブ</span></a></li>
     </ul>
   </section>
@@ -204,6 +206,8 @@ export const prerender = true;
     .hub-tile__emoji { font-size: 1.8rem; margin-bottom: 6px; }
     .hub-tile__label { font-size: 0.82rem; font-weight: 600; }
     .hub-tile--more { background: #f7f9fc; }
+    .hub-tile--rel { background: linear-gradient(180deg, #fff 0%, #fce7f3 100%); border-color: #f472b6; }
+    .hub-tile--diet { background: linear-gradient(180deg, #fff 0%, #ffedd5 100%); border-color: #fb923c; }
 
     /* ---- Category card ---- */
     .cat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
