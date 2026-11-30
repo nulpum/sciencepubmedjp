@@ -1,0 +1,66 @@
+---
+export const prerender = true;
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const posts = (await getCollection('ja_diet'))
+  .filter((p) => !p.data.noindex)
+  .sort((a, b) => Date.parse(b.data.updated_at) - Date.parse(a.data.updated_at));
+---
+<BaseLayout
+  lang="ja"
+  title="ダイエット 科学 — PubMed 論文 で 読む 断食 ・ プロテイン ・ GLP-1"
+  description="間欠 的 断食 、 タンパク質 摂取 量 、 GLP-1 作動薬 など 、 「 ダイエット の 気 に なる こと 」 を PubMed の RCT と メタ 解析 で 整理 する シリーズ。"
+  noindex={false}
+>
+  <main class="diet-index">
+    <header>
+      <nav class="diet-index__breadcrumb" aria-label="パンくず">
+        <a href="/ja/">ホーム</a> {' › '} <span>ダイエット 科学</span>
+      </nav>
+      <h1>ダイエット 科学</h1>
+      <p class="diet-index__lead">
+        断食 ・ タンパク質 ・ 肥満 薬 ・ 腸 内 細菌 ・ 代謝 など 、
+        ダイエット の 「 気 に なる こと 」 を PubMed の RCT と メタ 解析 で 淡々 と 読み 直す シリーズ。
+        ジム 入会 や 流行 ダイエット は 推して いません 。 科学 的 に 効くと 分かって いる 介入 だけ を 整理 し ます。
+        記事 中 の アフィリエイト リンク を 含み ます。
+      </p>
+    </header>
+
+    {posts.length === 0 ? (
+      <p>準備 中 です。</p>
+    ) : (
+      <ul class="diet-index__list">
+        {posts.map((p) => (
+          <li>
+            <a href={`/ja/diet/${p.id}/`}>
+              <h2>{p.data.title}</h2>
+              <p>{p.data.hook}</p>
+              <small>更新: {p.data.updated_at}</small>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </main>
+</BaseLayout>
+
+<style>
+  .diet-index { max-width: 800px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  .diet-index__breadcrumb { font-size: 0.85em; color: #666; margin-bottom: 0.5rem; }
+  .diet-index__lead { color: #444; }
+  .diet-index__list { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1rem; }
+  .diet-index__list a {
+    display: block; padding: 1rem 1.25rem;
+    border: 1px solid #e0e0e0; border-radius: 8px; text-decoration: none; color: inherit;
+  }
+  .diet-index__list a:hover { border-color: #4a7c9e; }
+  .diet-index__list h2 { margin: 0 0 0.3rem; font-size: 1.15rem; }
+  .diet-index__list p { margin: 0 0 0.3rem; color: #555; font-size: 0.95em; }
+  .diet-index__list small { color: #888; font-size: 0.8em; }
+  @media (prefers-color-scheme: dark) {
+    .diet-index__lead { color: #ccc; }
+    .diet-index__list a { background: #1f1f1f; border-color: #444; }
+    .diet-index__list p { color: #bbb; }
+  }
+</style>
