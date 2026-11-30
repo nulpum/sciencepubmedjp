@@ -15,6 +15,20 @@ references:
   - pmid: '9272288'
     title: 'The Experimental Generation of Interpersonal Closeness: A Procedure and Some Preliminary Findings'
     year: 1997
+comparison:
+  title: 深い 対話 の あと に ― 関連 サービス
+  caption: 本記事 は アフィリエイト リンク を 含み ます。
+  rows:
+    - name: Photojoy
+      highlight: プロ カメラマン の 出張 撮影 。 36 問 で 深く 話した 相手 と の 時間 を 「 1 枚 」 で 残す 選択 肢。
+      bullets:
+        - 全国 の プロ カメラマン が 出張 対応
+        - 短時間 プラン から 選べる
+        - カップル / 友人 / 家族 で 利用 可
+      priceLabel: 短時間 プラン 〜
+      href: 'https://px.a8.net/svt/ejp?a8mat=4BGXIO+FHAIA+4HMW+5YJRM'
+      ctaLabel: Photojoy を 見る
+      prNote: PR
 ---
 
 「 36 の 質問 で 他人 と 恋 に 落ちる 」 と いう 話 を 聞いた こと は ある だろうか 。 2015 年 に ニューヨーク ・ タイムズ の エッセイ ( Mandy Len Catron ) で 大 バズ し 、 以来 デート の 文脈 で 定期 的 に 擦られる 定番 ネタ 。

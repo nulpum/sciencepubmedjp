@@ -54,6 +54,36 @@ comparison:
       priceLabel: 月額 12,000 円 前後
       href: 'https://www.pairs-engage.jp/'
       badge: 本気 の 婚活
+    - name: IBJ Matching (PARTY☆PARTY)
+      highlight: 婚活 老舗 IBJ グループ の マッチング 。 パーティー + アプリ で 真剣 層 中心。
+      bullets:
+        - IBJ グループ 運営 、 累計 会員 の 母数 大
+        - 婚活 パーティー と アプリ を 併設
+        - 独身 証明 ・ 本人 確認 の 審査 制
+      priceLabel: 月額 3,980 円 〜
+      href: 'https://px.a8.net/svt/ejp?a8mat=4BGXIO+BB99U+FOG+3HQJ8Y'
+      ctaLabel: 公式 サイト へ
+      prNote: PR
+    - name: ウェルスマ
+      highlight: オンライン 完結 型 の 結婚 相談 所 。 最短 ルート で 「 私 らしい 結婚 」 を 掲げる。
+      bullets:
+        - 全 工程 オンライン で 完結
+        - 月額 制 で 従来 の 結婚 相談 所 より 低 価格 帯
+        - カウンセラー 支援 付 き
+      priceLabel: 月額 制
+      href: 'https://af.moshimo.com/af/c/click?a_id=5934967&p_id=3750&pc_id=9201&pl_id=52328'
+      ctaLabel: 公式 サイト へ
+      prNote: PR
+    - name: Hanayume (ハナユメ)
+      highlight: 結婚 式 探し の 定番 。 ブライダル フェア 予約 で 式場 を 比較。
+      bullets:
+        - 式場 探し + 無料 相談 の 窓口
+        - ブライダル フェア 予約 で 式場 見学
+        - 結婚 決定 後 の 層 向け
+      priceLabel: 相談 無料
+      href: 'https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789847&pid=892762538'
+      ctaLabel: 公式 サイト へ
+      prNote: PR
 ---
 
 深夜 に 「 結婚 する と 寿命 が 伸びる 」 と か 「 独身 は 短命 」 と か を 検索 した 、 その 画面 の 前 の あなた へ 。
