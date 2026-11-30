@@ -1,0 +1,175 @@
+---
+export const prerender = true;
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import EvidenceDisclosureBlock from '../../../components/EvidenceDisclosureBlock.astro';
+import ReadingCompleteCta from '../../../components/ReadingCompleteCta.astro';
+import FloatingAspBar from '../../../components/FloatingAspBar.astro';
+import AdsenseMultiplex from '../../../components/AdsenseMultiplex.astro';
+import EvidenceComparisonTable from '../../../components/EvidenceComparisonTable.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('ja_relationship');
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content, headings } = await render(post);
+
+const indexable = !post.data.noindex;
+const ogImage = '/promo/lab-promo.png';
+
+// Reading-complete CTA は 記事 の topic から 1 本 選ぶ
+function pickReadingCta(topics: string[]): { href: string; title: string; cta: string } {
+  // 恋愛 系: 婚活 アプリ or カウンセリング を 誘導 (公式 直リンク 、 A8 契約 後 差し替え)
+  if (topics.includes('marriage') || topics.includes('dating-app')) {
+    return {
+      href: 'https://www.pairs.lv/',
+      title: '読み 終えた ところ で 、 婚活 アプリ の 比較 を 1 分 で チェック',
+      cta: 'Pairs ( ペアーズ ) を 見る',
+    };
+  }
+  if (topics.includes('attachment') || topics.includes('breakup')) {
+    return {
+      href: 'https://cotree.jp/',
+      title: '自分 の 愛着 傾向 が 気 に なる なら 、 一 度 カウンセリング を 試す',
+      cta: 'cotree を 見る',
+    };
+  }
+  if (topics.includes('mental-health')) {
+    return {
+      href: '//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789847&pid=892757783',
+      title: '読んで もらえて 嬉しい です。 疲れ すぎる 前 に 、 相談 先 の 一覧 を 見ても いい かも',
+      cta: '相談 窓口 の 一覧 を 見る',
+    };
+  }
+  if (topics.includes('aga') || topics.includes('aesthetic')) {
+    return {
+      href: 'https://px.a8.net/svt/ejp?a8mat=4BGTLQ+N7XDE+1WP2+69WPU',
+      title: '比較 を 読み終えた ところ で 、 無料 カウンセリング の 流れ も 見て おく',
+      cta: '無料 カウンセリング の 比較 へ',
+    };
+  }
+  if (topics.includes('academic-publishing')) {
+    return {
+      href: 'https://www.editage.jp/',
+      title: '投稿 直前 なら 、 英文 校正 サービス の 見積もり を 先 に 取って おく',
+      cta: '見積もり を 依頼 する',
+    };
+  }
+  // 既定: Prime Student
+  return {
+    href: 'https://www.amazon.co.jp/amazonprime/student?tag=sciencepubm06-22',
+    title: '関連 書籍 を 探す なら Prime Student 6ヶ月 無料体験',
+    cta: '試す',
+  };
+}
+const readingCta = pickReadingCta(post.data.topics ?? []);
+
+// Floating ASP variant も topics で 選ぶ
+function pickFloatingVariant(topics: string[]): 'yumecareer' | 'prime-student' | 'kindle-unlimited' {
+  if (topics.includes('mental-health') || topics.includes('career')) return 'yumecareer';
+  if (topics.includes('academic-publishing')) return 'kindle-unlimited';
+  // 恋愛 系 は 書籍 誘導 に 寄せる (将来 婚活 アプリ variant 追加 予定)
+  if (topics.includes('marriage') || topics.includes('attachment') || topics.includes('dating-app')) {
+    return 'kindle-unlimited';
+  }
+  return 'prime-student';
+}
+const floatingVariant = pickFloatingVariant(post.data.topics ?? []);
+---
+<BaseLayout
+  lang="ja"
+  title={post.data.title}
+  description={post.data.description}
+  ogImage={ogImage}
+  noindex={!indexable}
+>
+  <article class="evidence-article">
+    <header class="evidence-article__header">
+      <nav aria-label="パンくず" class="evidence-article__breadcrumb">
+        <a href="/ja/">ホーム</a> {' › '}
+        <a href="/ja/relationship/">恋愛 科学</a> {' › '}
+        <span>{post.data.title}</span>
+      </nav>
+      <h1>{post.data.title}</h1>
+      <p class="evidence-article__hook">{post.data.hook}</p>
+    </header>
+
+    <EvidenceDisclosureBlock
+      updatedAt={post.data.updated_at}
+      reviewedBy={post.data.reviewed_by}
+      showFull={false}
+    />
+
+    {headings.length > 0 && (
+      <nav class="evidence-article__toc" aria-label="目次">
+        <h2>目次</h2>
+        <ol>
+          {headings.filter((h) => h.depth === 2).map((h) => (
+            <li><a href={`#${h.slug}`}>{h.text}</a></li>
+          ))}
+        </ol>
+      </nav>
+    )}
+
+    <div class="evidence-article__body">
+      <Content />
+    </div>
+
+    {post.data.comparison && (
+      <EvidenceComparisonTable
+        title={post.data.comparison.title ?? 'サービス 比較'}
+        caption={post.data.comparison.caption}
+        rows={post.data.comparison.rows}
+        variant={`relationship-${post.id}-comparison`}
+      />
+    )}
+
+    <ReadingCompleteCta href={readingCta.href} title={readingCta.title} cta={readingCta.cta} />
+
+    <EvidenceDisclosureBlock
+      updatedAt={post.data.updated_at}
+      reviewedBy={post.data.reviewed_by}
+      references={post.data.references}
+      showFull={true}
+    />
+
+    <AdsenseMultiplex />
+  </article>
+
+  <FloatingAspBar variant={floatingVariant} />
+</BaseLayout>
+
+<style>
+  .evidence-article {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 1rem 1.25rem 4rem;
+    line-height: 1.75;
+  }
+  .evidence-article__breadcrumb { font-size: 0.85em; color: #666; margin-bottom: 0.5rem; }
+  .evidence-article__breadcrumb a { color: #4a7c9e; }
+  .evidence-article__header h1 { font-size: 1.75rem; line-height: 1.4; margin: 0.3rem 0 0.5rem; }
+  .evidence-article__hook { color: #333; font-size: 1.05em; }
+  .evidence-article__toc {
+    margin: 2rem 0;
+    padding: 1rem 1.25rem;
+    background: #fafafa;
+    border-radius: 6px;
+    font-size: 0.95em;
+  }
+  .evidence-article__toc h2 { font-size: 1rem; margin: 0 0 0.5rem; color: #666; }
+  .evidence-article__toc ol { margin: 0; padding-left: 1.5rem; }
+  .evidence-article__body { margin-top: 2rem; }
+  .evidence-article__body :global(h2) {
+    border-bottom: 2px solid #4a7c9e;
+    padding-bottom: 0.3rem;
+    margin-top: 2.5rem;
+  }
+  .evidence-article__body :global(h3) { margin-top: 1.5rem; color: #4a7c9e; }
+  @media (prefers-color-scheme: dark) {
+    .evidence-article__hook { color: #ccc; }
+    .evidence-article__toc { background: #1a1f24; }
+    .evidence-article__body :global(h3) { color: #7fb3d5; }
+  }
+</style>

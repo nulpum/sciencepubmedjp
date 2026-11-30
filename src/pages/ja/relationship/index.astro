@@ -1,0 +1,65 @@
+---
+export const prerender = true;
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const posts = (await getCollection('ja_relationship'))
+  .filter((p) => !p.data.noindex)
+  .sort((a, b) => Date.parse(b.data.updated_at) - Date.parse(a.data.updated_at));
+---
+<BaseLayout
+  lang="ja"
+  title="恋愛 科学 — PubMed 論文 で 読む 恋愛 ・ 結婚 ・ 愛着"
+  description="結婚 ・ マッチング アプリ ・ 愛着 スタイル ・ 恋 の 脳 など 、 恋愛 の 「 科学 的 な 実際 」 を PubMed 論文 を 引いて 淡々 と 解説。"
+  noindex={false}
+>
+  <main class="relationship-index">
+    <header>
+      <nav class="relationship-index__breadcrumb" aria-label="パンくず">
+        <a href="/ja/">ホーム</a> {' › '} <span>恋愛 科学</span>
+      </nav>
+      <h1>恋愛 科学</h1>
+      <p class="relationship-index__lead">
+        結婚 ・ マッチング アプリ ・ 愛着 ・ 恋 の 脳 など 、
+        「 恋愛 の 気 に なる こと 」 を PubMed 論文 を 引いて 淡々 と 解説 する シリーズ。
+        記事 中 の アフィリエイト リンク を 含み ます。
+      </p>
+    </header>
+
+    {posts.length === 0 ? (
+      <p>準備 中 です。</p>
+    ) : (
+      <ul class="relationship-index__list">
+        {posts.map((p) => (
+          <li>
+            <a href={`/ja/relationship/${p.id}/`}>
+              <h2>{p.data.title}</h2>
+              <p>{p.data.hook}</p>
+              <small>更新: {p.data.updated_at}</small>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </main>
+</BaseLayout>
+
+<style>
+  .relationship-index { max-width: 800px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  .relationship-index__breadcrumb { font-size: 0.85em; color: #666; margin-bottom: 0.5rem; }
+  .relationship-index__lead { color: #444; }
+  .relationship-index__list { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1rem; }
+  .relationship-index__list a {
+    display: block; padding: 1rem 1.25rem;
+    border: 1px solid #e0e0e0; border-radius: 8px; text-decoration: none; color: inherit;
+  }
+  .relationship-index__list a:hover { border-color: #4a7c9e; }
+  .relationship-index__list h2 { margin: 0 0 0.3rem; font-size: 1.15rem; }
+  .relationship-index__list p { margin: 0 0 0.3rem; color: #555; font-size: 0.95em; }
+  .relationship-index__list small { color: #888; font-size: 0.8em; }
+  @media (prefers-color-scheme: dark) {
+    .relationship-index__lead { color: #ccc; }
+    .relationship-index__list a { background: #1f1f1f; border-color: #444; }
+    .relationship-index__list p { color: #bbb; }
+  }
+</style>

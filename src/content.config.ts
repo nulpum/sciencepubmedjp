@@ -63,6 +63,25 @@ const evidenceSchema = z.object({
   noindex: z.boolean().optional(),        // 審査 中 は true で 守る
 });
 
+// 2026-11-30: 恋愛 科学 category — evidence schema を 流用 (比較 表 と 文献 参照 を 持つ)。
+// 読者 層 = 大学生 ・ 若手 社会 人 、 婚活 アプリ / カウンセリング / 書籍 の アフィ を 想定。
+const relationshipSchema = z.object({
+  lang: z.literal('ja'),
+  category: z.literal('relationship'),
+  title: z.string(),
+  hook: z.string(),
+  description: z.string(),
+  updated_at: z.string(),
+  published_at: z.string(),
+  reviewed_by: z.string().optional(),
+  topics: z.array(z.string()),            // ['marriage', 'attachment', 'dating-app'] 等
+  references: z
+    .array(z.object({ pmid: z.string(), title: z.string(), year: z.number().int().optional() }))
+    .optional(),
+  comparison: comparisonSchema.optional(),
+  noindex: z.boolean().optional(),
+});
+
 const ja_psychology = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/ja/psychology' }),
   schema: articleSchema,
@@ -83,6 +102,10 @@ const ja_evidence = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/ja/evidence' }),
   schema: evidenceSchema,
 });
+const ja_relationship = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/ja/relationship' }),
+  schema: relationshipSchema,
+});
 
 export const collections = {
   ja_psychology,
@@ -90,4 +113,5 @@ export const collections = {
   en_psychology,
   en_biology,
   ja_evidence,
+  ja_relationship,
 };
