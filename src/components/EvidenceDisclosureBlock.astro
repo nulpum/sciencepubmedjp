@@ -10,8 +10,9 @@ export interface Props {
   reviewedBy?: string;           // 医学 的 な チェック が 入って いる 場合 の 名義 (匿名可)
   references?: { pmid: string; title: string; year?: number }[];
   showFull?: boolean;            // true: 詳細 、 false: 簡易
+  sourceDb?: 'pubmed' | 'arxiv'; // 2026-12-01: 宇宙 物理 カテゴリ は arxiv 。 default pubmed
 }
-const { updatedAt, reviewedBy, references = [], showFull = true } = Astro.props;
+const { updatedAt, reviewedBy, references = [], showFull = true, sourceDb = 'pubmed' } = Astro.props;
 ---
 <section class="evidence-disclosure" aria-label="情報源 と 開示">
   <dl>
@@ -23,9 +24,21 @@ const { updatedAt, reviewedBy, references = [], showFull = true } = Astro.props;
     </>}
     <dt>編集 方針</dt>
     <dd>
-      本記事 は PubMed に 登録 された 査読 済み 論文 を 主 情報源 と し、
-      可能 な 限り 一次 文献 の PMID を 明示 して います。
-      医療 ・ 法律 ・ 金融 の 個別 判断 は 専門家 に 相談 して ください。
+      {sourceDb === 'arxiv' ? (
+        <>
+          本記事 は <a href="https://arxiv.org/" rel="noopener" target="_blank">arXiv</a>
+          ・ NASA ADS 掲載 の 一次 論文 を 主 情報源 と し 、
+          arXiv ID と DOI を 明示 して います。 宇宙 物理 カテゴリ は PubMed 枠 外 の ため 、
+          本 ブロック の 引用 DB が 医学 ・ 生命 科学 カテゴリ と 異なる 点 に ご 注意 ください。
+          詳細 は <a href="/ja/editorial-policy/">編集方針</a> を ご覧 ください。
+        </>
+      ) : (
+        <>
+          本記事 は PubMed に 登録 された 査読 済み 論文 を 主 情報源 と し、
+          可能 な 限り 一次 文献 の PMID を 明示 して います。
+          医療 ・ 法律 ・ 金融 の 個別 判断 は 専門家 に 相談 して ください。
+        </>
+      )}
     </dd>
     <dt>利益 相反 の 開示</dt>
     <dd>

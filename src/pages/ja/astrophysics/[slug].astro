@@ -85,6 +85,7 @@ const floatingVariant = pickFloatingVariant(post.data.topics ?? []);
       updatedAt={post.data.updated_at}
       reviewedBy={post.data.reviewed_by}
       showFull={false}
+      sourceDb="arxiv"
     />
 
     {headings.length > 0 && (
@@ -117,6 +118,7 @@ const floatingVariant = pickFloatingVariant(post.data.topics ?? []);
       updatedAt={post.data.updated_at}
       reviewedBy={post.data.reviewed_by}
       showFull={true}
+      sourceDb="arxiv"
     />
 
     <AdsenseMultiplex />
