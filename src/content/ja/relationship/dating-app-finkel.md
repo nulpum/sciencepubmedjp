@@ -55,16 +55,6 @@ comparison:
       priceLabel: 月額 12,000 円 前後
       href: 'https://www.pairs-engage.jp/'
       badge: 本気 の 婚活
-    - name: マリッシュ (marrish)
-      highlight: 「 いいね 婚 」 ブランド 、 30-40 代 中心 で 再婚 ・ シングル 親 に 寛容。
-      bullets:
-        - 30-40 代 の 真剣 層 が 中心
-        - 再婚 ・ シングル マザー / ファーザー に 寛容 な 設計
-        - 月額 3,400 円 前後 (男性)
-      priceLabel: 月額 3,400 円 前後
-      href: 'https://px.a8.net/svt/ejp?a8mat=4BGXIO+EAFAQ+3N2M+67C4I'
-      ctaLabel: 公式 サイト へ
-      prNote: PR
     - name: パーソナル 婚活 naco-do (ナコード)
       highlight: アプリ の 延長 で 相談 員 が 付く オンライン 結婚 相談 所 。 アプリ と 相談 所 の 中間。
       bullets:
