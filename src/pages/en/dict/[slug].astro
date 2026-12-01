@@ -76,8 +76,8 @@ const related = allEntries
 
 const labUrl = `/en/lab/?q=${encodeURIComponent(entry.en)}`;
 const pubmedStr = entry.pubmedCount.toLocaleString();
-const title = `What is ${entry.en}? Definition, Usage & ${pubmedStr} PubMed Studies | ${entry.ja} 日英辞書`;
-const description = `${entry.en} (${entry.ja}) explained — plain-English definition, how researchers use it in PubMed papers, synonyms, and yearly trends from ${pubmedStr} studies. Free bilingual reference.`;
+const title = `${entry.en}: plain-English definition + 2026 PubMed evidence`;
+const description = `${entry.en} explained in plain English — what it means, how researchers actually use it in PubMed papers, and what ${pubmedStr}+ studies say in 2026. Written for students and researchers (EN / JP bilingual).`;
 const pageUrl = `https://sciencepubmed.net/en/dict/${entry.slug}/`;
 
 const definedTermLd = {
