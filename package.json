@@ -20,6 +20,7 @@
     "post:facebook": "tsx scripts/facebook/run-post.ts",
     "post:instagram": "tsx scripts/instagram/run-post.ts",
     "post:relationship": "tsx scripts/relationship/post-sns.ts",
+    "post:biology-dec01": "tsx scripts/biology-dec01/post-sns.ts",
     "post:bluesky": "tsx scripts/bluesky/run-post.ts",
     "verify:auth": "tsx scripts/verify-social-auth.ts",
     "notify:x": "tsx scripts/x/run-notify.ts",
