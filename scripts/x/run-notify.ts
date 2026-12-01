@@ -157,7 +157,7 @@ async function main(): Promise<void> {
     counterpartWeight = xWeight(counterpartText);
     Logger.info(`X 用テキスト (${otherLang}, ツリー返信用): ${counterpartWeight} weighted chars`);
   } else {
-    Logger.warn(`反対言語版 (${otherLang}) の記事ファイルが見つからない → ツリー返信なし`);
+    Logger.warn(`対になる ${otherLang.toUpperCase()} 版 (${article.slug}) が未生成 → ツリー返信テンプレは省略 (エラーではありません)`);
   }
 
   const subject = `[PubMed Trivia] 手動投稿テンプレ: ${article.title.slice(0, 30)}`;
@@ -211,7 +211,8 @@ async function main(): Promise<void> {
     );
   } else {
     bodyLines.push(
-      '⚠️ 反対言語版が未生成のためツリー返信テンプレなし',
+      `ℹ️ 対になる ${otherLang.toUpperCase()} 版 (slug: ${article.slug}) が未生成のため、ツリー返信テンプレは省略します。`,
+      'これはエラーではなく、片言語のみで公開した記事の通常挙動です。必要なら対言語版を追加後に再送してください。',
       '',
     );
   }
