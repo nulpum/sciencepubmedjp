@@ -19,7 +19,7 @@ on:
   # 11-25 「記事 増やす」方針 に 転換: 週 2 (月・木 06:37 JST) で 再開。
   # AdSense 通過後 に 日次 (月 60本) へ 再拡大 検討。
   schedule:
-    - cron: '37 21 * * 1,4'   # 月・木 06:37 JST (UTC 21:37 日・水)
+    - cron: '37 21 * * 0,3'   # 月・木 06:37 JST (UTC 21:37 日・水) ※ 2026-12-01 fix: 旧 設定 '1,4' は UTC 月・木 = JST 火・金 で ズレて いた
   workflow_dispatch:
 
 permissions:
