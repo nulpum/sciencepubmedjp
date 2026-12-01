@@ -55,6 +55,16 @@ comparison:
       priceLabel: 月額 12,000 円 前後
       href: 'https://www.pairs-engage.jp/'
       badge: 本気 の 婚活
+    - name: 彩華 (さいか) AI プロフィール 写真
+      highlight: Finkel 論文 の 「プロフィール で 判定 される」 構造 を 逆手 に 取る 。 AI 生成 で 30 枚、 ¥2,980 〜。
+      bullets:
+        - AI 生成 で 一眼レフ 撮影 風 の 写真 30 枚
+        - 撮影 時間 不要 、 スマホ 写真 を アップロード するだけ
+        - ¥2,980 〜 (税込) 、 月額 ではなく 1 回 購入
+      priceLabel: ¥2,980 〜 (税込)
+      href: 'https://af.moshimo.com/af/c/click?a_id=5934960&p_id=7803&pc_id=22627&pl_id=97157'
+      ctaLabel: 公式 サイト へ
+      prNote: PR
     - name: パーソナル 婚活 naco-do (ナコード)
       highlight: アプリ の 延長 で 相談 員 が 付く オンライン 結婚 相談 所 。 アプリ と 相談 所 の 中間。
       bullets:
