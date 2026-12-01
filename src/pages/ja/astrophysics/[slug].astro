@@ -33,10 +33,24 @@ function pickReadingCta(topics: string[]): { href: string; title: string; cta: s
       cta: 'Kindle Unlimited を 試す',
     };
   }
-  if (topics.includes('gravitational-wave')) {
+  if (topics.includes('gravitational-wave') || topics.includes('neutron-star') || topics.includes('kilonova')) {
     return {
       href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22',
-      title: '重力波 と LIGO の 歩み を まとめて 読む なら 、 Kindle Unlimited の 一般 向け 物理 本 が 近道',
+      title: '重力波 ・ 中性子 星 合体 の 歩み を まとめて 読む なら 、 Kindle Unlimited の 一般 向け 物理 本 が 近道',
+      cta: 'Kindle Unlimited を 試す',
+    };
+  }
+  if (topics.includes('neutrino') || topics.includes('cosmic-ray')) {
+    return {
+      href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22',
+      title: 'ニュートリノ 天文学 と 宇宙線 の 全体 像 を 掴む なら 、 Kindle Unlimited の 一般 向け 素粒子 本 が 近道',
+      cta: 'Kindle Unlimited を 試す',
+    };
+  }
+  if (topics.includes('dark-matter') || topics.includes('wimp')) {
+    return {
+      href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22',
+      title: '暗黒 物質 の 探索 20 年 を 追う なら 、 Kindle Unlimited の 宇宙論 本 が 近道',
       cta: 'Kindle Unlimited を 試す',
     };
   }
@@ -56,7 +70,12 @@ function pickReadingCta(topics: string[]): { href: string; title: string; cta: s
 const readingCta = pickReadingCta(post.data.topics ?? []);
 
 function pickFloatingVariant(topics: string[]): 'yumecareer' | 'prime-student' | 'kindle-unlimited' {
-  if (topics.includes('exoplanet') || topics.includes('black-hole') || topics.includes('gravitational-wave') || topics.includes('cosmology')) {
+  if (
+    topics.includes('exoplanet') || topics.includes('black-hole') || topics.includes('gravitational-wave') ||
+    topics.includes('cosmology') || topics.includes('neutrino') || topics.includes('cosmic-ray') ||
+    topics.includes('dark-matter') || topics.includes('wimp') || topics.includes('neutron-star') ||
+    topics.includes('kilonova') || topics.includes('multi-messenger')
+  ) {
     return 'kindle-unlimited';
   }
   return 'prime-student';
