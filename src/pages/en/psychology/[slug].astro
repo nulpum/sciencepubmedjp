@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ArticleHubLink from '../../../components/ArticleHubLink.astro';
 import AffiliateButtons from '../../../components/AffiliateButtons.astro';
+import GumroadPicks from '../../../components/GumroadPicks.astro';
 import StickyMobileCta from '../../../components/StickyMobileCta.astro';
 import AdUnit from '../../../components/AdUnit.astro';
 import ShareX from '../../../components/ShareX.astro';
@@ -259,6 +260,9 @@ export const prerender = true;
     {post.data.affiliate_links && post.data.affiliate_links.length > 0 && (
       <AffiliateButtons links={post.data.affiliate_links} variant="bottom" lang="en" />
     )}
+
+    {/* 学生・研究者向けの道具 (Gumroad アフィリエイト、EN のみ、2026-12-02) */}
+    <GumroadPicks slug={post.id} />
   </article>
 
   {/* C: モバイル画面下部の sticky CTA */}

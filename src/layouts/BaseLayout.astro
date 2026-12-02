@@ -212,6 +212,31 @@ const siteName = lang === 'ja' ? 'PubMed Trivia' : 'PubMed Trivia';
       })();
     </script>
 
+    {/* Global Gumroad click tracker (2026-12-02 追加)
+        EN 記事末尾の GumroadPicks (Gumroad アフィリエイト) のクリックを数える。
+        pick には商品 ID (data-gumroad-pick) を入れる。 */}
+    <script is:inline>
+      (function () {
+        if (window.__gumroadGlobalClickInit) return;
+        window.__gumroadGlobalClickInit = true;
+        document.addEventListener('click', function (ev) {
+          var link = ev.target && ev.target.closest ? ev.target.closest('a') : null;
+          if (!link) return;
+          var href = link.getAttribute('href') || '';
+          if (href.indexOf('gumroad.com') < 0) return;
+          if (typeof gtag !== 'function') return;
+          try {
+            gtag('event', 'gumroad_link_click', {
+              pick: (link.dataset && link.dataset.gumroadPick) || 'other',
+              link_url: href.slice(0, 200),
+              page_path: location.pathname,
+              transport_type: 'beacon',
+            });
+          } catch (e) {}
+        }, { capture: true, passive: true });
+      })();
+    </script>
+
     {/* Global Rakuyoko click tracker (2026-11-21 追加)
         目的: ラクヨコ banner の click を GA4 で 捕捉、Amazon/Moshimo と
         同じ source 別集計で CTR と CV 相関を 見える化。

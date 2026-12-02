@@ -1,0 +1,123 @@
+---
+// EN 記事末尾の「学生・研究者向けの道具」枠 (Gumroad アフィリエイト)。
+// 商品と ID は src/config/gumroad-picks.ts。
+//
+// 使い方: <GumroadPicks slug={post.id} />
+import { gumroadAffiliateUrl, gumroadPicksFor } from '../config/gumroad-picks';
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props as Props;
+const picks = gumroadPicksFor(slug);
+---
+{picks.length > 0 && (
+  <aside class="gr-picks" aria-label="Tools for students and researchers">
+    <p class="gr-picks__label">🧰 Tools for students and researchers</p>
+    <p class="gr-picks__sub">Templates made by independent creators, sold on Gumroad:</p>
+    <ul class="gr-picks__list">
+      {picks.map((p) => (
+        <li class="gr-picks__item">
+          <a
+            href={gumroadAffiliateUrl(p.url)}
+            rel="sponsored noopener"
+            target="_blank"
+            class="gr-picks__link"
+            data-affiliate="gumroad"
+            data-gumroad-pick={p.id}
+          >
+            <span class="gr-picks__name">{p.name}</span>
+            <span class="gr-picks__creator">by {p.creator}</span>
+            <span class="gr-picks__blurb">{p.blurb}</span>
+            <span class="gr-picks__cta">View on Gumroad →</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="gr-picks__note">
+      #PR / affiliate links. If you buy through these links, PubMed Trivia may earn a commission
+      from Gumroad at no extra cost to you. These are general study tools, not related to the
+      study in this article. <a href="/en/disclosure/">Disclosure</a>
+    </p>
+  </aside>
+)}
+
+<style>
+  .gr-picks {
+    margin: 28px 0 24px;
+    padding: 18px 20px;
+    background: #f5f7fb;
+    border: 1px solid #cfd8e8;
+    border-radius: 10px;
+  }
+  .gr-picks__label {
+    font-weight: 700;
+    color: #2b3a55;
+    margin: 0 0 4px;
+    font-size: 1rem;
+  }
+  .gr-picks__sub {
+    margin: 4px 0 12px;
+    color: #4a5873;
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+  .gr-picks__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  @media (max-width: 560px) {
+    .gr-picks__list { grid-template-columns: 1fr; }
+  }
+  .gr-picks__item { margin: 0; }
+  .gr-picks__link {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    height: 100%;
+    padding: 12px 14px;
+    background: #ffffff;
+    border: 1px solid #d9e0ec;
+    border-radius: 8px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.12s, transform 0.12s;
+  }
+  .gr-picks__link:hover {
+    border-color: #8fa3c7;
+    transform: translateY(-1px);
+    text-decoration: none;
+  }
+  .gr-picks__name {
+    font-weight: 700;
+    color: #1f2d47;
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+  .gr-picks__creator {
+    font-size: 0.78rem;
+    color: #6a7690;
+  }
+  .gr-picks__blurb {
+    font-size: 0.85rem;
+    color: #3d4a63;
+    line-height: 1.5;
+    flex: 1;
+  }
+  .gr-picks__cta {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #3557a0;
+  }
+  .gr-picks__note {
+    font-size: 0.75rem;
+    color: #6a7690;
+    margin: 12px 0 0;
+    line-height: 1.5;
+  }
+</style>
