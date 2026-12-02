@@ -11735,6 +11735,30 @@
       "category": "biology",
       "postedAt": "2026-12-01T11:21:47.797Z",
       "postId": "18106937543369953"
+    },
+    {
+      "platform": "threads",
+      "slug": "20261202-habit-formation-days-evidence",
+      "lang": "ja",
+      "category": "psychology",
+      "postedAt": "2026-12-02T11:00:22.220Z",
+      "postId": "18115728251227896"
+    },
+    {
+      "platform": "facebook",
+      "slug": "20261202-circadian-rhythm-evidence",
+      "lang": "ja",
+      "category": "biology",
+      "postedAt": "2026-12-02T11:00:29.850Z",
+      "postId": "1103479166185406_122119386879321286"
+    },
+    {
+      "platform": "bluesky",
+      "slug": "20261202-ion-channel-evidence",
+      "lang": "ja",
+      "category": "biology",
+      "postedAt": "2026-12-02T11:00:33.515Z",
+      "postId": "at://did:plc:fxfdorejxtqlwenkmfxkuqww/app.bsky.feed.post/3n3omaovpta2l"
     }
   ]
 }
