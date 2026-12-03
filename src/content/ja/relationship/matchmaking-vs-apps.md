@@ -21,83 +21,83 @@ references:
     year: 2000
 comparison:
   title: 結婚相談所の比較（2026-11時点）
-  caption: 本記事 は アフィリエイト リンク を 含み ます 。 料金 ・ プラン は 公式 サイト で 最新 を 確認 して ください 。 契約 条件 ・ 退会 ・ 返金 は 書面 で 必ず 確認 を。
+  caption: 本記事はアフィリエイトリンクを含みます。料金・プランは公式サイトで最新を確認してください。契約条件・退会・返金は書面で必ず確認を。
   rows:
-    - name: サブスク 婚活
+    - name: サブスク婚活
       highlight: 月額制で始められる入門ルートの結婚相談所。
       bullets:
-        - 低 価格 入会 、 月額 サブスク 型
-        - 真剣 婚活 市場 の 入り口 と して 試しやすい
-      priceLabel: 月額 制 、 低 価格 帯
+        - 低価格入会、月額サブスク型
+        - 真剣婚活市場の入り口として試しやすい
+      priceLabel: 月額制、低価格帯
       href: 'https://af.moshimo.com/af/c/click?a_id=5934968&p_id=3509&pc_id=8461&pl_id=49639'
-      ctaLabel: 公式 サイト へ
-      badge: 入門 コスト
+      ctaLabel: 公式サイトへ
+      badge: 入門コスト
       prNote: PR
-    - name: パーソナル 婚活 naco-do (ナコード)
-      highlight: アプリ の 延長 で 相談 員 が 付く オンライン 結婚 相談 所。
+    - name: パーソナル婚活 naco-do (ナコード)
+      highlight: アプリの延長で相談員が付くオンライン結婚相談所。
       bullets:
-        - オンライン 完結 、 相談 員 の 伴走 付き
-        - アプリ 疲れ した 層 の 次 の 選択 肢
-        - 月額 制 、 入会 金 は 伝統 的 相談 所 より 低い
-      priceLabel: 月額 制
+        - オンライン完結、相談員の伴走付き
+        - アプリ疲れした層の次の選択肢
+        - 月額制、入会金は伝統的相談所より低い
+      priceLabel: 月額制
       href: 'https://af.moshimo.com/af/c/click?a_id=5934969&p_id=2896&pc_id=6646&pl_id=37173'
-      ctaLabel: 公式 サイト へ
+      ctaLabel: 公式サイトへ
       prNote: PR
     - name: ウェルスマ
-      highlight: 「 最短 ルート で 私 らしい 結婚 」 を 掲げ る オンライン 結婚 相談 所。
+      highlight: 「最短ルートで私らしい結婚」を掲げるオンライン結婚相談所。
       bullets:
-        - 全 工程 オンライン 完結
-        - 月額 制 、 伝統 的 相談 所 より 低 価格
-        - カウンセラー 支援 付 き
-      priceLabel: 月額 制
+        - 全工程オンライン完結
+        - 月額制、伝統的相談所より低価格
+        - カウンセラー支援付き
+      priceLabel: 月額制
       href: 'https://af.moshimo.com/af/c/click?a_id=5934967&p_id=3750&pc_id=9201&pl_id=52328'
-      ctaLabel: 公式 サイト へ
+      ctaLabel: 公式サイトへ
       prNote: PR
     - name: Archers (アーチャーズ)
       highlight: 中堅相談所。コンサル型のサポート。
       bullets:
-        - 専任 カウンセラー 制
-        - 成婚 まで の プロセス 設計 に 注力
+        - 専任カウンセラー制
+        - 成婚までのプロセス設計に注力
       href: 'https://af.moshimo.com/af/c/click?a_id=5934959&p_id=7820&pc_id=22683&pl_id=97432'
-      ctaLabel: 公式 サイト へ
+      ctaLabel: 公式サイトへ
       prNote: PR
     - name: Bridal チューリップ
-      highlight: 地域 密着 型 の 結婚 相談 所 。 対面 相談 中心 。
+      highlight: 地域密着型の結婚相談所。対面相談中心。
       bullets:
-        - 対面 の カウンセリング を 重視
-        - 独身 証明 ・ 本人 確認 の 審査
-        - 地域 の 会員 と マッチ しやすい
+        - 対面のカウンセリングを重視
+        - 独身証明・本人確認の審査
+        - 地域の会員とマッチしやすい
       href: 'https://af.moshimo.com/af/c/click?a_id=5934961&p_id=7693&pc_id=22264&pl_id=95877'
-      ctaLabel: 公式 サイト へ
+      ctaLabel: 公式サイトへ
       prNote: PR
     - name: リトマリ
-      highlight: 伝統 的 な 結婚 相談 所 。 コンシェルジュ の 手厚い サポート を 謳 う。
+      highlight: 伝統的な結婚相談所。コンシェルジュの手厚いサポートを謳う。
       bullets:
-        - 専任 コンシェルジュ 制
-        - 真剣 婚活 層 向け の プラン 設計
-        - 入会 審査 制
+        - 専任コンシェルジュ制
+        - 真剣婚活層向けのプラン設計
+        - 入会審査制
       href: 'https://af.moshimo.com/af/c/click?a_id=5934962&p_id=7472&pc_id=21591&pl_id=93777'
-      ctaLabel: 公式 サイト へ
+      ctaLabel: 公式サイトへ
       prNote: PR
-    - name: ラポール アンカー
+    - name: ラポールアンカー
       highlight: 真剣婚活向けの結婚相談所。コンシェルジュが伴走する。
       bullets:
-        - 顧客 満足 度 を 指標 に 掲げ る サービス 設計
-        - コンシェルジュ 伴走 型
-        - 真剣 層 向け 、 プラン は 中 - 高 価格 帯
+        - 顧客満足度を指標に掲げるサービス設計
+        - コンシェルジュ伴走型
+        - 真剣層向け、プランは中 - 高価格帯
       href: 'https://af.moshimo.com/af/c/click?a_id=5934970&p_id=3117&pc_id=7208&pl_id=40962'
-      ctaLabel: 公式 サイト へ
-      badge: 顧客 満足 重視
+      ctaLabel: 公式サイトへ
+      badge: 顧客満足重視
       prNote: PR
-    - name: カラーズ (友情 結婚 相談 所)
-      highlight: 「 恋愛 じゃない 結婚 」 に 特化 した ニッチ サービス 。 LGBTQ+ や アセクシャル 層 の 婚姻 ニーズ に 対応 。
+    - name: カラーズ(友情結婚相談所)
+      highlight: 「恋愛じゃない結婚」に特化したニッチサービス。LGBTQ+ やアセクシャル層の婚姻ニーズに対応。
       bullets:
-        - 友情 結婚 ・ 契約 結婚 に 特化
-        - LGBTQ+ ・ アセクシャル 層 の 選択 肢
-        - 国内 の 類似 サービス が 少ない 独自 枠
+        - 友情結婚・契約結婚に特化
+        - LGBTQ+ ・アセクシャル層の選択肢
+        - 国内の類似サービスが少ない独自枠
       href: 'https://af.moshimo.com/af/c/click?a_id=5934973&p_id=1392&pc_id=2379&pl_id=20818'
-      ctaLabel: 公式 サイト へ
-      badge: 独自 ニッチ
+      ctaLabel: 公式サイトへ
+      badge: 独自ニッチ
       prNote: PR
 ---
 

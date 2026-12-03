@@ -18,27 +18,27 @@ references:
     title: 'Once-Weekly Semaglutide in Adults with Overweight or Obesity'
     year: 2021
 comparison:
-  title: GLP-1 ・ 肥満 治療 の 関連 情報 (医師 相談 必須)
-  caption: 本記事 は アフィリエイト リンク を 含み ます。 GLP-1 系 は 処方 薬 で 、 自己 判断 で の 入手 ・ 使用 は 推奨 し ません。 クリニック の 選択 は 対面 診察 の 可否 ・ 継続 サポート で。
+  title: GLP-1・肥満治療の関連情報(医師相談必須)
+  caption: 本記事はアフィリエイトリンクを含みます。GLP-1 系は処方薬で、自己判断での入手・使用は推奨しません。クリニックの選択は対面診察の可否・継続サポートで。
   rows:
     - name: Kindle Unlimited (JP)
-      highlight: GLP-1 ・ 肥満 治療 の 医学 系 書籍 を 月額 固定 で 読み 放題。
+      highlight: GLP-1・肥満治療の医学系書籍を月額固定で読み放題。
       bullets:
-        - 原理 ・ 臨床 試験 ・ 副作用 の 系統 的 理解 に
-        - 医師 向け 入門 書 も 対象 に あり
-        - 30 日 無料 体験
-      priceLabel: 月額 980 円
+        - 原理・臨床試験・副作用の系統的理解に
+        - 医師向け入門書も対象にあり
+        - 30日無料体験
+      priceLabel: 月額980円
       href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22'
-      ctaLabel: 30 日 無料 体験
-      badge: 情報 コスト 最小
-    - name: Amazon 体組成 計 ランキング
-      highlight: GLP-1 治療 中 の 体重 ・ 体 組成 trend を 自宅 で 追う。
+      ctaLabel: 30日無料体験
+      badge: 情報コスト最小
+    - name: Amazon 体組成計ランキング
+      highlight: GLP-1 治療中の体重・体組成 trend を自宅で追う。
       bullets:
-        - 筋 肉 量 の 減 少 を 月 単位 で 検知
-        - 体 脂肪 率 ・ 内臓 脂肪 レベル も
-        - Wi-Fi ・ Bluetooth 対応 で 記録 自動 化
+        - 筋肉量の減少を月単位で検知
+        - 体脂肪率・内臓脂肪レベルも
+        - Wi-Fi・Bluetooth 対応で記録自動化
       href: 'https://www.amazon.co.jp/s?k=%E4%BD%93%E7%B5%84%E6%88%90%E8%A8%88&tag=sciencepubm06-22'
-      ctaLabel: Amazon で 比較
+      ctaLabel: Amazon で比較
 ---
 
 semaglutide (商品名 : オゼンピック [糖尿病] / ウゴービ [肥満]) ― 2024年以降、日本でも「痩せ薬」として話題の GLP-1 作動薬。著名人・SNS での宣伝で急に広まったが、実際の臨床試験ではどれくらい体重が落ちるのか、何を犠牲にするのかを PubMed の原典で確認する。

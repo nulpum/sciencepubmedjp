@@ -31,64 +31,64 @@ references:
     title: 'Social relationships and mortality risk: a meta-analytic review'
     year: 2010
 comparison:
-  title: 真剣 度 別 の マッチング ・ 婚活 サービス 比較 (2026-11 時点)
-  caption: 本記事 は アフィリエイト リンク を 含みます (将来 契約 後 差し替え 予定 、 現状 は 公式 サイト へ の 直リンク) 。 料金 ・ プラン は 公式 サイト で 最新 を 確認 して ください。
+  title: 真剣度別のマッチング・婚活サービス比較(2026-11時点)
+  caption: 本記事はアフィリエイトリンクを含みます(将来契約後差し替え予定、現状は公式サイトへの直リンク)。料金・プランは公式サイトで最新を確認してください。
   rows:
     - name: Pairs (ペアーズ)
-      highlight: 国内 会員 数 最大 級 。 幅広い 年齢 層 、 まず 「 試して みる 」 層 に。
+      highlight: 国内会員数最大級。幅広い年齢層、まず「試してみる」層に。
       bullets:
-        - 会員 数 2,000 万 人 以上 (累計)
-        - コミュニティ 機能 で 共通 の 趣味 を 軸 に マッチ
-        - 月額 4,000 円 前後 (男性 、 プラン に よる)
-      priceLabel: 月額 4,000 円 前後
+        - 会員数2,000万人以上(累計)
+        - コミュニティ機能で共通の趣味を軸にマッチ
+        - 月額4,000円前後(男性、プランによる)
+      priceLabel: 月額4,000円前後
       href: 'https://www.pairs.lv/'
-      ctaLabel: 公式 サイト へ
-      badge: 無難 な 1 本目
+      ctaLabel: 公式サイトへ
+      badge: 無難な1本目
     - name: with (ウィズ)
-      highlight: 心理 テスト を 軸 に した マッチング 。 性格 一致 を 重視 する 層 に。
+      highlight: 心理テストを軸にしたマッチング。性格一致を重視する層に。
       bullets:
-        - 心理 学 ベース の 診断 で 相性 を 可視化
-        - 20-30 代 中心 、 やや 若い 層
-        - 月額 3,600 円 前後 (男性)
-      priceLabel: 月額 3,600 円 前後
+        - 心理学ベースの診断で相性を可視化
+        - 20-30代中心、やや若い層
+        - 月額3,600円前後(男性)
+      priceLabel: 月額3,600円前後
       href: 'https://with.is/welcome'
     - name: Omiai
-      highlight: 「 真剣 な 出会い 」 を 掲げる 中堅 、 20 代 後半 〜 30 代 中心。
+      highlight: 「真剣な出会い」を掲げる中堅、20代後半〜30代中心。
       bullets:
-        - 婚活 寄り の プロフィール 設計
-        - 年収 ・ 学歴 の 証明 書 提出 制度
-        - 月額 4,800 円 前後 (男性)
-      priceLabel: 月額 4,800 円 前後
+        - 婚活寄りのプロフィール設計
+        - 年収・学歴の証明書提出制度
+        - 月額4,800円前後(男性)
+      priceLabel: 月額4,800円前後
       href: 'https://www.omiai-jp.com/'
     - name: IBJ Matching (PARTY☆PARTY)
-      highlight: 婚活 老舗 IBJ グループ の マッチング 。 パーティー + アプリ で 真剣 層 中心。
+      highlight: 婚活老舗 IBJ グループのマッチング。パーティー + アプリで真剣層中心。
       bullets:
-        - IBJ グループ 運営 、 累計 会員 の 母数 大
-        - 婚活 パーティー と アプリ を 併設
-        - 独身 証明 ・ 本人 確認 の 審査 制
-      priceLabel: 月額 3,980 円 〜
+        - IBJ グループ運営、累計会員の母数大
+        - 婚活パーティーとアプリを併設
+        - 独身証明・本人確認の審査制
+      priceLabel: 月額3,980円〜
       href: 'https://px.a8.net/svt/ejp?a8mat=4BGXIO+BB99U+FOG+3HQJ8Y'
-      ctaLabel: 公式 サイト へ
+      ctaLabel: 公式サイトへ
       prNote: PR
     - name: ウェルスマ
-      highlight: オンライン 完結 型 の 結婚 相談 所 。 最短 ルート で 「 私 らしい 結婚 」 を 掲げる。
+      highlight: オンライン完結型の結婚相談所。最短ルートで「私らしい結婚」を掲げる。
       bullets:
-        - 全 工程 オンライン で 完結
-        - 月額 制 で 従来 の 結婚 相談 所 より 低 価格 帯
-        - カウンセラー 支援 付 き
-      priceLabel: 月額 制
+        - 全工程オンラインで完結
+        - 月額制で従来の結婚相談所より低価格帯
+        - カウンセラー支援付き
+      priceLabel: 月額制
       href: 'https://af.moshimo.com/af/c/click?a_id=5934967&p_id=3750&pc_id=9201&pl_id=52328'
-      ctaLabel: 公式 サイト へ
+      ctaLabel: 公式サイトへ
       prNote: PR
     - name: Hanayume (ハナユメ)
-      highlight: 結婚 式 探し の 定番 。 ブライダル フェア 予約 で 式場 を 比較。
+      highlight: 結婚式探しの定番。ブライダルフェア予約で式場を比較。
       bullets:
-        - 式場 探し + 無料 相談 の 窓口
-        - ブライダル フェア 予約 で 式場 見学
-        - 結婚 決定 後 の 層 向け
-      priceLabel: 相談 無料
+        - 式場探し + 無料相談の窓口
+        - ブライダルフェア予約で式場見学
+        - 結婚決定後の層向け
+      priceLabel: 相談無料
       href: 'https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789847&pid=892762538'
-      ctaLabel: 公式 サイト へ
+      ctaLabel: 公式サイトへ
       prNote: PR
 ---
 

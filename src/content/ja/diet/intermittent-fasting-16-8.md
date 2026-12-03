@@ -17,35 +17,35 @@ references:
     title: 'Metabolic Effects of Intermittent Fasting'
     year: 2017
 comparison:
-  title: 断食 ・ 代謝 系 の 関連 書籍 と 体組成 計 (将来 アフィ 差し替え 予定)
-  caption: 本記事 は アフィリエイト リンク を 含み ます。 書籍 ・ 器具 の 選択 は 目的 と 予算 で。
+  title: 断食・代謝系の関連書籍と体組成計(将来アフィ差し替え予定)
+  caption: 本記事はアフィリエイトリンクを含みます。書籍・器具の選択は目的と予算で。
   rows:
     - name: Kindle Unlimited (JP)
-      highlight: 「 科学 的 な 食事 」 系 の 書籍 を 月額 固定 で 読み 放題。
+      highlight: 「科学的な食事」系の書籍を月額固定で読み放題。
       bullets:
-        - 月額 980 円 、 対象 本 200 万 冊 以上
-        - 30 日 無料 体験 あり
-        - 食事 ・ 代謝 ・ 腸 内 細菌 の 新 刊 も 対象 多 い
-      priceLabel: 月額 980 円
+        - 月額980円、対象本200万冊以上
+        - 30日無料体験あり
+        - 食事・代謝・腸内細菌の新刊も対象多い
+      priceLabel: 月額980円
       href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22'
-      ctaLabel: 30 日 無料 体験 を 試す
-      badge: 情報 コスト 最小
-    - name: Amazon プロテイン 比較
-      highlight: タンパク質 摂取 量 の 下限 (1.2 - 1.6 g/kg/日) を 日常 で 届か せる 手段。
+      ctaLabel: 30日無料体験を試す
+      badge: 情報コスト最小
+    - name: Amazon プロテイン比較
+      highlight: タンパク質摂取量の下限(1.2 - 1.6 g/kg/日)を日常で届かせる手段。
       bullets:
-        - ホエイ ・ ソイ ・ 植物 性 の 価格 帯 比較
-        - 1 食 20-25g タンパク質 を 低 コスト で
-        - レビュー 件数 の 多い 定番 から 選ぶ
+        - ホエイ・ソイ・植物性の価格帯比較
+        - 1食 20-25g タンパク質を低コストで
+        - レビュー件数の多い定番から選ぶ
       href: 'https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%83%86%E3%82%A4%E3%83%B3&tag=sciencepubm06-22'
-      ctaLabel: ランキング を 見る
-    - name: タニタ 体組成 計
-      highlight: 体重 の 日内 変動 を 追う なら 数値 の ブレ が 少ない 定番。
+      ctaLabel: ランキングを見る
+    - name: タニタ体組成計
+      highlight: 体重の日内変動を追うなら数値のブレが少ない定番。
       bullets:
-        - 筋 肉 量 ・ 体 脂肪 率 を 月 単位 の trend で
-        - 日間 変動 (±1-2kg) を 平均 化
-        - 断食 中 の 体 水分 変動 の 把握 に も
+        - 筋肉量・体脂肪率を月単位の trend で
+        - 日間変動(±1-2kg)を平均化
+        - 断食中の体水分変動の把握にも
       href: 'https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%8B%E3%82%BF+%E4%BD%93%E7%B5%84%E6%88%90%E8%A8%88&tag=sciencepubm06-22'
-      ctaLabel: Amazon で 見る
+      ctaLabel: Amazon で見る
 ---
 
 「16時間断食で痩せる」「オートファジーが活性化する」「細胞が若返る」 ― SNS で定番のキャッチ。でも実際の RCT で、16:8 の時間制限食(time-restricted eating, TRE)は、「カロリーを減らさないまま」では痩せないケースも多い。

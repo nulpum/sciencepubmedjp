@@ -19,55 +19,55 @@ references:
     title: 'Is Romantic Desire Predictable? Machine Learning Applied to Initial Romantic Attraction'
     year: 2017
 comparison:
-  title: 国内 主要 マッチング ・ 婚活 サービス の 使い 分け (2026-11 時点)
-  caption: 本記事 は アフィリエイト リンク を 含み ます (将来 契約 後 差し替え 予定 、 現状 は 公式 サイト へ の 直リンク) 。 プラン ・ 料金 は 公式 サイト で 最新 を 確認。
+  title: 国内主要マッチング・婚活サービスの使い分け(2026-11時点)
+  caption: 本記事はアフィリエイトリンクを含みます(将来契約後差し替え予定、現状は公式サイトへの直リンク)。プラン・料金は公式サイトで最新を確認。
   rows:
     - name: Pairs (ペアーズ)
-      highlight: 「 まず 試す 」 1 本目 の 定番 。 会員 数 国内 最大 級。
+      highlight: 「まず試す」1本目の定番。会員数国内最大級。
       bullets:
-        - コミュニティ 機能 で 共通 の 趣味 で 絞れる
-        - 20-40 代 幅広く 、 分母 が 大きい
-        - 月額 4,000 円 前後 (男性)
-      priceLabel: 月額 4,000 円 前後
+        - コミュニティ機能で共通の趣味で絞れる
+        - 20-40代幅広く、分母が大きい
+        - 月額4,000円前後(男性)
+      priceLabel: 月額4,000円前後
       href: 'https://www.pairs.lv/'
-      ctaLabel: 公式 サイト へ
-      badge: 最初 の 1 本
+      ctaLabel: 公式サイトへ
+      badge: 最初の1本
     - name: with (ウィズ)
-      highlight: 心理 テスト で 相性 を 可視化 。 「 性格 の 合う 相手 」 を 探す 層 に。
+      highlight: 心理テストで相性を可視化。「性格の合う相手」を探す層に。
       bullets:
-        - 恋愛 心理 診断 ベース の マッチング
-        - 20 代 前半 〜 30 代 中心
-        - 月額 3,600 円 前後 (男性)
-      priceLabel: 月額 3,600 円 前後
+        - 恋愛心理診断ベースのマッチング
+        - 20代前半〜30代中心
+        - 月額3,600円前後(男性)
+      priceLabel: 月額3,600円前後
       href: 'https://with.is/welcome'
-      badge: 若め 層 向き
+      badge: 若め層向き
     - name: Omiai
-      highlight: 「 真剣 な 出会い 」 ブランド 。 30 代 の 婚活 導入 と して。
+      highlight: 「真剣な出会い」ブランド。30代の婚活導入として。
       bullets:
-        - プロフィール が 婚活 寄り
-        - 年収 ・ 学歴 の 証明 書 提出 制度
-        - 月額 4,800 円 前後 (男性)
-      priceLabel: 月額 4,800 円 前後
+        - プロフィールが婚活寄り
+        - 年収・学歴の証明書提出制度
+        - 月額4,800円前後(男性)
+      priceLabel: 月額4,800円前後
       href: 'https://www.omiai-jp.com/'
-    - name: 彩華 (さいか) AI プロフィール 写真
+    - name: 彩華(さいか) AI プロフィール写真
       highlight: AIでプロフィール写真を30枚生成するサービス。¥2,980〜。実物との差が大きい写真は会ったときの落差につながるので注意。
       bullets:
-        - AI 生成 で 一眼レフ 撮影 風 の 写真 30 枚
-        - 撮影 時間 不要 、 スマホ 写真 を アップロード するだけ
-        - ¥2,980 〜 (税込) 、 月額 ではなく 1 回 購入
-      priceLabel: ¥2,980 〜 (税込)
+        - AI 生成で一眼レフ撮影風の写真30枚
+        - 撮影時間不要、スマホ写真をアップロードするだけ
+        - ¥2,980〜(税込)、月額ではなく1回購入
+      priceLabel: ¥2,980〜(税込)
       href: 'https://af.moshimo.com/af/c/click?a_id=5934960&p_id=7803&pc_id=22627&pl_id=97157'
-      ctaLabel: 公式 サイト へ
+      ctaLabel: 公式サイトへ
       prNote: PR
-    - name: パーソナル 婚活 naco-do (ナコード)
-      highlight: アプリ の 延長 で 相談 員 が 付く オンライン 結婚 相談 所 。 アプリ と 相談 所 の 中間。
+    - name: パーソナル婚活 naco-do (ナコード)
+      highlight: アプリの延長で相談員が付くオンライン結婚相談所。アプリと相談所の中間。
       bullets:
-        - オンライン 完結 、 相談 員 の 伴走 付き
-        - アプリ 疲れ した 層 の 次 の 選択 肢 と して
-        - 月額 制 、 入会 金 は 伝統 的 相談 所 より 低い
-      priceLabel: 月額 制
+        - オンライン完結、相談員の伴走付き
+        - アプリ疲れした層の次の選択肢として
+        - 月額制、入会金は伝統的相談所より低い
+      priceLabel: 月額制
       href: 'https://af.moshimo.com/af/c/click?a_id=5934969&p_id=2896&pc_id=6646&pl_id=37173'
-      ctaLabel: 公式 サイト へ
+      ctaLabel: 公式サイトへ
       prNote: PR
 ---
 

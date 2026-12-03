@@ -22,18 +22,18 @@ references:
     title: 'Closeness and other affiliative outcomes generated from the Fast Friends procedure: A comparison with a small-talk task and unstructured self-disclosure and the moderating role of mode of communication'
     year: 2021
 comparison:
-  title: 深い 対話 の あと に ― 関連 サービス
-  caption: 本記事 は アフィリエイト リンク を 含み ます。
+  title: 深い対話のあとに ― 関連サービス
+  caption: 本記事はアフィリエイトリンクを含みます。
   rows:
     - name: Photojoy
-      highlight: プロ カメラマン の 出張 撮影 。 36 問 で 深く 話した 相手 と の 時間 を 「 1 枚 」 で 残す 選択 肢。
+      highlight: プロカメラマンの出張撮影。36問で深く話した相手との時間を「1枚」で残す選択肢。
       bullets:
-        - 全国 の プロ カメラマン が 出張 対応
-        - 短時間 プラン から 選べる
-        - カップル / 友人 / 家族 で 利用 可
-      priceLabel: 短時間 プラン 〜
+        - 全国のプロカメラマンが出張対応
+        - 短時間プランから選べる
+        - カップル / 友人 / 家族で利用可
+      priceLabel: 短時間プラン〜
       href: 'https://px.a8.net/svt/ejp?a8mat=4BGXIO+FHAIA+4HMW+5YJRM'
-      ctaLabel: Photojoy を 見る
+      ctaLabel: Photojoy を見る
       prNote: PR
 ---
 

@@ -12,52 +12,52 @@ topics:
   - career
 references: []
 comparison:
-  title: 英文 校正 サービス 比較 (2026-11 時点 の 公開 情報)
-  caption: 単価 ・ 納期 は 公式 サイト で 最新 を 確認 して ください。 本記事 は 各 サービス の アフィリエイト リンク を 含みます。
+  title: 英文校正サービス比較(2026-11時点の公開情報)
+  caption: 単価・納期は公式サイトで最新を確認してください。本記事は各サービスのアフィリエイトリンクを含みます。
   rows:
     - name: Editage (エディテージ)
-      highlight: 国内 シェア 最大 級 。 分野 別 校正 者 の 指名 可能 、 ジャーナル 投稿 サポート 併設。
+      highlight: 国内シェア最大級。分野別校正者の指名可能、ジャーナル投稿サポート併設。
       bullets:
-        - 分野 別 校正 者 の プール が 広い
-        - 標準 ・ プレミアム ・ トップ ジャーナル 向け の 3 段階 プラン
-        - サポート 日本 語 対応 、 問い合わせ 返信 が 速い
-      priceLabel: 1 ワード 7 円 〜 (プラン に よる)
+        - 分野別校正者のプールが広い
+        - 標準・プレミアム・トップジャーナル向けの3段階プラン
+        - サポート日本語対応、問い合わせ返信が速い
+      priceLabel: 1ワード7円〜(プランによる)
       href: 'https://www.editage.jp/'
-      badge: まず 相談
+      badge: まず相談
     - name: Enago (エナゴ)
-      highlight: Editage と 2 強 。 2 名 の 校正 者 に よる ダブル チェック プラン が 強み。
+      highlight: Editage と2強。2名の校正者によるダブルチェックプランが強み。
       bullets:
-        - 修正 回数 無制限 プラン あり
-        - 分野 専門 の 校正 者 の 層 が 厚い
-        - 投稿 前 の ピア レビュー 風 の オプション あり
-      priceLabel: 1 ワード 7 円 〜
+        - 修正回数無制限プランあり
+        - 分野専門の校正者の層が厚い
+        - 投稿前のピアレビュー風のオプションあり
+      priceLabel: 1ワード7円〜
       href: 'https://www.enago.jp/'
-    - name: ThinkSCIENCE (シンク サイエンス)
-      highlight: 日本 発 。 ハイ IF 誌 投稿 に 特化 し た 高 品質 プラン で 評価 が 高い。
+    - name: ThinkSCIENCE (シンクサイエンス)
+      highlight: 日本発。ハイ IF 誌投稿に特化した高品質プランで評価が高い。
       bullets:
-        - 分野 専門 の PhD / 編集 者 が 対応
-        - 高 IF 誌 向け の リ ライト 水準 の プラン あり
-        - 単価 は 他 2 社 より やや 高い 傾向
-      priceLabel: 1 ワード 10 円 〜
+        - 分野専門の PhD / 編集者が対応
+        - 高 IF 誌向けのリライト水準のプランあり
+        - 単価は他2社よりやや高い傾向
+      priceLabel: 1ワード10円〜
       href: 'https://thinkscience.co.jp/'
       badge: 高 IF 向き
     - name: American Journal Experts (AJE)
-      highlight: 米国 発 。 英語 ネイティブ 校正 者 の プール が 厚く 、 海外 投稿 に 直結。
+      highlight: 米国発。英語ネイティブ校正者のプールが厚く、海外投稿に直結。
       bullets:
-        - 海外 大手 、 ジャーナル から の 紹介 経路 も 多い
-        - 課金 は USD ベース (為替 影響 あり)
+        - 海外大手、ジャーナルからの紹介経路も多い
+        - 課金は USD ベース(為替影響あり)
         - Standard / Premium プラン
       priceLabel: $0.08 - $0.11 / word 前後
       href: 'https://www.aje.com/'
-    - name: 自力 コンボ (DeepL Pro + Grammarly Premium + 生成 AI)
-      highlight: 「 時間 を 使って 自分 で 詰める 」 選択。 費用 は 月額 数 千 円 、 時間 が 大きく かかる。
+    - name: 自力コンボ(DeepL Pro + Grammarly Premium + 生成 AI)
+      highlight: 「時間を使って自分で詰める」選択。費用は月額数千円、時間が大きくかかる。
       bullets:
-        - DeepL Pro で 全文 を 和訳 戻し し 、 意味 の ズレ を 検出
-        - Grammarly Premium で 文法 ・ 冗長 性 の 一次 スイープ
-        - 生成 AI に セクション 別 で 要点 抽出 させ 、 論旨 の 歪み を 確認
-      priceLabel: 月額 2,000 - 5,000 円 程度
+        - DeepL Pro で全文を和訳戻しし、意味のズレを検出
+        - Grammarly Premium で文法・冗長性の一次スイープ
+        - 生成 AI にセクション別で要点抽出させ、論旨の歪みを確認
+      priceLabel: 月額2,000 - 5,000円程度
       href: 'https://www.deepl.com/pro'
-      badge: 時間 投下 型
+      badge: 時間投下型
 ---
 
 論文投稿の直前、「英文校正を外注するか、自分で頑張るか」の判断で時間を失う人は多い。この記事は、国内外でよく使われる英文校正サービス4社と、自力でやる場合のコンボを、**単価・納期・対応分野・修正回数・得意ジャーナル IF 帯**の観点で整理する。

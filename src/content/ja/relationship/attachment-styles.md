@@ -26,34 +26,34 @@ references:
     title: 'An experimental manipulation of retrospectively defined earned and continuous attachment security'
     year: 2006
 comparison:
-  title: 愛着 傾向 を 扱う 相談 先 の 比較 (2026-11 時点)
-  caption: 本記事 は アフィリエイト リンク を 含み ます。 プラン ・ 料金 は 公式 サイト で 最新 を 確認 して ください。 診断 や 治療 的 介入 を 受ける か は 医療 専門 職 と 相談 を。
+  title: 愛着傾向を扱う相談先の比較(2026-11時点)
+  caption: 本記事はアフィリエイトリンクを含みます。プラン・料金は公式サイトで最新を確認してください。診断や治療的介入を受けるかは医療専門職と相談を。
   rows:
     - name: cotree (コトリー)
       highlight: 臨床心理士・公認心理師を含むカウンセラーとのビデオ／テキストカウンセリング。
       bullets:
-        - 1 回 5,000 円 〜 (継続 月額 プラン あり)
-        - ビデオ / テキスト 選択 可
+        - 1回5,000円〜(継続月額プランあり)
+        - ビデオ / テキスト選択可
         - 継続して相談しやすい
-      priceLabel: 1 回 5,000 円 〜
+      priceLabel: 1回5,000円〜
       href: 'https://cotree.jp/'
-      ctaLabel: 公式 サイト へ
-      badge: 継続 性 重視
-    - name: Awarefy (アウェア ファイ)
-      highlight: AI × カウンセラー の ハイブリッド 。 月額 制 で 日常 の セルフ ログ 対応。
+      ctaLabel: 公式サイトへ
+      badge: 継続性重視
+    - name: Awarefy (アウェアファイ)
+      highlight: AI × カウンセラーのハイブリッド。月額制で日常のセルフログ対応。
       bullets:
-        - 月額 1,200 円 程度 (プラン に よる)
-        - AI チャット で 感情 の 可視化
-        - 愛着 専門 で は ない が セルフ ワーク に 有用
-      priceLabel: 月額 1,200 円 〜
+        - 月額1,200円程度(プランによる)
+        - AI チャットで感情の可視化
+        - 愛着専門ではないがセルフワークに有用
+      priceLabel: 月額1,200円〜
       href: 'https://www.awarefy.app/'
     - name: ポジウィル（POSIWILL PARTNER）
       highlight: 恋愛・婚活向けのパーソナルコーチング。治療ではなく、結婚の基準づくりや意思決定の言語化が中心。
       bullets:
         - 1対1コーチング
-        - 恋愛 の 意思 決定 を 言語 化
+        - 恋愛の意思決定を言語化
         - 3ヶ月プランで330,000円（税込、モニター価格）と高単価
-      priceLabel: 3ヶ月 330,000円（税込）
+      priceLabel: 3ヶ月330,000円（税込）
       href: 'https://partner.posiwill.jp/'
 ---
 

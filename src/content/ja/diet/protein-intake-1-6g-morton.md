@@ -17,35 +17,35 @@ references:
     title: 'A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults'
     year: 2018
 comparison:
-  title: プロテイン ・ 栄養 補助 の 関連 商品 (将来 アフィ 差し替え 予定)
-  caption: 本記事 は アフィリエイト リンク を 含み ます。 プロテイン の 選択 は 原料 ・ 価格 ・ 味 で。
+  title: プロテイン・栄養補助の関連商品(将来アフィ差し替え予定)
+  caption: 本記事はアフィリエイトリンクを含みます。プロテインの選択は原料・価格・味で。
   rows:
-    - name: Amazon プロテイン ランキング
-      highlight: ホエイ ・ ソイ ・ カゼイン の 定番 を レビュー 数 で 比較 する 入口。
+    - name: Amazon プロテインランキング
+      highlight: ホエイ・ソイ・カゼインの定番をレビュー数で比較する入口。
       bullets:
-        - 1 食 20-25g タンパク質 を 低 コスト で
-        - 国内 ・ 海外 ブランド が 混在
-        - 定期 便 で 単価 を 下げる 選択 肢
+        - 1食 20-25g タンパク質を低コストで
+        - 国内・海外ブランドが混在
+        - 定期便で単価を下げる選択肢
       href: 'https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%83%86%E3%82%A4%E3%83%B3+%E3%83%9B%E3%82%A8%E3%82%A4&tag=sciencepubm06-22'
-      ctaLabel: Amazon で 比較
-      badge: 低 コスト
-    - name: Amazon プロテイン バー
-      highlight: 粉末 が 面倒 な 日 の 代替 、 1 本 15-20g タンパク質。
+      ctaLabel: Amazon で比較
+      badge: 低コスト
+    - name: Amazon プロテインバー
+      highlight: 粉末が面倒な日の代替、1本 15-20g タンパク質。
       bullets:
-        - 持ち 運び 可 、 間食 の 置き 換え に
-        - 1 本 150-250 kcal
-        - 糖 質 量 は 商品 で 幅 あり 、 表示 を 確認
+        - 持ち運び可、間食の置き換えに
+        - 1本150-250 kcal
+        - 糖質量は商品で幅あり、表示を確認
       href: 'https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%83%86%E3%82%A4%E3%83%B3%E3%83%90%E3%83%BC&tag=sciencepubm06-22'
-      ctaLabel: Amazon で 見る
+      ctaLabel: Amazon で見る
     - name: Kindle Unlimited (JP)
-      highlight: 「 筋 肉 ・ 栄養 学」 系 の 書籍 を 月額 固定 で 読み 放題。
+      highlight: 「筋肉・栄養学」系の書籍を月額固定で読み放題。
       bullets:
-        - Morton et al. の 引用 系 書籍 も 対象 多 い
-        - 30 日 無料 体験 あり
-        - 日本語 訳 書 ・ 国内 著者 本 どちら も
-      priceLabel: 月額 980 円
+        - Morton et al. の引用系書籍も対象多い
+        - 30日無料体験あり
+        - 日本語訳書・国内著者本どちらも
+      priceLabel: 月額980円
       href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22'
-      ctaLabel: 30 日 無料 体験
+      ctaLabel: 30日無料体験
 ---
 
 「体重 1kg あたりタンパク質 2g」「3g で本気の増量」 ― ジム系の定番。でも、どこまで摂れば「ちゃんと筋肉になる」のか。
