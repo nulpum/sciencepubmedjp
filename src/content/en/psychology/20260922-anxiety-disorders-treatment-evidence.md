@@ -90,7 +90,7 @@ Publication bias likely affects this literature, as trials showing no difference
 
 Finally, this review examines efficacy—outcomes in research settings with selected patients, trained therapists, and monitored adherence. Effectiveness in real-world clinical practice may differ substantially, with less experienced therapists, more complex patients with multiple comorbidities, and variable treatment fidelity.
 
-# FAQ: CBT vs SSRIs for Treating Anxiety Disorders
+## FAQ: CBT vs SSRIs for Treating Anxiety Disorders
 
 ### What is the most effective first-line treatment for anxiety disorders?
 

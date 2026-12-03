@@ -112,8 +112,6 @@ However, important uncertainties remain. We don't know whether interventions tha
 
 For now, the precautionary principle suggests treating sleep as a pillar of health alongside nutrition and physical activity. Most adults should aim for 7-8 hours, avoid caffeine in the afternoon and evening, and limit screen exposure before bed. These recommendations rest on substantial evidence, even if some questions remain unanswered. In a largely sleep-deprived society, prioritizing adequate sleep may be one of the most effective and underutilized health interventions available.
 
-# FAQ Section
-
 ## FAQ: Sleep Deprivation and Health Risks
 
 ### What is considered sleep deprivation, and how much sleep do adults actually need?
