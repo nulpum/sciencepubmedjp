@@ -37,13 +37,6 @@ comparison:
         - 睡眠 ・ 気分 の セルフ ログ 機能 内蔵
       priceLabel: 月額 1,200 円 〜
       href: 'https://www.awarefy.app/'
-    - name: unlace (アンレース)
-      highlight: チャット 中心 、 公認 心理師 。 1 週間 単位 で プラン 購入。
-      bullets:
-        - 1 週間 制 プラン で 試しやすい
-        - 公認 心理師 ・ 臨床 心理士 が 担当
-        - 顔 を 出さず に 相談 したい 層 に 合う
-      href: 'https://unlace.net/'
     - name: クリニック フォア (心療 内科 オンライン 診療)
       highlight: 診断 と 必要 な ら 薬 の 処方 を 受けたい と き。 保険 診療 対応。
       bullets:
