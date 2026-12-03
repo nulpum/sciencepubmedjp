@@ -9,8 +9,8 @@ const posts = (await getCollection('ja_evidence'))
 ---
 <BaseLayout
   lang="ja"
-  title="Evidence — 購買 直前 型 深掘り (PubMed 根拠 付き)"
-  description="大学院生 の メンタル 、 AGA 治療 、 英文 校正 など 、 お金 と 感情 が 絡む テーマ を PubMed 論文 の 根拠 付き で 比較 ・ 解説。"
+  title="Evidence — 購買直前型深掘り (PubMed 根拠付き)"
+  description="大学院生のメンタル、 AGA 治療、英文校正など、お金と感情が絡むテーマを PubMed 論文の根拠付きで比較・解説。"
   noindex={true}
 >
   <main class="evidence-index">
@@ -20,13 +20,13 @@ const posts = (await getCollection('ja_evidence'))
       </nav>
       <h1>Evidence</h1>
       <p class="evidence-index__lead">
-        お金 や 感情 が 絡む テーマ を 、 PubMed 論文 を 根拠 に 比較 ・ 解説 する シリーズ。
-        医療 ・ 法律 ・ 金融 の 個別 判断 は 専門家 に 相談 して ください。
+        お金や感情が絡むテーマを、 PubMed 論文を根拠に比較・解説するシリーズ。
+        医療・法律・金融の個別判断は専門家に相談してください。
       </p>
     </header>
 
     {posts.length === 0 ? (
-      <p>準備 中 です。</p>
+      <p>準備中です。</p>
     ) : (
       <ul class="evidence-index__list">
         {posts.map((p) => (

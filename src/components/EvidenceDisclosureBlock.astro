@@ -14,42 +14,42 @@ export interface Props {
 }
 const { updatedAt, reviewedBy, references = [], showFull = true, sourceDb = 'pubmed' } = Astro.props;
 ---
-<section class="evidence-disclosure" aria-label="情報源 と 開示">
+<section class="evidence-disclosure" aria-label="情報源と開示">
   <dl>
-    <dt>最終 更新</dt>
+    <dt>最終更新</dt>
     <dd>{updatedAt}</dd>
     {reviewedBy && <>
       <dt>監修</dt>
       <dd>{reviewedBy}</dd>
     </>}
-    <dt>編集 方針</dt>
+    <dt>編集方針</dt>
     <dd>
       {sourceDb === 'arxiv' ? (
         <>
-          本記事 は <a href="https://arxiv.org/" rel="noopener" target="_blank">arXiv</a>
-          ・ NASA ADS 掲載 の 一次 論文 を 主 情報源 と し 、
-          arXiv ID と DOI を 明示 して います。 宇宙 物理 カテゴリ は PubMed 枠 外 の ため 、
-          本 ブロック の 引用 DB が 医学 ・ 生命 科学 カテゴリ と 異なる 点 に ご 注意 ください。
-          詳細 は <a href="/ja/editorial-policy/">編集方針</a> を ご覧 ください。
+          本記事は <a href="https://arxiv.org/" rel="noopener" target="_blank">arXiv</a>
+          ・ NASA ADS 掲載の一次論文を主情報源とし、
+          arXiv ID と DOI を明示しています。宇宙物理カテゴリは PubMed 枠外のため、
+          本ブロックの引用 DB が医学・生命科学カテゴリと異なる点にご注意ください。
+          詳細は <a href="/ja/editorial-policy/">編集方針</a> をご覧ください。
         </>
       ) : (
         <>
-          本記事 は PubMed に 登録 された 査読 済み 論文 を 主 情報源 と し、
-          可能 な 限り 一次 文献 の PMID を 明示 して います。
-          医療 ・ 法律 ・ 金融 の 個別 判断 は 専門家 に 相談 して ください。
+          本記事は PubMed に登録された査読済み論文を主情報源とし、
+          可能な限り一次文献の PMID を明示しています。
+          医療・法律・金融の個別判断は専門家に相談してください。
         </>
       )}
     </dd>
-    <dt>利益 相反 の 開示</dt>
+    <dt>利益相反の開示</dt>
     <dd>
-      本記事 は アフィリエイト リンク (A8.net / バリュ コマース / Amazon アソシエイト 等) を
-      含みます。 リンク 経由 の 購入 ・ 契約 で 運営 に 紹介料 が 支払われる 場合 が あります。
-      紹介 サービス の 選定 は 編集 判断 で 行って おり 、 紹介料 の 多寡 で 推奨 順 を 変える こと は ありません。
+      本記事はアフィリエイトリンク (A8.net / バリュコマース / Amazon アソシエイト等) を
+      含みます。リンク経由の購入・契約で運営に紹介料が支払われる場合があります。
+      紹介サービスの選定は編集判断で行っており、紹介料の多寡で推奨順を変えることはありません。
     </dd>
   </dl>
   {showFull && references.length > 0 && (
     <details class="evidence-disclosure__refs">
-      <summary>参照 文献 ({references.length} 件)</summary>
+      <summary>参照文献 ({references.length} 件)</summary>
       <ol>
         {references.map((r) => (
           <li>

@@ -9,7 +9,7 @@ import rss from '@astrojs/rss';
 type Lang = 'ja' | 'en';
 
 export async function buildRssResponse(site: URL | string | undefined, lang: Lang) {
-  if (!site) throw new Error('astro.config.mjs の site が 未設定');
+  if (!site) throw new Error('astro.config.mjs の site が未設定');
 
   const collections: Array<'ja_biology' | 'ja_psychology' | 'en_biology' | 'en_psychology'> =
     lang === 'ja' ? ['ja_biology', 'ja_psychology'] : ['en_biology', 'en_psychology'];
@@ -29,7 +29,7 @@ export async function buildRssResponse(site: URL | string | undefined, lang: Lan
 
   const title = lang === 'ja' ? 'PubMed Trivia (日本語)' : 'PubMed Trivia (English)';
   const description = lang === 'ja'
-    ? 'PubMed の 論文 を 日本語で わかりやすく 解説。 生物学 と 心理学 の 最新 研究要約。'
+    ? 'PubMed の論文を日本語でわかりやすく解説。生物学と心理学の最新研究要約。'
     : 'Plain-English summaries of PubMed research in biology and psychology.';
 
   return rss({

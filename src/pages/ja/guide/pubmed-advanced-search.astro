@@ -4,7 +4,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 export const prerender = true;
 ---
 <BaseLayout
-  title="PubMed 高度検索 — 演算子・フィールドタグ完全攻略 ｜ PubMed Trivia"
+  title="PubMed 高度検索 — 演算子・フィールドタグ完全攻略｜ PubMed Trivia"
   description="PubMed の検索ノイズを減らすためのフィールドタグ ([title]/[abstract]/[dp]/[mesh])、Boolean 演算子の優先順位、括弧の組み立て、Advanced Search Builder、Clinical Queries、検索履歴の活用までを実例つきで解説。"
   lang="ja"
 >
@@ -61,7 +61,7 @@ export const prerender = true;
       <li><strong>優先順位</strong>: PubMed は <em>左から右へ順に評価</em>します (他のデータベースと違う点)</li>
       <li>意図した組み立てには <strong>必ず括弧</strong> を使いましょう</li>
     </ul>
-    <p>例: うつ病 または 不安症 に対する認知行動療法の論文を探したい場合</p>
+    <p>例: うつ病または不安症に対する認知行動療法の論文を探したい場合</p>
     <ul>
       <li>❌ 誤: <code>depression OR anxiety AND cognitive behavioral therapy</code> (左から → <code>(depression OR anxiety) AND CBT</code> になるが PubMed の仕様に依存して予期しない結果に)</li>
       <li>✅ 正: <code>(depression[tiab] OR anxiety[tiab]) AND "cognitive behavioral therapy"[tiab]</code></li>

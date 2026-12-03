@@ -9,8 +9,8 @@ const posts = (await getCollection('ja_diet'))
 ---
 <BaseLayout
   lang="ja"
-  title="ダイエット 科学 — PubMed 論文 で 読む 断食 ・ プロテイン ・ GLP-1"
-  description="間欠 的 断食 、 タンパク質 摂取 量 、 GLP-1 作動薬 など 、 「 ダイエット の 気 に なる こと 」 を PubMed の RCT と メタ 解析 で 整理 する シリーズ。"
+  title="ダイエット科学 — PubMed 論文で読む断食・プロテイン・ GLP-1"
+  description="間欠的断食、タンパク質摂取量、 GLP-1 作動薬など、「ダイエットの気になること」を PubMed の RCT とメタ解析で整理するシリーズ。"
   noindex={false}
 >
   <main class="diet-index">
@@ -18,18 +18,18 @@ const posts = (await getCollection('ja_diet'))
       <nav class="diet-index__breadcrumb" aria-label="パンくず">
         <a href="/ja/">ホーム</a> {' › '} <a href="/ja/biology/">生物学</a> {' › '} <span>断食・GLP-1 ハブ</span>
       </nav>
-      <h1>ダイエット 科学 <span class="diet-index__badge">テーマ別 ハブ</span></h1>
+      <h1>ダイエット科学 <span class="diet-index__badge">テーマ別ハブ</span></h1>
       <p class="diet-index__lead">
-        断食 ・ タンパク質 ・ 肥満 薬 ・ 腸 内 細菌 ・ 代謝 など 、
-        ダイエット の 「 気 に なる こと 」 を PubMed の RCT と メタ 解析 で 淡々 と 読み 直す シリーズ。
-        生物学 カテゴリ の 下 の テーマ別 ハブ と して 位置 付けて います。
-        ジム 入会 や 流行 ダイエット は 推して いません 。 科学 的 に 効くと 分かって いる 介入 だけ を 整理 し ます。
-        記事 中 の アフィリエイト リンク を 含み ます。
+        断食・タンパク質・肥満薬・腸内細菌・代謝など、
+        ダイエットの「気になること」を PubMed の RCT とメタ解析で淡々と読み直すシリーズ。
+        生物学カテゴリの下のテーマ別ハブとして位置付けています。
+        ジム入会や流行ダイエットは推していません。科学的に効くと分かっている介入だけを整理します。
+        記事中のアフィリエイトリンクを含みます。
       </p>
     </header>
 
     {posts.length === 0 ? (
-      <p>準備 中 です。</p>
+      <p>準備中です。</p>
     ) : (
       <ul class="diet-index__list">
         {posts.map((p) => (

@@ -17,13 +17,13 @@ const { lang, tags = [] } = Astro.props;
 
 // tag → (hub slug, hub 利用可能 言語 set, 日本語ラベル, 英語ラベル)
 const TAG_TO_HUB: Array<{ tags: string[]; slug: string; langs: Array<'ja' | 'en'>; jaLabel: string; enLabel: string; icon: string }> = [
-  { tags: ['gut-microbiome', 'probiotics', 'microbiome', 'immunity'], slug: 'gut-microbiome', langs: ['ja', 'en'], jaLabel: '腸内フローラ ハブ', enLabel: 'Gut Microbiome Hub', icon: '🦠' },
+  { tags: ['gut-microbiome', 'probiotics', 'microbiome', 'immunity'], slug: 'gut-microbiome', langs: ['ja', 'en'], jaLabel: '腸内フローラハブ', enLabel: 'Gut Microbiome Hub', icon: '🦠' },
   { tags: ['adhd', 'attention-deficit'], slug: 'adhd', langs: ['ja', 'en'], jaLabel: 'ADHD ハブ', enLabel: 'ADHD Hub', icon: '🧠' },
   { tags: ['cbt', 'cognitive-behavioral-therapy', 'therapy'], slug: 'cbt', langs: ['ja', 'en'], jaLabel: 'CBT ハブ', enLabel: 'CBT Hub', icon: '🛋️' },
-  { tags: ['exercise', 'physical-activity', 'workout'], slug: 'exercise', langs: ['ja', 'en'], jaLabel: '運動 ハブ', enLabel: 'Exercise Hub', icon: '🏃' },
-  { tags: ['sleep', 'insomnia', 'circadian'], slug: 'sleep', langs: ['ja', 'en'], jaLabel: '睡眠 ハブ', enLabel: 'Sleep Hub', icon: '😴' },
-  { tags: ['longevity', 'aging', 'lifespan'], slug: 'longevity', langs: ['en'], jaLabel: '長寿 ハブ', enLabel: 'Longevity Hub', icon: '⏳' },
-  { tags: ['mental-health', 'depression', 'anxiety', 'mood'], slug: 'mental-health', langs: ['en'], jaLabel: 'メンタルヘルス ハブ', enLabel: 'Mental Health Hub', icon: '💭' },
+  { tags: ['exercise', 'physical-activity', 'workout'], slug: 'exercise', langs: ['ja', 'en'], jaLabel: '運動ハブ', enLabel: 'Exercise Hub', icon: '🏃' },
+  { tags: ['sleep', 'insomnia', 'circadian'], slug: 'sleep', langs: ['ja', 'en'], jaLabel: '睡眠ハブ', enLabel: 'Sleep Hub', icon: '😴' },
+  { tags: ['longevity', 'aging', 'lifespan'], slug: 'longevity', langs: ['en'], jaLabel: '長寿ハブ', enLabel: 'Longevity Hub', icon: '⏳' },
+  { tags: ['mental-health', 'depression', 'anxiety', 'mood'], slug: 'mental-health', langs: ['en'], jaLabel: 'メンタルヘルスハブ', enLabel: 'Mental Health Hub', icon: '💭' },
 ];
 
 const tagSet = new Set(tags);
@@ -34,12 +34,12 @@ const matchedHubs = TAG_TO_HUB
 ---
 
 {matchedHubs.length > 0 && (
-  <nav class="hub-backlinks" aria-label={lang === 'ja' ? '関連 ハブ' : 'Related hubs'}>
+  <nav class="hub-backlinks" aria-label={lang === 'ja' ? '関連ハブ' : 'Related hubs'}>
     {matchedHubs.map((h) => (
       <a href={`/${lang}/hub/${h.slug}/`} class="hub-backlink">
         <span class="hub-backlink__icon">{h.icon}</span>
         <span class="hub-backlink__label">
-          {lang === 'ja' ? `${h.jaLabel} で 関連記事 を 読む` : `Read more in the ${h.enLabel}`}
+          {lang === 'ja' ? `${h.jaLabel} で関連記事を読む` : `Read more in the ${h.enLabel}`}
         </span>
         <span class="hub-backlink__arrow" aria-hidden="true">→</span>
       </a>

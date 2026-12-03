@@ -23,28 +23,28 @@ function pickReadingCta(topics: string[]): { href: string; title: string; cta: s
   if (topics.includes('mental-health')) {
     return {
       href: '//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789847&pid=892757783',
-      title: '読んで もらえて 嬉しい です。 疲れ すぎる 前 に 、 相談 先 の 一覧 を 見ても いい かも',
-      cta: '相談 窓口 の 一覧 を 見る',
+      title: '読んでもらえて嬉しいです。疲れすぎる前に、相談先の一覧を見てもいいかも',
+      cta: '相談窓口の一覧を見る',
     };
   }
   if (topics.includes('aga') || topics.includes('aesthetic')) {
     return {
       href: 'https://px.a8.net/svt/ejp?a8mat=4BGTLQ+N7XDE+1WP2+69WPU',
-      title: '比較 を 読み終えた ところ で 、 無料 カウンセリング の 流れ も 見て おく',
-      cta: '無料 カウンセリング の 比較 へ',
+      title: '比較を読み終えたところで、無料カウンセリングの流れも見ておく',
+      cta: '無料カウンセリングの比較へ',
     };
   }
   if (topics.includes('academic-publishing')) {
     return {
       href: 'https://www.editage.jp/',
-      title: '投稿 直前 なら 、 英文 校正 サービス の 見積もり を 先 に 取って おく',
-      cta: '見積もり を 依頼 する',
+      title: '投稿直前なら、英文校正サービスの見積もりを先に取っておく',
+      cta: '見積もりを依頼する',
     };
   }
   // 既定: Prime Student
   return {
     href: 'https://www.amazon.co.jp/amazonprime/student?tag=sciencepubm06-22',
-    title: '関連 書籍 を 探す なら Prime Student 6ヶ月 無料体験',
+    title: '関連書籍を探すなら Prime Student 6ヶ月無料体験',
     cta: '試す',
   };
 }
@@ -99,7 +99,7 @@ const floatingVariant = pickFloatingVariant(post.data.topics ?? []);
 
     {post.data.comparison && (
       <EvidenceComparisonTable
-        title={post.data.comparison.title ?? 'サービス 比較'}
+        title={post.data.comparison.title ?? 'サービス比較'}
         caption={post.data.comparison.caption}
         rows={post.data.comparison.rows}
         variant={`evidence-${post.id}-comparison`}

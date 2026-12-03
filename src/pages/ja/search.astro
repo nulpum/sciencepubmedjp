@@ -42,14 +42,14 @@ export const prerender = true;
 ---
 <BaseLayout
   title={`記事を検索 (全 ${total} 本)`}
-  description="PubMed Trivia の全記事から キーワードで検索。心理学 / 生物学 の科学トリビアを 掘り出せます。"
+  description="PubMed Trivia の全記事からキーワードで検索。心理学 / 生物学の科学トリビアを掘り出せます。"
   lang="ja"
 >
   <div class="search-page">
     <header class="search-page__header">
       <p class="search-page__breadcrumb"><a href="/ja/">ホーム</a> › 記事を検索</p>
       <h1>🔍 記事を検索</h1>
-      <p class="search-page__intro">全 <strong>{total}</strong> 本 の 論文トリビアから、キーワードで検索できます。</p>
+      <p class="search-page__intro">全 <strong>{total}</strong> 本の論文トリビアから、キーワードで検索できます。</p>
     </header>
 
     <div class="search-box">
@@ -67,7 +67,7 @@ export const prerender = true;
         <button type="button" class="chip" data-cat="psychology">心理学</button>
         <button type="button" class="chip" data-cat="biology">生物学</button>
       </div>
-      <p class="search-box__hint" id="search-hint">全 {total} 本 を表示中</p>
+      <p class="search-box__hint" id="search-hint">全 {total} 本を表示中</p>
     </div>
 
     <ul id="search-results" class="search-results" aria-live="polite"></ul>
@@ -154,8 +154,8 @@ export const prerender = true;
         results.appendChild(frag);
         var poolTotal = pool.length;
         hint.textContent = toks.length === 0
-          ? '全 ' + poolTotal + ' 本 を表示中 (先頭 ' + Math.min(matched.length, MAX) + ' 件)'
-          : matched.length + ' 件 ヒット' + (matched.length === MAX ? ' (先頭 ' + MAX + ' 件)' : '');
+          ? '全 ' + poolTotal + ' 本を表示中 (先頭 ' + Math.min(matched.length, MAX) + ' 件)'
+          : matched.length + ' 件ヒット' + (matched.length === MAX ? ' (先頭 ' + MAX + ' 件)' : '');
 
         if (toks.length > 0 && typeof gtag === 'function') {
           gtag('event', 'search_query', {

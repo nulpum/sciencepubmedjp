@@ -61,8 +61,8 @@ const gyouInUse = new Set<string>();
 for (const e of entries) gyouInUse.add(gyouOf(e.yomi));
 ---
 <BaseLayout
-  title="PubMed 日英辞書 — 303用語 ｜ MeSH確認済み・論文数付き ｜ PubMed Trivia"
-  description={`研究・統計、生物学、心理学、看護・薬学 の 日英 専門用語 ${entries.length}語 を 50音順 ・ カテゴリ別 に 掲載。MeSH確認・PubMed掲載論文数・コピペ用検索クエリ・最新論文付き。`}
+  title="PubMed 日英辞書 — 303用語｜ MeSH確認済み・論文数付き｜ PubMed Trivia"
+  description={`研究・統計、生物学、心理学、看護・薬学の日英専門用語 ${entries.length}語を 50音順・カテゴリ別に掲載。MeSH確認・PubMed掲載論文数・コピペ用検索クエリ・最新論文付き。`}
   lang="ja"
   noindex={!indexable}
 >
@@ -70,8 +70,8 @@ for (const e of entries) gyouInUse.add(gyouOf(e.yomi));
     <header>
       <h1>PubMed 日英辞書</h1>
       <p class="lede">
-        PubMedで論文を探すときに必要な専門用語 {entries.length}語 を 日本語⇔英語 で引ける辞書。
-        用語ごとに MeSH確認 ・ 掲載論文数 ・ コピペ用検索クエリ ・ 最新論文 を掲載。
+        PubMedで論文を探すときに必要な専門用語 {entries.length}語を日本語⇔英語で引ける辞書。
+        用語ごとに MeSH確認・掲載論文数・コピペ用検索クエリ・最新論文を掲載。
       </p>
       <p class="stats">
         {Object.entries(byCategory).map(([k, v], i) => (

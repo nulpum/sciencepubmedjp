@@ -9,27 +9,27 @@ const posts = (await getCollection('ja_astrophysics'))
 ---
 <BaseLayout
   lang="ja"
-  title="宇宙 物理 — arXiv / NASA ADS で 読む JWST ・ ブラック ホール ・ 重力波"
-  description="系外 惑星 (JWST) ・ ブラック ホール 初撮影 (EHT) ・ 重力 波 検出 (LIGO) など 、 宇宙 物理 の 大発見 を arXiv ・ NASA ADS の 一次 論文 から 日本語 で 読む シリーズ。"
+  title="宇宙物理 — arXiv / NASA ADS で読む JWST ・ブラックホール・重力波"
+  description="系外惑星 (JWST) ・ブラックホール初撮影 (EHT) ・重力波検出 (LIGO) など、宇宙物理の大発見を arXiv ・ NASA ADS の一次論文から日本語で読むシリーズ。"
   noindex={false}
 >
   <main class="astro-index">
     <header>
       <nav class="astro-index__breadcrumb" aria-label="パンくず">
-        <a href="/ja/">ホーム</a> {' › '} <span>宇宙 物理</span>
+        <a href="/ja/">ホーム</a> {' › '} <span>宇宙物理</span>
       </nav>
-      <h1>宇宙 物理 <span class="astro-index__badge">arXiv / NASA ADS 準拠</span></h1>
+      <h1>宇宙物理 <span class="astro-index__badge">arXiv / NASA ADS 準拠</span></h1>
       <p class="astro-index__lead">
-        系外 惑星 (JWST) ・ ブラック ホール 初撮影 (EHT) ・ 重力 波 検出 (LIGO) など 、
-        宇宙 物理 の 大発見 を 一次 論文 (arXiv ・ NASA ADS 掲載) から 日本語 で 淡々 と 読み 解く シリーズ。
-        医学 ・ 生命 科学 中心 の サイト 本体 とは 引用 DB が 異なり 、 本 カテゴリ の み arXiv ID と DOI を 併記 して います
-        (<a href="/ja/editorial-policy/">編集方針</a> も ご覧 ください)。
-        記事 中 の アフィリエイト リンク を 含み ます。
+        系外惑星 (JWST) ・ブラックホール初撮影 (EHT) ・重力波検出 (LIGO) など、
+        宇宙物理の大発見を一次論文 (arXiv ・ NASA ADS 掲載) から日本語で淡々と読み解くシリーズ。
+        医学・生命科学中心のサイト本体とは引用 DB が異なり、本カテゴリのみ arXiv ID と DOI を併記しています
+        (<a href="/ja/editorial-policy/">編集方針</a> もご覧ください)。
+        記事中のアフィリエイトリンクを含みます。
       </p>
     </header>
 
     {posts.length === 0 ? (
-      <p>準備 中 です。</p>
+      <p>準備中です。</p>
     ) : (
       <ul class="astro-index__list">
         {posts.map((p) => (

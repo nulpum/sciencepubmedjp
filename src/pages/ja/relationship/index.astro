@@ -9,26 +9,26 @@ const posts = (await getCollection('ja_relationship'))
 ---
 <BaseLayout
   lang="ja"
-  title="恋愛 科学 — PubMed 論文 で 読む 恋愛 ・ 結婚 ・ 愛着"
-  description="結婚 ・ マッチング アプリ ・ 愛着 スタイル ・ 恋 の 脳 など 、 恋愛 の 「 科学 的 な 実際 」 を PubMed 論文 を 引いて 淡々 と 解説。"
+  title="恋愛科学 — PubMed 論文で読む恋愛・結婚・愛着"
+  description="結婚・マッチングアプリ・愛着スタイル・恋の脳など、恋愛の「科学的な実際」を PubMed 論文を引いて淡々と解説。"
   noindex={false}
 >
   <main class="relationship-index">
     <header>
       <nav class="relationship-index__breadcrumb" aria-label="パンくず">
-        <a href="/ja/">ホーム</a> {' › '} <a href="/ja/psychology/">心理学</a> {' › '} <span>愛着・恋愛 ハブ</span>
+        <a href="/ja/">ホーム</a> {' › '} <a href="/ja/psychology/">心理学</a> {' › '} <span>愛着・恋愛ハブ</span>
       </nav>
-      <h1>恋愛 科学 <span class="relationship-index__badge">テーマ別 ハブ</span></h1>
+      <h1>恋愛科学 <span class="relationship-index__badge">テーマ別ハブ</span></h1>
       <p class="relationship-index__lead">
-        結婚 ・ マッチング アプリ ・ 愛着 ・ 恋 の 脳 など 、
-        「 恋愛 の 気 に なる こと 」 を PubMed 論文 を 引いて 淡々 と 解説 する シリーズ。
-        心理学 カテゴリ の 下 の テーマ別 ハブ と して 位置 付けて います。
-        記事 中 の アフィリエイト リンク を 含み ます。
+        結婚・マッチングアプリ・愛着・恋の脳など、
+        「恋愛の気になること」を PubMed 論文を引いて淡々と解説するシリーズ。
+        心理学カテゴリの下のテーマ別ハブとして位置付けています。
+        記事中のアフィリエイトリンクを含みます。
       </p>
     </header>
 
     {posts.length === 0 ? (
-      <p>準備 中 です。</p>
+      <p>準備中です。</p>
     ) : (
       <ul class="relationship-index__list">
         {posts.map((p) => (

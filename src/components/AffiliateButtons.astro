@@ -103,7 +103,7 @@ const extras = links.filter((l) => !primaryUrls.has(l.url));
 // variant 別の見出し
 const labels = {
   ja: {
-    top: { emoji: '🎁', title: '学生限定 無料体験が使えます', sub: '読書で論文理解を深めるなら:' },
+    top: { emoji: '🎁', title: '学生限定無料体験が使えます', sub: '読書で論文理解を深めるなら:' },
     mid: { emoji: '📖', title: '読み方を広げる無料体験', sub: 'ここまで読んで気になったら:' },
     bottom: { emoji: '🔍', title: 'この研究を掘り下げる', sub: 'Amazon の学生向け無料体験と関連書籍で深く学べます:' },
   },
@@ -116,7 +116,7 @@ const labels = {
 const t = labels[lang][variant];
 const disclosureShort = lang === 'ja' ? '#PR / アフィリエイトリンク' : '#PR / affiliate links';
 const disclosureFull = lang === 'ja'
-  ? '#PR / 本サイトは Amazon アソシエイトおよび もしもアフィリエイト経由の楽天ブックスに参加しており、リンク経由の購入または無料体験登録で紹介料を受け取ることがあります (ユーザーの支払いは変わりません)'
+  ? '#PR / 本サイトは Amazon アソシエイトおよびもしもアフィリエイト経由の楽天ブックスに参加しており、リンク経由の購入または無料体験登録で紹介料を受け取ることがあります (ユーザーの支払いは変わりません)'
   : '#PR / This site participates in Amazon Associates and Rakuten Books (via Moshimo Affiliate). Purchases or free-trial signups via these links may earn us a small commission at no extra cost to you.';
 ---
 {primaries.length > 0 && (

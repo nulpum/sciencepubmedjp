@@ -21,7 +21,7 @@ export interface Props {
   rows: ComparisonRow[];
   variant: string;            // A/B 計測 用 の キー (記事 slug + section)
 }
-const { title = 'サービス 比較', caption, rows, variant } = Astro.props;
+const { title = 'サービス比較', caption, rows, variant } = Astro.props;
 ---
 <section class="asp-compare" data-ad-variant={variant} data-ad-placement="comparison-table">
   <h3 class="asp-compare__title">{title}</h3>
@@ -46,7 +46,7 @@ const { title = 'サービス 比較', caption, rows, variant } = Astro.props;
           rel="sponsored nofollow noopener"
           target="_blank"
         >
-          {r.ctaLabel ?? '公式 サイト へ'} →
+          {r.ctaLabel ?? '公式サイトへ'} →
           <span class="asp-compare__pr">{r.prNote ?? '#PR'}</span>
         </a>
       </div>

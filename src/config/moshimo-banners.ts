@@ -60,14 +60,14 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
     label: 'スタアカ (データサイエンス、320x180) 成果 ¥30,000',
     category: 'education',
     weight: 5,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800877&p_id=3953&pc_id=9863&pl_id=54912" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/3471/000000054912.png" width="320" height="180" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="スタアカ データサイエンス"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800877&p_id=3953&pc_id=9863&pl_id=54912" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800877&p_id=3953&pc_id=9863&pl_id=54912" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/3471/000000054912.png" width="320" height="180" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="スタアカデータサイエンス"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800877&p_id=3953&pc_id=9863&pl_id=54912" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-daytra',
     label: 'デイトラ (プログラミング等、468x60) 成果 ¥5,000',
     category: 'education',
     weight: 4,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800903&p_id=3554&pc_id=8575&pl_id=51507" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2965/000000051507.png" width="468" height="60" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="デイトラ プログラミング"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800903&p_id=3554&pc_id=8575&pl_id=51507" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800903&p_id=3554&pc_id=8575&pl_id=51507" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2965/000000051507.png" width="468" height="60" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="デイトラプログラミング"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800903&p_id=3554&pc_id=8575&pl_id=51507" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-posiwill',
@@ -110,14 +110,14 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
     label: 'トーキングマラソン (スピーキング英会話、600x600) 成果 ¥410',
     category: 'education',
     weight: 3,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5804419&p_id=7717&pc_id=22349&pl_id=96325" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/6249/000000096325.jpg" width="600" height="600" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="トーキングマラソン 英会話"></a><img src="//i.moshimo.com/af/i/impression?a_id=5804419&p_id=7717&pc_id=22349&pl_id=96325" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5804419&p_id=7717&pc_id=22349&pl_id=96325" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/6249/000000096325.jpg" width="600" height="600" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="トーキングマラソン英会話"></a><img src="//i.moshimo.com/af/i/impression?a_id=5804419&p_id=7717&pc_id=22349&pl_id=96325" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-sakucareer',
     label: 'サクキャリマッチ (キャリアコーチング、300x250) 成果 ¥5,000',
     category: 'career',
     weight: 4,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5804461&p_id=7239&pc_id=20766&pl_id=91255" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/6719/000000091255.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="サクキャリマッチ キャリアコーチング"></a><img src="//i.moshimo.com/af/i/impression?a_id=5804461&p_id=7239&pc_id=20766&pl_id=91255" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5804461&p_id=7239&pc_id=20766&pl_id=91255" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/6719/000000091255.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="サクキャリマッチキャリアコーチング"></a><img src="//i.moshimo.com/af/i/impression?a_id=5804461&p_id=7239&pc_id=20766&pl_id=91255" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-wintech',
@@ -156,9 +156,9 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
   // ==================== 追加 15 個 (2026-09-15、rotation 33 個化 — audience-fit 全部) ====================
   {
     id: 'banner-techgym',
-    label: 'テックジム 教材一括 (548x150) 成果 ¥55,000',
+    label: 'テックジム教材一括 (548x150) 成果 ¥55,000',
     category: 'education',
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800874&p_id=2826&pc_id=6435&pl_id=71611" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2083/000000071611.png" width="548" height="150" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="テックジム プログラミング教材"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800874&p_id=2826&pc_id=6435&pl_id=71611" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800874&p_id=2826&pc_id=6435&pl_id=71611" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2083/000000071611.png" width="548" height="150" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="テックジムプログラミング教材"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800874&p_id=2826&pc_id=6435&pl_id=71611" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-programminghacks',
@@ -228,7 +228,7 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
     id: 'banner-lolipop',
     label: 'ロリポップ (300x250) 成果 ¥100-10,000',
     category: 'dev',
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800992&p_id=16&pc_id=16&pl_id=30623" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0003/000000030623.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="ロリポップ レンタルサーバー"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800992&p_id=16&pc_id=16&pl_id=30623" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800992&p_id=16&pc_id=16&pl_id=30623" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0003/000000030623.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="ロリポップレンタルサーバー"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800992&p_id=16&pc_id=16&pl_id=30623" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-peraichi',
@@ -266,9 +266,9 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
   },
   {
     id: 'banner-furicon',
-    label: 'フリコン フリーランスIT案件 (640x320) 成果 ¥30,000',
+    label: 'フリコンフリーランスIT案件 (640x320) 成果 ¥30,000',
     category: 'career',
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800933&p_id=3841&pc_id=9491&pl_id=57708" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/3294/000000057708.png" width="640" height="320" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="フリコン フリーランスIT案件"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800933&p_id=3841&pc_id=9491&pl_id=57708" width="1" height="1" style="border:none;" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800933&p_id=3841&pc_id=9491&pl_id=57708" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/3294/000000057708.png" width="640" height="320" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="フリコンフリーランスIT案件"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800933&p_id=3841&pc_id=9491&pl_id=57708" width="1" height="1" style="border:none;" alt="">',
   },
   {
     id: 'banner-tenshoku-agent-navi',
@@ -291,7 +291,7 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
     label: 'スリーププランナー (睡眠資格、300x250) 成果 ¥2,400',
     category: 'other',
     weight: 0,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5804448&p_id=7407&pc_id=21345&pl_id=93165" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2361/000000093165.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="スリーププランナー 睡眠資格"></a><img src="//i.moshimo.com/af/i/impression?a_id=5804448&p_id=7407&pc_id=21345&pl_id=93165" width="1" height="1" style="border:none;" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5804448&p_id=7407&pc_id=21345&pl_id=93165" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2361/000000093165.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="スリーププランナー睡眠資格"></a><img src="//i.moshimo.com/af/i/impression?a_id=5804448&p_id=7407&pc_id=21345&pl_id=93165" width="1" height="1" style="border:none;" alt="">',
   },
   {
     id: 'banner-digihari-3dcg',
@@ -310,13 +310,13 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
     label: 'もしも無料会員登録 (300x250) 成果 ¥10,000 (広告主) / ¥500 (メディア)',
     category: 'other',
     weight: 0,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5812489&p_id=1&pc_id=1&pl_id=19213" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0001/000000019213.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="もしもアフィリエイト 無料会員登録"></a><img src="//i.moshimo.com/af/i/impression?a_id=5812489&p_id=1&pc_id=1&pl_id=19213" width="1" height="1" style="border:none;" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5812489&p_id=1&pc_id=1&pl_id=19213" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0001/000000019213.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="もしもアフィリエイト無料会員登録"></a><img src="//i.moshimo.com/af/i/impression?a_id=5812489&p_id=1&pc_id=1&pl_id=19213" width="1" height="1" style="border:none;" alt="">',
   },
   {
     id: 'banner-marketer-agent',
     label: 'MarketerAgent クリエイティブ (フリーランス、300x250) 成果 ¥3,080',
     category: 'career',
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800951&p_id=5243&pc_id=14218&pl_id=69279" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2722/000000069279.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="MarketerAgent クリエイティブ フリーランス"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800951&p_id=5243&pc_id=14218&pl_id=69279" width="1" height="1" style="border:none;" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5800951&p_id=5243&pc_id=14218&pl_id=69279" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2722/000000069279.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="MarketerAgent クリエイティブフリーランス"></a><img src="//i.moshimo.com/af/i/impression?a_id=5800951&p_id=5243&pc_id=14218&pl_id=69279" width="1" height="1" style="border:none;" alt="">',
   },
   // ==================== 2026-10-11 追加 (高価値案件 17 本) ====================
   {
@@ -434,10 +434,10 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
   // ==================== 2026-11-07 追加 (碧推薦学院 + Workful) ====================
   {
     id: 'banner-aoi-suisen-gakuin',
-    label: '碧推薦学院 (総合型選抜・推薦入試 塾、テキストリンク) 成果 ¥8,000',
+    label: '碧推薦学院 (総合型選抜・推薦入試塾、テキストリンク) 成果 ¥8,000',
     category: 'education',
     weight: 3,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5804415&p_id=7730&pc_id=22384&pl_id=96342" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank" style="display:inline-block;padding:10px 16px;background:#1a365d;color:white;border-radius:6px;text-decoration:none;font-weight:600;">🎓 碧推薦学院 の 無料受験相談 を 予約する</a><img src="//i.moshimo.com/af/i/impression?a_id=5804415&p_id=7730&pc_id=22384&pl_id=96342" width="1" height="1" style="border:none;" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5804415&p_id=7730&pc_id=22384&pl_id=96342" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank" style="display:inline-block;padding:10px 16px;background:#1a365d;color:white;border-radius:6px;text-decoration:none;font-weight:600;">🎓 碧推薦学院の無料受験相談を予約する</a><img src="//i.moshimo.com/af/i/impression?a_id=5804415&p_id=7730&pc_id=22384&pl_id=96342" width="1" height="1" style="border:none;" alt="">',
   },
   {
     id: 'banner-workful',
@@ -453,17 +453,17 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
   // 🟡 低 単価 刺さる 5件 (weight 2): 個人サイト運営 / 起業 / 税理士
   {
     id: 'banner-reflame-hiclass',
-    label: 'REFLAME 20代ハイクラス向け 無料キャリア相談 (300x250) 成果 ¥15,000',
+    label: 'REFLAME 20代ハイクラス向け無料キャリア相談 (300x250) 成果 ¥15,000',
     category: 'career',
     weight: 5,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909684&p_id=7790&pc_id=22577&pl_id=97113" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/7568/000000097113.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="REFLAME 20代ハイクラス キャリア相談"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909684&p_id=7790&pc_id=22577&pl_id=97113" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909684&p_id=7790&pc_id=22577&pl_id=97113" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/7568/000000097113.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="REFLAME 20代ハイクラスキャリア相談"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909684&p_id=7790&pc_id=22577&pl_id=97113" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-reflame-es',
-    label: 'REFLAME 企業別ES添削 就活支援 (300x250) 成果 ¥10,000',
+    label: 'REFLAME 企業別ES添削就活支援 (300x250) 成果 ¥10,000',
     category: 'career',
     weight: 5,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909682&p_id=7789&pc_id=22575&pl_id=97096" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/7568/000000097096.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="REFLAME 企業別ES添削 就活支援"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909682&p_id=7789&pc_id=22575&pl_id=97096" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909682&p_id=7789&pc_id=22575&pl_id=97096" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/7568/000000097096.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="REFLAME 企業別ES添削就活支援"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909682&p_id=7789&pc_id=22575&pl_id=97096" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-ai-oni-kanri',
@@ -481,24 +481,24 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
   },
   {
     id: 'banner-kotora',
-    label: 'コトラ 人材紹介ハイクラス転職 (300x250) 成果 ¥8,000',
+    label: 'コトラ人材紹介ハイクラス転職 (300x250) 成果 ¥8,000',
     category: 'career',
     weight: 5,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910132&p_id=3316&pc_id=7865&pl_id=47254" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2688/000000047254.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="コトラ 人材紹介ハイクラス転職"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910132&p_id=3316&pc_id=7865&pl_id=47254" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910132&p_id=3316&pc_id=7865&pl_id=47254" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2688/000000047254.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="コトラ人材紹介ハイクラス転職"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910132&p_id=3316&pc_id=7865&pl_id=47254" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-gakkai-poster',
     label: '学会ポスタードットコム (300x250) 成果 10% — 研究者直撃',
     category: 'other',
     weight: 5,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909951&p_id=5152&pc_id=13967&pl_id=68975" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/4713/000000068975.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="学会ポスタードットコム 学会ポスター注文"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909951&p_id=5152&pc_id=13967&pl_id=68975" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909951&p_id=5152&pc_id=13967&pl_id=68975" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/4713/000000068975.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="学会ポスタードットコム学会ポスター注文"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909951&p_id=5152&pc_id=13967&pl_id=68975" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-sasaeru',
-    label: 'ササエル インフラエンジニアスクール (300x250) 成果 39%',
+    label: 'ササエルインフラエンジニアスクール (300x250) 成果 39%',
     category: 'education',
     weight: 4,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910074&p_id=3930&pc_id=9785&pl_id=54409" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0437/000000054409.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="ササエル インフラエンジニアスクール"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910074&p_id=3930&pc_id=9785&pl_id=54409" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910074&p_id=3930&pc_id=9785&pl_id=54409" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0437/000000054409.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="ササエルインフラエンジニアスクール"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910074&p_id=3930&pc_id=9785&pl_id=54409" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-zero-to-one-aws',
@@ -509,21 +509,21 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
   },
   {
     id: 'banner-akapon',
-    label: 'アカポン 校正ツール (300x250) 成果 80% — 論文校正',
+    label: 'アカポン校正ツール (300x250) 成果 80% — 論文校正',
     category: 'ai-tools',
     weight: 5,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910215&p_id=1791&pc_id=3433&pl_id=32643" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/1128/000000032643.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="アカポン 校正ツール 論文校正"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910215&p_id=1791&pc_id=3433&pl_id=32643" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910215&p_id=1791&pc_id=3433&pl_id=32643" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/1128/000000032643.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="アカポン校正ツール論文校正"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910215&p_id=1791&pc_id=3433&pl_id=32643" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-shodo',
     label: 'Shodo AI校正・執筆 (300x300) 成果 25% — 論文推敲',
     category: 'ai-tools',
     weight: 5,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910095&p_id=3783&pc_id=9304&pl_id=52973" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/3159/000000052973.png" width="300" height="300" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="Shodo AI校正・執筆 論文推敲"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910095&p_id=3783&pc_id=9304&pl_id=52973" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910095&p_id=3783&pc_id=9304&pl_id=52973" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/3159/000000052973.png" width="300" height="300" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="Shodo AI校正・執筆論文推敲"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910095&p_id=3783&pc_id=9304&pl_id=52973" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-zapass-career-v2',
-    label: 'ZaPASSコーチングキャリア 無料事前面談 (300x300) 成果 ¥11,000',
+    label: 'ZaPASSコーチングキャリア無料事前面談 (300x300) 成果 ¥11,000',
     category: 'career',
     weight: 3,
     html: '<a href="//af.moshimo.com/af/c/click?a_id=5909908&p_id=5864&pc_id=16276&pl_id=75267" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/5357/000000075267.png" width="300" height="300" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="ZaPASS コーチングキャリア"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909908&p_id=5864&pc_id=16276&pl_id=75267" width="1" height="1" style="border:none;" loading="lazy" alt="">',
@@ -533,7 +533,7 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
     label: '出会えるエージェント診断 (600x500) 成果 ¥4,615',
     category: 'career',
     weight: 3,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909668&p_id=7838&pc_id=22734&pl_id=97605" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/6249/000000097605.jpg" width="600" height="500" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="出会えるエージェント診断 転職LINE"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909668&p_id=7838&pc_id=22734&pl_id=97605" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909668&p_id=7838&pc_id=22734&pl_id=97605" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/6249/000000097605.jpg" width="600" height="500" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="出会えるエージェント診断転職LINE"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909668&p_id=7838&pc_id=22734&pl_id=97605" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-fullme',
@@ -551,10 +551,10 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
   },
   {
     id: 'banner-it-kyujin-navi',
-    label: 'IT求人ナビ フリーランス (300x250) 成果 ¥13,000',
+    label: 'IT求人ナビフリーランス (300x250) 成果 ¥13,000',
     category: 'career',
     weight: 3,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910154&p_id=3026&pc_id=6979&pl_id=38472" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2440/000000038472.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="IT求人ナビ フリーランス"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910154&p_id=3026&pc_id=6979&pl_id=38472" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910154&p_id=3026&pc_id=6979&pl_id=38472" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2440/000000038472.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="IT求人ナビフリーランス"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910154&p_id=3026&pc_id=6979&pl_id=38472" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-speek',
@@ -586,10 +586,10 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
   },
   {
     id: 'banner-digipro',
-    label: 'デジプロ 広告運用スクール (300x250) 成果 ¥1,153-¥12,000',
+    label: 'デジプロ広告運用スクール (300x250) 成果 ¥1,153-¥12,000',
     category: 'education',
     weight: 2,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910160&p_id=2929&pc_id=6736&pl_id=37537" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2358/000000037537.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="デジプロ 広告運用スクール"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910160&p_id=2929&pc_id=6736&pl_id=37537" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910160&p_id=2929&pc_id=6736&pl_id=37537" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/2358/000000037537.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="デジプロ広告運用スクール"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910160&p_id=2929&pc_id=6736&pl_id=37537" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-nobilista',
@@ -600,30 +600,30 @@ export const MOSHIMO_BANNERS: MoshimoBanner[] = [
   },
   {
     id: 'banner-zeirishi-dotcom',
-    label: '税理士ドットコム 税理士探し (300x250) 成果 ¥2,500-¥15,000',
+    label: '税理士ドットコム税理士探し (300x250) 成果 ¥2,500-¥15,000',
     category: 'other',
     weight: 2,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910234&p_id=938&pc_id=1198&pl_id=30264" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0290/000000030264.gif" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="税理士ドットコム 税理士探し"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910234&p_id=938&pc_id=1198&pl_id=30264" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910234&p_id=938&pc_id=1198&pl_id=30264" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0290/000000030264.gif" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="税理士ドットコム税理士探し"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910234&p_id=938&pc_id=1198&pl_id=30264" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-yayoi-kaigyo',
-    label: '弥生 起業・開業ナビ (300x250) 成果 ¥900-¥10,000',
+    label: '弥生起業・開業ナビ (300x250) 成果 ¥900-¥10,000',
     category: 'other',
     weight: 2,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909965&p_id=5148&pc_id=13952&pl_id=71492" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0275/000000071492.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="弥生 起業・開業ナビ"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909965&p_id=5148&pc_id=13952&pl_id=71492" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909965&p_id=5148&pc_id=13952&pl_id=71492" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0275/000000071492.jpg" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="弥生起業・開業ナビ"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909965&p_id=5148&pc_id=13952&pl_id=71492" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-mf-cloud-kaisha',
-    label: 'マネーフォワード 会社設立 (300x250) 成果 ¥1,230',
+    label: 'マネーフォワード会社設立 (300x250) 成果 ¥1,230',
     category: 'other',
     weight: 2,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910135&p_id=3213&pc_id=7539&pl_id=63526" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0253/000000063526.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="マネーフォワード 会社設立"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910135&p_id=3213&pc_id=7539&pl_id=63526" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5910135&p_id=3213&pc_id=7539&pl_id=63526" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/0253/000000063526.png" width="300" height="250" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="マネーフォワード会社設立"></a><img src="//i.moshimo.com/af/i/impression?a_id=5910135&p_id=3213&pc_id=7539&pl_id=63526" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
   {
     id: 'banner-eigo-love',
-    label: '英語句ラブ 英文暗記 (600x600) 成果 30%',
+    label: '英語句ラブ英文暗記 (600x600) 成果 30%',
     category: 'education',
     weight: 2,
-    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909672&p_id=7824&pc_id=22691&pl_id=97457" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/7587/000000097457.jpg" width="600" height="600" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="英語句ラブ 英文暗記 英語学習"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909672&p_id=7824&pc_id=22691&pl_id=97457" width="1" height="1" style="border:none;" loading="lazy" alt="">',
+    html: '<a href="//af.moshimo.com/af/c/click?a_id=5909672&p_id=7824&pc_id=22691&pl_id=97457" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank"><img src="//image.moshimo.com/af-img/7587/000000097457.jpg" width="600" height="600" style="border:none;max-width:100%;height:auto;display:block;margin:0 auto;" alt="英語句ラブ英文暗記英語学習"></a><img src="//i.moshimo.com/af/i/impression?a_id=5909672&p_id=7824&pc_id=22691&pl_id=97457" width="1" height="1" style="border:none;" loading="lazy" alt="">',
   },
 ];

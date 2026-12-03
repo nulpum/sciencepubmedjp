@@ -4,109 +4,109 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 export const prerender = true;
 ---
 <BaseLayout
-  title="編集チーム ｜ PubMed Trivia"
-  description="PubMed Trivia の 編集方針を 決定し、プロンプト設計・NG 語リスト保守・記事サンプリング レビュー・誤り修正対応を 行う 編集チームの 方針と 顔が 見える 情報。"
+  title="編集チーム｜ PubMed Trivia"
+  description="PubMed Trivia の編集方針を決定し、プロンプト設計・NG 語リスト保守・記事サンプリングレビュー・誤り修正対応を行う編集チームの方針と顔が見える情報。"
   lang="ja"
 >
   <article class="editor-page">
     <h1>📝 PubMed Trivia 編集チーム</h1>
     <p class="editor-page__lede">
-      科学論文の 一次情報を 一般読者に 「正確」かつ「読みやすく」届けるため、
-      編集チームが Claude (Anthropic) を 翻案補助ツール として 活用しながら 記事を 公開しています。
+      科学論文の一次情報を一般読者に「正確」かつ「読みやすく」届けるため、
+      編集チームが Claude (Anthropic) を翻案補助ツールとして活用しながら記事を公開しています。
     </p>
 
     <h2>編集責任者</h2>
     <ul>
       <li><strong>サイト運営・編集責任: 小林 (編集長 / Editor-in-chief)</strong>
         <br />
-        <small style="color:#666">PubMed Trivia 編集チームの 編集方針・プロンプト設計・NG 語リスト 保守・サンプリング レビュー・読者からの 誤り指摘 対応 の 責任を 持ちます。
-        AI (Claude) を 翻案補助ツール として 活用する ワークフロー を 設計、各記事 の PMID + 原典 URL 明記、
-        薬機法 NG 表現の 自動チェック 等 を 運用しています。</small></li>
+        <small style="color:#666">PubMed Trivia 編集チームの編集方針・プロンプト設計・NG 語リスト保守・サンプリングレビュー・読者からの誤り指摘対応の責任を持ちます。
+        AI (Claude) を翻案補助ツールとして活用するワークフローを設計、各記事の PMID + 原典 URL 明記、
+        薬機法 NG 表現の自動チェック等を運用しています。</small></li>
       <li>連絡窓口: <a href="mailto:sciencepubmedjp@gmail.com">sciencepubmedjp@gmail.com</a></li>
-      <li>対応時間: 48 時間以内 (土日祝 除く)</li>
+      <li>対応時間: 48 時間以内 (土日祝除く)</li>
     </ul>
 
     <h2>編集方針</h2>
     <p>
-      PubMed Trivia は 「<strong>科学論文の 要約を AI に 書かせるだけ の サイト</strong>」ではありません。
-      編集チームが 以下 の 工程を 設計・保守・レビューしています:
+      PubMed Trivia は「<strong>科学論文の要約を AI に書かせるだけのサイト</strong>」ではありません。
+      編集チームが以下の工程を設計・保守・レビューしています:
     </p>
     <ol>
-      <li><strong>論文選定クエリ 設計</strong>: PubMed E-utilities に 投げる 検索クエリを 心理学/生物学 カテゴリ別に 編集チームが 定義。
-        症例報告・撤回論文・オピニオン論文 を 除外し、系統的レビュー / メタアナリシス / 総説 を 優先。</li>
-      <li><strong>翻案プロンプト 設計</strong>: Claude に 渡す system プロンプトは 編集チームが 作成・保守。
-        「元 abstract の 事実関係を 逸脱しない」「相関 ≠ 因果」「薬機法 NG 表現禁止」の 3 大制約を 厳格化。</li>
-      <li><strong>NG 語リスト 保守</strong>: 「必ず治る」「痩せる」「予防する」等の 薬機法・景表法 抵触表現を リスト化し、
-        翻案出力に 含まれていたら 再生成する 仕組みを 実装・保守。</li>
-      <li><strong>サンプリング レビュー</strong>: 定期的に ランダム サンプリング で 公開記事を 読み、
-        元論文の 誤読・薬機法グレー表現・訳文の 自然さ を 確認。問題があれば 該当記事を 即修正。</li>
-      <li><strong>誤り修正 対応</strong>: 読者からの 指摘を 48 時間以内に 検証、必要なら 記事を 修正し dateModified を 更新。</li>
+      <li><strong>論文選定クエリ設計</strong>: PubMed E-utilities に投げる検索クエリを心理学/生物学カテゴリ別に編集チームが定義。
+        症例報告・撤回論文・オピニオン論文を除外し、系統的レビュー / メタアナリシス / 総説を優先。</li>
+      <li><strong>翻案プロンプト設計</strong>: Claude に渡す system プロンプトは編集チームが作成・保守。
+        「元 abstract の事実関係を逸脱しない」「相関 ≠ 因果」「薬機法 NG 表現禁止」の 3 大制約を厳格化。</li>
+      <li><strong>NG 語リスト保守</strong>: 「必ず治る」「痩せる」「予防する」等の薬機法・景表法抵触表現をリスト化し、
+        翻案出力に含まれていたら再生成する仕組みを実装・保守。</li>
+      <li><strong>サンプリングレビュー</strong>: 定期的にランダムサンプリングで公開記事を読み、
+        元論文の誤読・薬機法グレー表現・訳文の自然さを確認。問題があれば該当記事を即修正。</li>
+      <li><strong>誤り修正対応</strong>: 読者からの指摘を 48 時間以内に検証、必要なら記事を修正し dateModified を更新。</li>
     </ol>
 
-    <h2>Claude (AI) の 役割と 限界について</h2>
+    <h2>Claude (AI) の役割と限界について</h2>
     <p>
-      本サイトの 記事翻案 は Anthropic 社 <a href="https://www.anthropic.com/claude" rel="noopener" target="_blank">Claude Sonnet 4.5</a>
-      および Haiku 4.5 を 活用しています。 AI は <strong>「元 abstract の 事実関係を 日本語/英語に 翻案する作業の 補助」</strong>
-      として 用いており、以下 の 原則を 守っています:
+      本サイトの記事翻案は Anthropic 社 <a href="https://www.anthropic.com/claude" rel="noopener" target="_blank">Claude Sonnet 4.5</a>
+      および Haiku 4.5 を活用しています。 AI は <strong>「元 abstract の事実関係を日本語/英語に翻案する作業の補助」</strong>
+      として用いており、以下の原則を守っています:
     </p>
     <ul>
-      <li>AI の 出力は <strong>必ず PMID と 原典 URL と セットで 公開</strong>。 読者が 一次情報を 検証できる 状態 を 常に保つ。</li>
-      <li>AI が 出力した 「相関 (association)」を「因果 (causation)」と 書き換える 傾向を プロンプトで 徹底的に 抑制。</li>
-      <li>AI が 新規事実や 新規数値 を 捏造 (ハルシネーション) しないよう、プロンプトで 「元 abstract 以外の情報を 使わない」ことを 明記。</li>
-      <li>それでも AI の 誤りが 100% ゼロとは 保証できないため、<strong>読者からの 誤り指摘 を 常に 歓迎</strong>し、48 時間以内に 対応します。</li>
+      <li>AI の出力は <strong>必ず PMID と原典 URL とセットで公開</strong>。読者が一次情報を検証できる状態を常に保つ。</li>
+      <li>AI が出力した「相関 (association)」を「因果 (causation)」と書き換える傾向をプロンプトで徹底的に抑制。</li>
+      <li>AI が新規事実や新規数値を捏造 (ハルシネーション) しないよう、プロンプトで「元 abstract 以外の情報を使わない」ことを明記。</li>
+      <li>それでも AI の誤りが 100% ゼロとは保証できないため、<strong>読者からの誤り指摘を常に歓迎</strong>し、48 時間以内に対応します。</li>
     </ul>
 
-    <h2>記事の 継続的 品質向上</h2>
+    <h2>記事の継続的品質向上</h2>
     <p>
-      公開済みの 記事も 継続的に 編集品質 を 向上させています。 詳細は <a href="/ja/editorial-policy/">編集方針 → 更新履歴</a> を ご覧ください。
-      例として 2026-10-11 には 全 625 記事中 297 本に 「背景」「メカニズム」「限界」「読み手に とっての 示唆」の 4 章 を 追加 (全記事 2,000+ 文字 達成)。
+      公開済みの記事も継続的に編集品質を向上させています。詳細は <a href="/ja/editorial-policy/">編集方針 → 更新履歴</a> をご覧ください。
+      例として 2026-10-11 には全 625 記事中 297 本に「背景」「メカニズム」「限界」「読み手にとっての示唆」の 4 章を追加 (全記事 2,000+ 文字達成)。
     </p>
 
     <h2>想定読者</h2>
     <ul>
-      <li>大学生・大学院生 (卒論/修論の 文献検索の 入口 として)</li>
-      <li>研究者・医療従事者 (専門外 分野の キャッチアップ として)</li>
-      <li>科学に 関心ある 一般読者 (ニュースで 流れる 「最新研究」の 元ソース を 自分で 確認したい人)</li>
+      <li>大学生・大学院生 (卒論/修論の文献検索の入口として)</li>
+      <li>研究者・医療従事者 (専門外分野のキャッチアップとして)</li>
+      <li>科学に関心ある一般読者 (ニュースで流れる「最新研究」の元ソースを自分で確認したい人)</li>
     </ul>
 
     
-    <h2>記事の レビュー プロセス</h2>
+    <h2>記事のレビュープロセス</h2>
     <p>
-      本サイトの 記事は、「公開して 終わり」では なく、以下 の 継続的 な レビュー サイクル を 回しています:
+      本サイトの記事は、「公開して終わり」ではなく、以下の継続的なレビューサイクルを回しています:
     </p>
     <ol>
-      <li><strong>サンプリング レビュー (月次)</strong>:
-        毎月 ランダムに 選んだ 10-20 本を 編集チーム が 精読。
-        元 abstract との 齟齬、薬機法 グレー表現、「相関↔因果」の 書き分けの 甘さ、
-        訳文 の 不自然さ を チェック。 問題があれば その 場で 修正、必要なら 類似パターンに 当てはまる 他記事も 一括見直し。</li>
-      <li><strong>読者 からの 誤り指摘 対応 (随時)</strong>:
-        <a href="mailto:sciencepubmedjp@gmail.com">sciencepubmedjp@gmail.com</a> への メール を 48 時間以内に 検証。
-        修正が 必要なら 該当記事の 本文 を 書き換え、frontmatter の <code>dateModified</code> を 更新、
-        次の Google クロール で 反映される よう sitemap に ping。</li>
-      <li><strong>品質 底上げ バッチ (必要時)</strong>:
-        過去記事 の 薄い内容 (特定 字数以下) を 一斉 検出し、編集チームの プロンプト設計の もと で
-        Claude Sonnet 4.5 に 「背景」「メカニズム」「限界」「読み手への 示唆」4 章 追加 を 走らせる。
-        2026-10-11 に 297 本 を 対象に 実施済み (全記事 2,000+ 文字 達成)。</li>
-      <li><strong>構造化 データ レビュー (四半期)</strong>:
-        schema.org validator と Google Rich Results Test で 全 schema (Article / MedicalScholarlyArticle /
-        BreadcrumbList / FAQPage / Organization / Person / WebSite+SearchAction) の 妥当性 を チェック。
-        2026-10-13 に 全項目 valid 確認済み。</li>
-      <li><strong>撤回論文 (Retracted) の 自動除外</strong>:
-        PubMed の RetractionWatch データ を 定期 参照し、取り扱い中の PMID が 撤回されていたら
-        該当記事 を 速やかに 取り下げ or 「撤回論文に 基づく 記事」の 注記 を 追加。</li>
+      <li><strong>サンプリングレビュー (月次)</strong>:
+        毎月ランダムに選んだ 10-20 本を編集チームが精読。
+        元 abstract との齟齬、薬機法グレー表現、「相関↔因果」の書き分けの甘さ、
+        訳文の不自然さをチェック。問題があればその場で修正、必要なら類似パターンに当てはまる他記事も一括見直し。</li>
+      <li><strong>読者からの誤り指摘対応 (随時)</strong>:
+        <a href="mailto:sciencepubmedjp@gmail.com">sciencepubmedjp@gmail.com</a> へのメールを 48 時間以内に検証。
+        修正が必要なら該当記事の本文を書き換え、frontmatter の <code>dateModified</code> を更新、
+        次の Google クロールで反映されるよう sitemap に ping。</li>
+      <li><strong>品質底上げバッチ (必要時)</strong>:
+        過去記事の薄い内容 (特定字数以下) を一斉検出し、編集チームのプロンプト設計のもとで
+        Claude Sonnet 4.5 に「背景」「メカニズム」「限界」「読み手への示唆」4 章追加を走らせる。
+        2026-10-11 に 297 本を対象に実施済み (全記事 2,000+ 文字達成)。</li>
+      <li><strong>構造化データレビュー (四半期)</strong>:
+        schema.org validator と Google Rich Results Test で全 schema (Article / MedicalScholarlyArticle /
+        BreadcrumbList / FAQPage / Organization / Person / WebSite+SearchAction) の妥当性をチェック。
+        2026-10-13 に全項目 valid 確認済み。</li>
+      <li><strong>撤回論文 (Retracted) の自動除外</strong>:
+        PubMed の RetractionWatch データを定期参照し、取り扱い中の PMID が撤回されていたら
+        該当記事を速やかに取り下げ or 「撤回論文に基づく記事」の注記を追加。</li>
     </ol>
 
-    <h2>監修 の 考え方</h2>
+    <h2>監修の考え方</h2>
     <p>
-      本サイト は 医療機関 の 公式見解でも、専門学会の レビュー でも ありません。 従って
-      「医師監修」や 「学会認証」を 掲げる ことは しません。 その 代わり:
+      本サイトは医療機関の公式見解でも、専門学会のレビューでもありません。従って
+      「医師監修」や「学会認証」を掲げることはしません。その代わり:
     </p>
     <ul>
-      <li>元論文 の <strong>PMID と DOI/URL を 必ず 記事に 明記</strong>、読者が 一次情報 を 直接確認できる 状態 を 保つ</li>
-      <li>翻案 プロンプトで <strong>「元 abstract の 事実関係を 逸脱しない」制約</strong> を 徹底、
-        AI が 新規数値 や 新規主張 を 「捏造」(ハルシネーション) しないよう プロンプト設計 と サンプリング レビュー で 二重 ガード</li>
-      <li>医療 的な 判断 を 要する ような 記述 には <strong>「医師に 相談を」の 文言 を 付記</strong> し、
-        記事が 医学的助言 として 読まれない よう 誘導</li>
+      <li>元論文の <strong>PMID と DOI/URL を必ず記事に明記</strong>、読者が一次情報を直接確認できる状態を保つ</li>
+      <li>翻案プロンプトで <strong>「元 abstract の事実関係を逸脱しない」制約</strong> を徹底、
+        AI が新規数値や新規主張を「捏造」(ハルシネーション) しないようプロンプト設計とサンプリングレビューで二重ガード</li>
+      <li>医療的な判断を要するような記述には <strong>「医師に相談を」の文言を付記</strong> し、
+        記事が医学的助言として読まれないよう誘導</li>
     </ul>
 
     <h2>関連ページ</h2>

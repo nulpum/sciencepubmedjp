@@ -33,7 +33,7 @@ const ADS = {
   yahoo: {
     label: 'Yahoo!ショッピング (バリューコマース)',
     html: `<aside class="inline-ad inline-ad--yahoo" aria-label="Yahoo!ショッピング">
-<p class="inline-ad__label">#PR / バリューコマース 経由</p>
+<p class="inline-ad__label">#PR / バリューコマース経由</p>
 <div class="inline-ad__body">
 <script src="//ad.jp.ap.valuecommerce.com/servlet/jsbanner?sid=3789847&amp;pid=892759652"></script>
 <noscript><a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789847&amp;pid=892759652" rel="sponsored nofollow noopener"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3789847&amp;pid=892759652" border="0" alt="Yahoo!ショッピング" /></a></noscript>
@@ -45,20 +45,20 @@ const ADS = {
     html: `<aside class="inline-ad inline-ad--prime" aria-label="Amazon Prime Student">
 <p class="inline-ad__label">#PR / Amazon アソシエイト</p>
 <a class="inline-ad__card" href="https://www.amazon.co.jp/amazonprime/student?tag=sciencepubm06-22" rel="sponsored nofollow noopener" target="_blank">
-<span class="inline-ad__card-badge">🎓 学生 限定</span>
-<span class="inline-ad__card-title">Prime Student 6ヶ月 無料体験</span>
-<span class="inline-ad__card-desc">配送無料・ Kindle 本 10%還元・ 教科書 対象・ Amazon Music Prime / Prime Video 見放題</span>
+<span class="inline-ad__card-badge">🎓 学生限定</span>
+<span class="inline-ad__card-title">Prime Student 6ヶ月無料体験</span>
+<span class="inline-ad__card-desc">配送無料・ Kindle 本 10%還元・教科書対象・ Amazon Music Prime / Prime Video 見放題</span>
 <span class="inline-ad__card-cta">無料で試す →</span>
 </a>
 </aside>`,
   },
   yumecareer_tenshoku: {
-    label: 'ユメキャリ 転職 (バリューコマース)',
-    html: `<aside class="inline-ad inline-ad--yumecareer" aria-label="ユメキャリ 20代 転職エージェント">
-<p class="inline-ad__label">#PR / バリューコマース 経由</p>
+    label: 'ユメキャリ転職 (バリューコマース)',
+    html: `<aside class="inline-ad inline-ad--yumecareer" aria-label="ユメキャリ 20代転職エージェント">
+<p class="inline-ad__label">#PR / バリューコマース経由</p>
 <div class="inline-ad__body">
 <script src="//ad.jp.ap.valuecommerce.com/servlet/jsbanner?sid=3789847&amp;pid=892757783"></script>
-<noscript><a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789847&amp;pid=892757783" rel="sponsored nofollow noopener"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3789847&amp;pid=892757783" border="0" alt="ユメキャリ 20代 転職" /></a></noscript>
+<noscript><a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789847&amp;pid=892757783" rel="sponsored nofollow noopener"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3789847&amp;pid=892757783" border="0" alt="ユメキャリ 20代転職" /></a></noscript>
 </div>
 </aside>`,
   },
@@ -67,10 +67,10 @@ const ADS = {
     html: `<aside class="inline-ad inline-ad--dmmfx" aria-label="DMM FX 口座開設">
 <p class="inline-ad__label">#PR / A8.net 経由</p>
 <a class="inline-ad__card" href="https://px.a8.net/svt/ejp?a8mat=4BGTLQ+N7XDE+1WP2+69WPU" rel="sponsored nofollow noopener" target="_blank">
-<span class="inline-ad__card-badge">💹 副業 投資</span>
+<span class="inline-ad__card-badge">💹 副業投資</span>
 <span class="inline-ad__card-title">DMM FX</span>
 <span class="inline-ad__card-desc">スマホアプリで取引できる。口座開設・維持の手数料は無料。</span>
-<span class="inline-ad__card-cta">口座開設 を 詳しく 見る →</span>
+<span class="inline-ad__card-cta">口座開設を詳しく見る →</span>
 </a>
 <img src="https://www15.a8.net/0.gif?a8mat=4BGTLQ+N7XDE+1WP2+69WPU" width="1" height="1" alt="" aria-hidden="true" style="position:absolute;width:1px;height:1px;border:0;" />
 </aside>`,
@@ -81,9 +81,9 @@ const ADS = {
 <p class="inline-ad__label">#PR / Amazon アソシエイト</p>
 <a class="inline-ad__card" href="https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22" rel="sponsored nofollow noopener" target="_blank">
 <span class="inline-ad__card-badge">📚 読み放題</span>
-<span class="inline-ad__card-title">Kindle Unlimited 30日間 無料</span>
-<span class="inline-ad__card-desc">医学・生物学・心理学 の 専門書 / 洋書 / 論文集 200万冊 以上 が 読み放題。 学生 の 文献 調査 に。</span>
-<span class="inline-ad__card-cta">30日間 無料で試す →</span>
+<span class="inline-ad__card-title">Kindle Unlimited 30日間無料</span>
+<span class="inline-ad__card-desc">医学・生物学・心理学の専門書 / 洋書 / 論文集 200万冊以上が読み放題。学生の文献調査に。</span>
+<span class="inline-ad__card-cta">30日間無料で試す →</span>
 </a>
 </aside>`,
   },

@@ -23,28 +23,28 @@ function pickReadingCta(topics: string[]): { href: string; title: string; cta: s
   if (topics.includes('protein') || topics.includes('muscle')) {
     return {
       href: 'https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%83%86%E3%82%A4%E3%83%B3&tag=sciencepubm06-22',
-      title: '1.6g/kg/日 の 根拠 を 読み 終えた ところ で 、 プロテイン の 比較 を 1 分 で チェック',
-      cta: 'Amazon プロテイン ランキング を 見る',
+      title: '1.6g/kg/日の根拠を読み終えたところで、プロテインの比較を 1 分でチェック',
+      cta: 'Amazon プロテインランキングを見る',
     };
   }
   if (topics.includes('glp1') || topics.includes('semaglutide') || topics.includes('obesity')) {
     return {
       href: 'https://www.amazon.co.jp/amazonprime/student?tag=sciencepubm06-22',
-      title: 'GLP-1 系 の RCT を もっと 深く 読む なら 、 関連 書籍 を Prime Student で',
-      cta: 'Prime Student 6 ヶ月 無料 体験',
+      title: 'GLP-1 系の RCT をもっと深く読むなら、関連書籍を Prime Student で',
+      cta: 'Prime Student 6 ヶ月無料体験',
     };
   }
   if (topics.includes('intermittent-fasting') || topics.includes('metabolism')) {
     return {
       href: 'https://www.amazon.co.jp/s?k=%E6%96%AD%E9%A3%9F+%E7%A7%91%E5%AD%A6&tag=sciencepubm06-22',
-      title: '断食 の RCT を 読み 終えた ところ で 、 関連 書籍 を Amazon で チェック',
-      cta: 'Amazon で 断食 ・ 代謝 の 本 を 見る',
+      title: '断食の RCT を読み終えたところで、関連書籍を Amazon でチェック',
+      cta: 'Amazon で断食・代謝の本を見る',
     };
   }
   return {
     href: 'https://www.amazon.co.jp/amazonprime/student?tag=sciencepubm06-22',
-    title: '関連 書籍 を 探す なら Prime Student 6 ヶ月 無料 体験',
-    cta: '試 す',
+    title: '関連書籍を探すなら Prime Student 6 ヶ月無料体験',
+    cta: '試す',
   };
 }
 const readingCta = pickReadingCta(post.data.topics ?? []);
@@ -66,7 +66,7 @@ const floatingVariant = pickFloatingVariant(post.data.topics ?? []);
     <header class="evidence-article__header">
       <nav aria-label="パンくず" class="evidence-article__breadcrumb">
         <a href="/ja/">ホーム</a> {' › '}
-        <a href="/ja/diet/">ダイエット 科学</a> {' › '}
+        <a href="/ja/diet/">ダイエット科学</a> {' › '}
         <span>{post.data.title}</span>
       </nav>
       <h1>{post.data.title}</h1>
@@ -96,7 +96,7 @@ const floatingVariant = pickFloatingVariant(post.data.topics ?? []);
 
     {post.data.comparison && (
       <EvidenceComparisonTable
-        title={post.data.comparison.title ?? 'サービス 比較'}
+        title={post.data.comparison.title ?? 'サービス比較'}
         caption={post.data.comparison.caption}
         rows={post.data.comparison.rows}
         variant={`diet-${post.id}-comparison`}

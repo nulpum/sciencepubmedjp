@@ -22,48 +22,48 @@ function pickReadingCta(topics: string[]): { href: string; title: string; cta: s
   if (topics.includes('exoplanet')) {
     return {
       href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22',
-      title: '系外 惑星 の 歴史 を 系統 的 に 追う なら 、 Kindle Unlimited の 天文 棚 が 一番 速い',
-      cta: 'Kindle Unlimited を 試す',
+      title: '系外惑星の歴史を系統的に追うなら、 Kindle Unlimited の天文棚が一番速い',
+      cta: 'Kindle Unlimited を試す',
     };
   }
   if (topics.includes('black-hole') || topics.includes('cosmology')) {
     return {
       href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22',
-      title: 'ブラック ホール や 一般 相対性 理論 を 腰 を 据えて 読む なら 、 Kindle Unlimited から',
-      cta: 'Kindle Unlimited を 試す',
+      title: 'ブラックホールや一般相対性理論を腰を据えて読むなら、 Kindle Unlimited から',
+      cta: 'Kindle Unlimited を試す',
     };
   }
   if (topics.includes('gravitational-wave') || topics.includes('neutron-star') || topics.includes('kilonova')) {
     return {
       href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22',
-      title: '重力波 ・ 中性子 星 合体 の 歩み を まとめて 読む なら 、 Kindle Unlimited の 一般 向け 物理 本 が 近道',
-      cta: 'Kindle Unlimited を 試す',
+      title: '重力波・中性子星合体の歩みをまとめて読むなら、 Kindle Unlimited の一般向け物理本が近道',
+      cta: 'Kindle Unlimited を試す',
     };
   }
   if (topics.includes('neutrino') || topics.includes('cosmic-ray')) {
     return {
       href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22',
-      title: 'ニュートリノ 天文学 と 宇宙線 の 全体 像 を 掴む なら 、 Kindle Unlimited の 一般 向け 素粒子 本 が 近道',
-      cta: 'Kindle Unlimited を 試す',
+      title: 'ニュートリノ天文学と宇宙線の全体像を掴むなら、 Kindle Unlimited の一般向け素粒子本が近道',
+      cta: 'Kindle Unlimited を試す',
     };
   }
   if (topics.includes('dark-matter') || topics.includes('wimp')) {
     return {
       href: 'https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=sciencepubm06-22',
-      title: '暗黒 物質 の 探索 20 年 を 追う なら 、 Kindle Unlimited の 宇宙論 本 が 近道',
-      cta: 'Kindle Unlimited を 試す',
+      title: '暗黒物質の探索 20 年を追うなら、 Kindle Unlimited の宇宙論本が近道',
+      cta: 'Kindle Unlimited を試す',
     };
   }
   if (topics.includes('telescope')) {
     return {
       href: 'https://www.amazon.co.jp/s?k=%E5%A4%A9%E4%BD%93%E6%9C%9B%E9%81%A0%E9%8F%A1&tag=sciencepubm06-22',
-      title: '読んだ 流れ で 、 入門 向け の 天体 望遠 鏡 を 1 台 見て みる',
-      cta: 'Amazon の 天体 望遠 鏡 を 見る',
+      title: '読んだ流れで、入門向けの天体望遠鏡を 1 台見てみる',
+      cta: 'Amazon の天体望遠鏡を見る',
     };
   }
   return {
     href: 'https://www.amazon.co.jp/amazonprime/student?tag=sciencepubm06-22',
-    title: '関連 書籍 を 探す なら Prime Student 6ヶ月 無料体験',
+    title: '関連書籍を探すなら Prime Student 6ヶ月無料体験',
     cta: '試す',
   };
 }
@@ -93,7 +93,7 @@ const floatingVariant = pickFloatingVariant(post.data.topics ?? []);
     <header class="evidence-article__header">
       <nav aria-label="パンくず" class="evidence-article__breadcrumb">
         <a href="/ja/">ホーム</a> {' › '}
-        <a href="/ja/astrophysics/">宇宙 物理</a> {' › '}
+        <a href="/ja/astrophysics/">宇宙物理</a> {' › '}
         <span>{post.data.title}</span>
       </nav>
       <h1>{post.data.title}</h1>
@@ -124,7 +124,7 @@ const floatingVariant = pickFloatingVariant(post.data.topics ?? []);
 
     {post.data.comparison && (
       <EvidenceComparisonTable
-        title={post.data.comparison.title ?? 'サービス 比較'}
+        title={post.data.comparison.title ?? 'サービス比較'}
         caption={post.data.comparison.caption}
         rows={post.data.comparison.rows}
         variant={`astrophysics-${post.id}-comparison`}
