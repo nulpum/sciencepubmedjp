@@ -8,7 +8,7 @@
 export interface Props {
   updatedAt: string;             // ISO date (例: '2026-11-29')
   reviewedBy?: string;           // 医学 的 な チェック が 入って いる 場合 の 名義 (匿名可)
-  references?: { pmid: string; title: string; year?: number }[];
+  references?: { pmid?: string; doi?: string; title: string; year?: number }[];
   showFull?: boolean;            // true: 詳細 、 false: 簡易
   sourceDb?: 'pubmed' | 'arxiv'; // 2026-12-01: 宇宙 物理 カテゴリ は arxiv 。 default pubmed
 }
@@ -53,9 +53,15 @@ const { updatedAt, reviewedBy, references = [], showFull = true, sourceDb = 'pub
       <ol>
         {references.map((r) => (
           <li>
-            <a href={`https://pubmed.ncbi.nlm.nih.gov/${r.pmid}/`} target="_blank" rel="noopener">
-              PMID {r.pmid}
-            </a>
+            {r.pmid ? (
+              <a href={`https://pubmed.ncbi.nlm.nih.gov/${r.pmid}/`} target="_blank" rel="noopener">
+                PMID {r.pmid}
+              </a>
+            ) : (
+              <a href={`https://doi.org/${r.doi}`} target="_blank" rel="noopener">
+                DOI {r.doi}
+              </a>
+            )}
             {' — '}
             {r.title}
             {r.year && ` (${r.year})`}

@@ -9,7 +9,7 @@ published_at: "2026-12-01"
 topics: ["exoplanet", "jwst", "astrobiology", "atmosphere"]
 references:
   - arxiv_id: "2309.05566"
-    doi: "10.3847/2041-8213/acf886"
+    doi: "10.3847/2041-8213/acf577"
     title: "Carbon-bearing Molecules in a Possible Hycean Atmosphere"
     journal: "The Astrophysical Journal Letters"
     year: 2023
@@ -43,7 +43,7 @@ comparison:
       highlight: "一次 論文 本体 ( プレプリント ) を 直接 読む"
       bullets:
         - "arXiv:2309.05566 で 全文 PDF が 無料 公開"
-        - "DOI 10.3847/2041-8213/acf886 で 出版 版 (ApJL) に も 到達"
+        - "DOI 10.3847/2041-8213/acf577 で 出版 版 (ApJL) に も 到達"
         - "英語 だが 、 Abstract と 図 だけ でも 相当 分かる"
       priceLabel: "無料"
       href: "https://arxiv.org/abs/2309.05566"
@@ -52,7 +52,7 @@ comparison:
 
 ## 何 が 起きた の か ( 1 段落 で)
 
-2023 年 9 月 、 Madhusudhan ら は ジェイムズ ・ ウェッブ 宇宙 望遠 鏡 (JWST) の NIRSpec と NIRISS で 、 120 光年 先 の 系外 惑星 **K2-18b** の 大気 分光 を 行い 、 **二酸化 炭素 (CO2) と メタン (CH4) を 統計 的 に 有意 な 水準 で 検出** し た と 発表 し た ([arXiv:2309.05566](https://arxiv.org/abs/2309.05566) / ApJL, DOI: 10.3847/2041-8213/acf886)。 加え て 、 地球 上 で は ほぼ 生物 由来 と さ れ る **ジメチル スルフィド (DMS)** の 弱い シグナル も 示唆 さ れ 、 「 海 を 持つ 温暖 な sub-Neptune ( ハイシャン ・ Hycean 惑星 )」 仮説 の 傍証 と 位置 付け ら れ て いる 。
+2023 年 9 月 、 Madhusudhan ら は ジェイムズ ・ ウェッブ 宇宙 望遠 鏡 (JWST) の NIRSpec と NIRISS で 、 120 光年 先 の 系外 惑星 **K2-18b** の 大気 分光 を 行い 、 **二酸化 炭素 (CO2) と メタン (CH4) を 統計 的 に 有意 な 水準 で 検出** し た と 発表 し た ([arXiv:2309.05566](https://arxiv.org/abs/2309.05566) / ApJL, DOI: 10.3847/2041-8213/acf577)。 加え て 、 地球 上 で は ほぼ 生物 由来 と さ れ る **ジメチル スルフィド (DMS)** の 弱い シグナル も 示唆 さ れ 、 「 海 を 持つ 温暖 な sub-Neptune ( ハイシャン ・ Hycean 惑星 )」 仮説 の 傍証 と 位置 付け ら れ て いる 。
 
 ## K2-18b は どういう 天体 か
 
@@ -99,4 +99,4 @@ JWST の 系外 惑星 観測 は 、 観測 提案 書 も 、 プレプリン�
 
 ## 参考 文献
 
-1. Madhusudhan N, Sarkar S, Constantinou S, Holmberg M, Piette AAA, Moses JI. "Carbon-bearing Molecules in a Possible Hycean Atmosphere." *The Astrophysical Journal Letters* 956, L13 (2023). [arXiv:2309.05566](https://arxiv.org/abs/2309.05566) / DOI: [10.3847/2041-8213/acf886](https://doi.org/10.3847/2041-8213/acf886)
+1. Madhusudhan N, Sarkar S, Constantinou S, Holmberg M, Piette AAA, Moses JI. "Carbon-bearing Molecules in a Possible Hycean Atmosphere." *The Astrophysical Journal Letters* 956, L13 (2023). [arXiv:2309.05566](https://arxiv.org/abs/2309.05566) / DOI: [10.3847/2041-8213/acf577](https://doi.org/10.3847/2041-8213/acf577)

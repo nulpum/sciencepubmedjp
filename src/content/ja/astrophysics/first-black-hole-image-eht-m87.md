@@ -15,7 +15,7 @@ references:
     year: 2019
     url: "https://arxiv.org/abs/1906.11238"
   - arxiv_id: "1906.11243"
-    doi: "10.3847/2041-8213/ab0f43"
+    doi: "10.3847/2041-8213/ab1141"
     title: "First M87 EHT Results. VI. The Shadow and Mass of the Central Black Hole"
     journal: "The Astrophysical Journal Letters"
     year: 2019
@@ -108,4 +108,4 @@ EHT 2019 の 全 6 本 の 論文 は arXiv で 無料 で 全文 公開 。 英
 ## 参考 文献
 
 1. Event Horizon Telescope Collaboration. "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole." *ApJL* 875, L1 (2019). [arXiv:1906.11238](https://arxiv.org/abs/1906.11238) / DOI: [10.3847/2041-8213/ab0ec7](https://doi.org/10.3847/2041-8213/ab0ec7)
-2. Event Horizon Telescope Collaboration. "First M87 EHT Results. VI. The Shadow and Mass of the Central Black Hole." *ApJL* 875, L6 (2019). [arXiv:1906.11243](https://arxiv.org/abs/1906.11243) / DOI: [10.3847/2041-8213/ab0f43](https://doi.org/10.3847/2041-8213/ab0f43)
+2. Event Horizon Telescope Collaboration. "First M87 EHT Results. VI. The Shadow and Mass of the Central Black Hole." *ApJL* 875, L6 (2019). [arXiv:1906.11243](https://arxiv.org/abs/1906.11243) / DOI: [10.3847/2041-8213/ab1141](https://doi.org/10.3847/2041-8213/ab1141)

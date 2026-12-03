@@ -12,7 +12,7 @@ topics:
   - longevity
   - relationship
 references:
-  - pmid: '24294997'
+  - pmid: '23527470'
     title: 'Marital Quality and Health: A Meta-analytic Review'
     year: 2014
 comparison:
@@ -100,7 +100,7 @@ comparison:
 
 ## 「 結婚 と 寿命 」 の 定番 データ
 
-心理 ・ 公衆 衛生 の 分野 で は 、 結婚 と 健康 の 関連 は 1990 年代 から 系統 的 に 調べ られて きた 。 代表 的 な メタ 分析 と して **Robles らが 2014 年 に Psychological Bulletin に 発表 した "Marital Quality and Health: A Meta-analytic Review"** (PMID [24294997](https://pubmed.ncbi.nlm.nih.gov/24294997/)) が ある 。 こ の レビュー は 、 結婚 の 「 ある / なし 」 で は なく 、 **結婚 の 質 ( 満足 度 、 葛藤 、 サポート )** が 身体 健康 ( 心 血管 疾患 、 内分泌 、 免疫 、 死亡 率 ) に どう 関連 する か を 、 数 百 本 の 研究 を 統合 し て 要約 して いる 。
+心理 ・ 公衆 衛生 の 分野 で は 、 結婚 と 健康 の 関連 は 1990 年代 から 系統 的 に 調べ られて きた 。 代表 的 な メタ 分析 と して **Robles らが 2014 年 に Psychological Bulletin に 発表 した "Marital Quality and Health: A Meta-analytic Review"** (PMID [23527470](https://pubmed.ncbi.nlm.nih.gov/23527470/)) が ある 。 こ の レビュー は 、 結婚 の 「 ある / なし 」 で は なく 、 **結婚 の 質 ( 満足 度 、 葛藤 、 サポート )** が 身体 健康 ( 心 血管 疾患 、 内分泌 、 免疫 、 死亡 率 ) に どう 関連 する か を 、 数 百 本 の 研究 を 統合 し て 要約 して いる 。
 
 Robles らが 示した の は 、 **「 結婚 し て いる こと 」 単独 よりも 「 結婚 の 質 」 の 方 が 健康 指標 と 強く 結び つく** と いう 構造 。 高 質 な 関係 は 心 血管 健康 ・ 低 炎症 ・ 死亡 率 低下 と 結び つき 、 低 質 な 関係 ( 慢性 葛藤 を 抱える 結婚 ) は 独身 より も むしろ 健康 指標 が 悪い 、 と いう 報告 が 繰り返し 観察 されて いる。
 
@@ -148,7 +148,7 @@ cohort 研究 の 結果 を 「 独身 だ と 短命 だ 」 と 読む の �
 
 ## まとめ
 
-- 「 結婚 で 寿命 が 伸びる 」 は 複数 の cohort と メタ 分析 ([[Robles et al. 2014]], PMID [24294997](https://pubmed.ncbi.nlm.nih.gov/24294997/)) で 繰り返し 報告 される 現象 。 俗説 で は ない。
+- 「 結婚 で 寿命 が 伸びる 」 は 複数 の cohort と メタ 分析 ([[Robles et al. 2014]], PMID [23527470](https://pubmed.ncbi.nlm.nih.gov/23527470/)) で 繰り返し 報告 される 現象 。 俗説 で は ない。
 - 効果 量 は 控え目 ( ハザード 比 0.8-0.9 域 、 平均 余命 差 2-7 年 の 範囲 )。 selection bias と 質 の 影響 を 差し引いて 読む。
 - **「 結婚 の 質 」 が 最 重要 変数** — 高 葛藤 婚 は 独身 よりも 悪い こと が ある。
 - 結婚 は 唯一 の 寿命 戦略 で は ない 。 「 密 な 長期 関係 」 が 本丸。

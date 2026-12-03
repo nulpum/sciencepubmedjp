@@ -12,7 +12,7 @@ topics:
   - relationship
   - psychology
 references:
-  - pmid: '26173285'
+  - pmid: '26173279'
     title: 'Online Dating: A Critical Analysis From the Perspective of Psychological Science'
     year: 2012
 comparison:
@@ -79,7 +79,7 @@ comparison:
 
 マッチング アプリ の プロフィール を 開いて は 閉じ 、 右 に スワイプ し 続けて 疲れた 夜 。 「 これ 、 本当 に 意味 ある の か 」 と 検索 した 画面 の 前 の あなた へ。
 
-マッチング アプリ に ついて の 「 科学 的 な 評価 」 の 原点 は 、 2012 年 に Psychological Science in the Public Interest ( PSPI ) に 掲載 された **Finkel ら の "Online Dating: A Critical Analysis From the Perspective of Psychological Science"** (PMID [26173285](https://pubmed.ncbi.nlm.nih.gov/26173285/)) 。 PSPI は 「 一般 向け に 現状 の 心理 学 を 系統 的 に まとめる 」 性格 の 招待 制 雑誌 で 、 こ の 論文 は 現在 でも マッチング アプリ 研究 の 基礎 文献 と して 引用 され 続けて いる。
+マッチング アプリ に ついて の 「 科学 的 な 評価 」 の 原点 は 、 2012 年 に Psychological Science in the Public Interest ( PSPI ) に 掲載 された **Finkel ら の "Online Dating: A Critical Analysis From the Perspective of Psychological Science"** (PMID [26173279](https://pubmed.ncbi.nlm.nih.gov/26173279/)) 。 PSPI は 「 一般 向け に 現状 の 心理 学 を 系統 的 に まとめる 」 性格 の 招待 制 雑誌 で 、 こ の 論文 は 現在 でも マッチング アプリ 研究 の 基礎 文献 と して 引用 され 続けて いる。
 
 **Finkel ら が 主張 した 3 つ の ポイント** は 、 10 年 以上 経った 今 の 日本 の マッチング アプリ 選び に も そのまま 効く:
 

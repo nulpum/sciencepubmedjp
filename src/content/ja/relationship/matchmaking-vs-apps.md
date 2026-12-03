@@ -13,10 +13,10 @@ topics:
   - matchmaking
   - psychology
 references:
-  - pmid: '26173285'
+  - pmid: '26173279'
     title: 'Online Dating: A Critical Analysis From the Perspective of Psychological Science'
     year: 2012
-  - pmid: '10900556'
+  - pmid: '11138768'
     title: 'When Choice is Demotivating: Can One Desire Too Much of a Good Thing?'
     year: 2000
 comparison:
@@ -115,7 +115,7 @@ comparison:
 
 ## 選択 肢 が 多 すぎる と 人 は 決め られない ― Iyengar 2000 の jam 実験
 
-結婚 相談 所 と マッチング アプリ の 違い を 心理 学 的 に 読む 最 短 の 論文 は 、 **Iyengar & Lepper 2000 "When choice is demotivating"** (PMID [10900556](https://pubmed.ncbi.nlm.nih.gov/10900556/))。 選択 肢 過多 ( choice overload ) 研究 の 定番 で 、 現代 の 消費 者 行動 ・ 意思 決定 研究 で 1,000 回 以上 引用 さ れて いる。
+結婚 相談 所 と マッチング アプリ の 違い を 心理 学 的 に 読む 最 短 の 論文 は 、 **Iyengar & Lepper 2000 "When choice is demotivating"** (PMID [11138768](https://pubmed.ncbi.nlm.nih.gov/11138768/))。 選択 肢 過多 ( choice overload ) 研究 の 定番 で 、 現代 の 消費 者 行動 ・ 意思 決定 研究 で 1,000 回 以上 引用 さ れて いる。
 
 彼ら の 一番 有名 な 実験 ( jam experiment ) :
 
@@ -130,7 +130,7 @@ comparison:
 
 ## Finkel 2012 の 「 商品 化 批判 」 — アプリ 側 の 構造 的 問題
 
-**Finkel et al. 2012 "Online Dating: A Critical Analysis From the Perspective of Psychological Science"** (PMID [26173285](https://pubmed.ncbi.nlm.nih.gov/26173285/)) は 、 マッチング アプリ の 心理 学 的 評価 の 原典 。 この 論文 の 3 大 批判 の うち 、 相談 所 と の 比較 で 一番 効く の が **「 commodification ( 商品 化 ) 」** の 批判 。
+**Finkel et al. 2012 "Online Dating: A Critical Analysis From the Perspective of Psychological Science"** (PMID [26173279](https://pubmed.ncbi.nlm.nih.gov/26173279/)) は 、 マッチング アプリ の 心理 学 的 評価 の 原典 。 この 論文 の 3 大 批判 の うち 、 相談 所 と の 比較 で 一番 効く の が **「 commodification ( 商品 化 ) 」** の 批判 。
 
 Finkel ら が 書く の は:
 
@@ -194,8 +194,8 @@ Finkel 2012 で も 「 matchmaker ( 米国 の 伝統 的 相談 所 ) の 方 
 
 ## まとめ
 
-- 選択 肢 過多 で 決定 が 減る 現象 は Iyengar & Lepper 2000 (PMID [10900556](https://pubmed.ncbi.nlm.nih.gov/10900556/)) の 定番 。 アプリ の 無限 スワイプ は この 構造 の 現代 版。
-- Finkel 2012 (PMID [26173285](https://pubmed.ncbi.nlm.nih.gov/26173285/)) は アプリ の 「 商品 化 」 を 問題 視 、 相談 所 の よう な 第 三 者 介在 サービス に は 中立 寄り の 評価。
+- 選択 肢 過多 で 決定 が 減る 現象 は Iyengar & Lepper 2000 (PMID [11138768](https://pubmed.ncbi.nlm.nih.gov/11138768/)) の 定番 。 アプリ の 無限 スワイプ は この 構造 の 現代 版。
+- Finkel 2012 (PMID [26173279](https://pubmed.ncbi.nlm.nih.gov/26173279/)) は アプリ の 「 商品 化 」 を 問題 視 、 相談 所 の よう な 第 三 者 介在 サービス に は 中立 寄り の 評価。
 - 相談 所 の 本質 は **(a) 選択 肢 の 絞り 込み + (b) コミット メント エスカレーション + (c) モラル サポート + (d) 身元 確認** の 組み 合わせ。
 - 「 相談 所 の 方 が 成婚 率 が 高い 」 の 独立 学術 データ は 希少 。 会社 内部 数字 は selection bias を 踏まえて 読む。
 - **アプリ 6 ヶ月 以上 の 疲弊 + 予算 の 余力 + 自分 で 絞り 込め ない 感覚** 、 この 3 条件 が 揃う とき に 相談 所 の 価値 が 一番 高い。

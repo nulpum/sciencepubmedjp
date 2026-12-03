@@ -12,7 +12,7 @@ topics:
   - psychology
   - intimacy
 references:
-  - pmid: '9272288'
+  - doi: '10.1177/0146167297234003'
     title: 'The Experimental Generation of Interpersonal Closeness: A Procedure and Some Preliminary Findings'
     year: 1997
 comparison:
@@ -33,7 +33,7 @@ comparison:
 
 「 36 の 質問 で 他人 と 恋 に 落ちる 」 と いう 話 を 聞いた こと は ある だろうか 。 2015 年 に ニューヨーク ・ タイムズ の エッセイ ( Mandy Len Catron ) で 大 バズ し 、 以来 デート の 文脈 で 定期 的 に 擦られる 定番 ネタ 。
 
-でも 原典 は 1998 年 や 2015 年 では ない 。 **1997 年 に Personality and Social Psychology Bulletin ( PSPB ) に 掲載 された Aron ら の "The Experimental Generation of Interpersonal Closeness"** (PMID [9272288](https://pubmed.ncbi.nlm.nih.gov/9272288/)) 。 心理 学 で は 20 年 以上 前 から 教科 書 的 な 実験 と して 知られる 。
+でも 原典 は 1998 年 や 2015 年 では ない 。 **1997 年 に Personality and Social Psychology Bulletin ( PSPB ) に 掲載 された Aron ら の "The Experimental Generation of Interpersonal Closeness"** (DOI [10.1177/0146167297234003](https://doi.org/10.1177/0146167297234003)) 。 心理 学 で は 20 年 以上 前 から 教科 書 的 な 実験 と して 知られる 。
 
 この 記事 で は 、 原典 の 実験 設計 、 結果 、 批判 、 その後 の 追試 、 そして 日常 で の 使い 方 ま で を 淡々 と 整理 する 。 「 恋 に 落ちる 」 と 言える の か ? その 答え は 「 一部 は 本当 、 一部 は 誇張 」 。
 
@@ -104,7 +104,7 @@ Aron の オリジナル 36 問 は 現在 web 上 で 多く の 翻訳 が 出
 
 ## まとめ
 
-- Aron ら 1997 (PMID [9272288](https://pubmed.ncbi.nlm.nih.gov/9272288/)) は 、 **段階 的 自己 開示 ( 浅 → 深 の 36 質問 ) で 他人 と の 対人 的 近さ を 45 分 で 急速 に 高める** こと を 実証 した 実験 的 介入。
+- Aron ら 1997 (DOI [10.1177/0146167297234003](https://doi.org/10.1177/0146167297234003)) は 、 **段階 的 自己 開示 ( 浅 → 深 の 36 質問 ) で 他人 と の 対人 的 近さ を 45 分 で 急速 に 高める** こと を 実証 した 実験 的 介入。
 - 原典 で 測った の は 「 親密 感 」 で あって 、 「 ロマンティック な 恋愛 」 で は ない 。 2015 年 の NYT エッセイ で 「 恋 に 落ちる 」 の 文脈 で 一般 化。
 - 複数 の 追試 で 「 対人 的 近さ の 急速 な 高まり 」 は 再現 さ れる 。 恋愛 感情 へ の 直接 的 な 繋がり は 不確か。
 - 日常 で の 応用 は 「 スモール トーク を 減らし 、 段階 的 に 深い 対話 に 移す 」 。 デート 初期 でも 既 存 関係 でも 使える。

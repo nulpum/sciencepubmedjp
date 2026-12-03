@@ -9,7 +9,7 @@ published_at: "2026-12-01"
 topics: ["dark-matter", "wimp", "underground-experiment"]
 references:
   - arxiv_id: "2410.17036"
-    doi: "10.1103/PhysRevLett.135.011802"
+    doi: "10.1103/4dyc-z8zf"
     title: "Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment"
     journal: "Physical Review Letters"
     year: 2025
@@ -43,7 +43,7 @@ comparison:
       highlight: "一次 論文 ( PRL ) を 直接 読む"
       bullets:
         - "arXiv:2410.17036 で 全文 プレプリント が 無料 公開"
-        - "DOI 10.1103/PhysRevLett.135.011802 で 出版 版 (PRL)"
+        - "DOI 10.1103/4dyc-z8zf で 出版 版 (PRL)"
         - "図 3 の 排除 曲線 を 歴代 実験 と 並べる と 感度 の 進歩 が 一目"
       priceLabel: "無料"
       href: "https://arxiv.org/abs/2410.17036"
@@ -118,4 +118,4 @@ LZ 2024 論文 の **図 3 の 感度 曲線** を 、 1990 年代 の DAMA 、 
 
 ## 参考 文献
 
-1. LZ Collaboration. "Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment." *Physical Review Letters* 135, 011802 (2025). [arXiv:2410.17036](https://arxiv.org/abs/2410.17036) / DOI: [10.1103/PhysRevLett.135.011802](https://doi.org/10.1103/PhysRevLett.135.011802)
+1. LZ Collaboration. "Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment." *Physical Review Letters* 135, 011802 (2025). [arXiv:2410.17036](https://arxiv.org/abs/2410.17036) / DOI: [10.1103/4dyc-z8zf](https://doi.org/10.1103/4dyc-z8zf)

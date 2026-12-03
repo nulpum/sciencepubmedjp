@@ -95,8 +95,18 @@ const relationshipSchema = z.object({
   published_at: z.string(),
   reviewed_by: z.string().optional(),
   topics: z.array(z.string()),            // ['marriage', 'attachment', 'dating-app'] 等
+  // 2026-12-03: PubMed 未収録 の 文献 (例: Aron 1997 PSPB) は pmid の 代わり に doi で 引く。
   references: z
-    .array(z.object({ pmid: z.string(), title: z.string(), year: z.number().int().optional() }))
+    .array(
+      z
+        .object({
+          pmid: z.string().optional(),
+          doi: z.string().optional(),
+          title: z.string(),
+          year: z.number().int().optional(),
+        })
+        .refine((r) => r.pmid || r.doi, { message: 'reference needs pmid or doi' }),
+    )
     .optional(),
   comparison: comparisonSchema.optional(),
   noindex: z.boolean().optional(),

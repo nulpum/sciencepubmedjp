@@ -13,7 +13,7 @@ topics:
   - psychology
   - mental-health
 references:
-  - pmid: '3572736'
+  - pmid: '3572722'
     title: 'Romantic love conceptualized as an attachment process'
     year: 1987
 comparison:
@@ -57,7 +57,7 @@ comparison:
 
 SNS で 「 愛着 スタイル 診断 」 が 流れて きて 、 「 自分 は 不安 型 だ 」 「 回避 型 だ 」 と 当てはめた 夜 。 それ 、 元 ネタ の 科学 を ちゃんと 知って おく 価値 ある。
 
-愛着 ( attachment ) の 概念 は 、 Bowlby ( 1960-70 年代 ) と Ainsworth ( 幼児 の "strange situation" 実験 、 1970 年代 ) が 基礎 を 作った 、 発達 心理 学 の 骨格 の 一つ 。 これ を **成人 の 恋愛 関係 に 適用 し 直し た の が Hazan & Shaver 1987 "Romantic love conceptualized as an attachment process"** (PMID [3572736](https://pubmed.ncbi.nlm.nih.gov/3572736/)) 。 この 論文 以降 、 「 成人 の 愛着 スタイル 」 と いう 研究 分野 が 誕生 し 、 現在 まで 40 年 近く 、 数 万 本 の 論文 が 蓄積 されて いる。
+愛着 ( attachment ) の 概念 は 、 Bowlby ( 1960-70 年代 ) と Ainsworth ( 幼児 の "strange situation" 実験 、 1970 年代 ) が 基礎 を 作った 、 発達 心理 学 の 骨格 の 一つ 。 これ を **成人 の 恋愛 関係 に 適用 し 直し た の が Hazan & Shaver 1987 "Romantic love conceptualized as an attachment process"** (PMID [3572722](https://pubmed.ncbi.nlm.nih.gov/3572722/)) 。 この 論文 以降 、 「 成人 の 愛着 スタイル 」 と いう 研究 分野 が 誕生 し 、 現在 まで 40 年 近く 、 数 万 本 の 論文 が 蓄積 されて いる。
 
 この 記事 は 、 愛着 スタイル 診断 の 科学 的 な 中身 と 、 「 わかって も どう する 」 問題 、 変化 の 可能性 、 相談 先 の 選び 方 を 淡々 と 整理 する もの。
 
@@ -137,7 +137,7 @@ earned security が 起きる 典型 的 な ルート:
 
 ## まとめ
 
-- 成人 の 愛着 研究 の 起点 は Hazan & Shaver 1987 (PMID [3572736](https://pubmed.ncbi.nlm.nih.gov/3572736/)) 。 以降 40 年 で 数 万 本 の 蓄積。
+- 成人 の 愛着 研究 の 起点 は Hazan & Shaver 1987 (PMID [3572722](https://pubmed.ncbi.nlm.nih.gov/3572722/)) 。 以降 40 年 で 数 万 本 の 蓄積。
 - 現代 の 標準 は ECR-R の 2 次元 ( 不安 × 回避 ) 連続 評価 。 SNS の 離散 4 カテゴリ 診断 は 参考 値 。
 - 愛着 スタイル は 恋愛 満足 度 ・ 衝突 パターン ・ メンタル 指標 の 予測 因子 。 ただし 長期 関係 の 成否 を 単独 で は 決め ない。
 - **earned security ( 獲得 した 安定 )** の 可能性 が 示されて いる 。 変化 の ルート は 複数 、 時間 は かかる。
