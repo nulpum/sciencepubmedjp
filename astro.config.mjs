@@ -8,7 +8,7 @@ import { remarkMidArticleAds } from './src/lib/remark-mid-article-ads.mjs';
 
 // Cache-buster: bump this when you want Astro to re-render ALL content pages
 // (e.g. after changing a remark plugin that injects shared HTML into every article).
-const CACHE_BUSTER_VERSION = 'v3-2026-12-03';
+const CACHE_BUSTER_VERSION = 'v4-2026-12-03';
 
 // Build a Set of noindex URL paths at config load time so sitemap can exclude them.
 // Astro sitemap integration doesn't know about frontmatter — it only sees URLs.
