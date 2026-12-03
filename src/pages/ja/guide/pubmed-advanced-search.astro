@@ -13,7 +13,7 @@ export const prerender = true;
     <h1>PubMed 高度検索 — 演算子・フィールドタグ完全攻略</h1>
     <p class="guide__lede">
       基本検索で「ヒット数が多すぎてレビューしきれない」「関係ない論文が混ざる」と感じたら、
-      <strong>フィールドタグと Boolean 演算子</strong> を身につけるだけで検索精度が一段上がります。
+      <strong>フィールドタグと Boolean 演算子</strong>を身につけるだけで検索精度が一段上がります。
       このガイドは <a href="/ja/guide/pubmed-search-guide/">PubMed 検索ガイド (基本編)</a> の次に読む発展編です。
     </p>
 
@@ -58,8 +58,8 @@ export const prerender = true;
     <h2 id="operators">2. Boolean 演算子の優先順位と括弧</h2>
     <p>PubMed の Boolean 演算子は <code>AND</code> / <code>OR</code> / <code>NOT</code> の 3 つで、<strong>大文字必須</strong>です。</p>
     <ul>
-      <li><strong>優先順位</strong>: PubMed は <em>左から右へ順に評価</em>します (他のデータベースと違う点)</li>
-      <li>意図した組み立てには <strong>必ず括弧</strong> を使いましょう</li>
+      <li><strong>優先順位</strong>: PubMed は<em>左から右へ順に評価</em>します (他のデータベースと違う点)</li>
+      <li>意図した組み立てには<strong>必ず括弧</strong>を使いましょう</li>
     </ul>
     <p>例: うつ病または不安症に対する認知行動療法の論文を探したい場合</p>
     <ul>
@@ -76,7 +76,7 @@ export const prerender = true;
     </ul>
     <p class="guide__callout">
       ⚠️ <strong>落とし穴</strong>: <code>"heart attack"</code> と検索すると、PubMed が自動で <code>Myocardial Infarction[mesh]</code> に展開する機能が働かず、
-      口語表現でしか書かれていない論文に限定されてしまいます。<strong>フレーズ検索 + MeSH 併用</strong> がベスト:
+      口語表現でしか書かれていない論文に限定されてしまいます。<strong>フレーズ検索 + MeSH 併用</strong>がベスト:
       <code>("heart attack"[tiab] OR Myocardial Infarction[mesh])</code>
     </p>
 
