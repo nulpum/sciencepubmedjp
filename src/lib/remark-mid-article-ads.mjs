@@ -68,8 +68,8 @@ const ADS = {
 <p class="inline-ad__label">#PR / A8.net 経由</p>
 <a class="inline-ad__card" href="https://px.a8.net/svt/ejp?a8mat=4BGTLQ+N7XDE+1WP2+69WPU" rel="sponsored nofollow noopener" target="_blank">
 <span class="inline-ad__card-badge">💹 副業 投資</span>
-<span class="inline-ad__card-title">DMM FX 口座開設数 国内 TOP クラス</span>
-<span class="inline-ad__card-desc">大学院生・ 研究者 も 副業 で 始める ユーザー 多数。 時間 を 選ばず スマホ で 取引 可。 口座開設 手数料・ 維持手数料 無料。</span>
+<span class="inline-ad__card-title">DMM FX</span>
+<span class="inline-ad__card-desc">スマホアプリで取引できる。口座開設・維持の手数料は無料。</span>
 <span class="inline-ad__card-cta">口座開設 を 詳しく 見る →</span>
 </a>
 <img src="https://www15.a8.net/0.gif?a8mat=4BGTLQ+N7XDE+1WP2+69WPU" width="1" height="1" alt="" aria-hidden="true" style="position:absolute;width:1px;height:1px;border:0;" />
