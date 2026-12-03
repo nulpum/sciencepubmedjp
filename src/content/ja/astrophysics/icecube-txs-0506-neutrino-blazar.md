@@ -52,7 +52,7 @@ comparison:
         - "arXiv:1807.08794(10年分のアーカイブで見つかった過去のバースト)"
         - "どちらも Science 掲載、無料"
       priceLabel: "無料"
-      href: "https://arxiv.org/abs/1807.08794"
+      href: "https://arxiv.org/abs/1807.08816"
       ctaLabel: "arXiv で読む"
 ---
 
