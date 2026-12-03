@@ -20,43 +20,37 @@ The target reader is anyone who has heard of nudges and wants a realistic sense 
 
 The academic use of "nudge" was established by Thaler (behavioural economics) and Sunstein (law and policy) in their 2008 book *Nudge: Improving Decisions About Health, Wealth, and Happiness*. The central concept is *choice architecture*: the design features surrounding a decision — default settings, order of options, information framing, physical placement — predictably shape the choices people make. Thaler and Sunstein labelled the policy posture built on this idea *libertarian paternalism*: shifting behaviour in a direction the designer considers beneficial, without restricting the formal freedom to choose otherwise.
 
-Thaler received the 2017 Nobel Prize in Economics, and nudge concepts were rapidly adopted into policy. The UK's Behavioural Insights Team (the "Nudge Unit"), founded in 2010, was followed by similar units in OECD governments. In public health, Hollands, Shemilt, Marteau and colleagues' 2013 BMC Public Health paper [PMID 24359583] gave the field a structured framework for classifying micro-environment nudges in food, drink, and exercise contexts.
+Thaler received the 2017 Nobel Prize in Economics, and nudge concepts were rapidly adopted into policy. The UK's Behavioural Insights Team (the "Nudge Unit"), founded in 2010, was followed by similar units in OECD governments. In public health, Hollands, Shemilt, Marteau and colleagues' 2013 BMC Public Health paper [PMID 24359583] proposed a definition and typology of choice architecture interventions in micro-environments targeting diet, physical activity, alcohol and tobacco use.
 
-The 2020s have been marked by reassessment. A high-profile 2022 PNAS paper by Mertens et al. argued that the pooled effect size of nudges across published studies is substantial, while a response by Maier et al. in the same journal, using publication-bias correction and pre-registration-aware methods, argued that the corrected effect is close to zero. The exchange crystallised a broader move in the field from "nudges work" to "under what conditions, in what magnitude, and for whom?"
+The 2020s have been marked by reassessment. A 2022 PNAS meta-analysis by Mertens et al. (more than 200 studies) reported a small-to-medium pooled effect (Cohen's d = 0.45) and noted moderate publication bias [PMID 34983836]. In a letter in the same journal, Maier et al. re-analysed the same dataset with robust Bayesian meta-analysis (RoBMA), which adjusts for publication bias, and concluded that no evidence for an overall effect remained (adjusted d ≈ 0.04) [PMID 35858389]. The exchange crystallised a broader move in the field from "nudges work" to "under what conditions, in what magnitude, and for whom?"
 
 ## Yoong 2020 — a second-order review from Cochrane
 
-Yoong and colleagues' 2020 Implementation Science review [PMID 32611354] is a systematic review of trials — drawn from existing Cochrane systematic reviews — that evaluated nudge-based strategies for getting healthcare providers (physicians, nurses, pharmacists) to implement evidence-based guidelines. The authors used the Hollands et al. choice-architecture framework to identify which Cochrane-included trials qualified as nudge interventions.
+Yoong and colleagues' 2020 Implementation Science review [PMID 32611354] is a systematic review of trials — drawn from existing Cochrane systematic reviews — that evaluated nudge-based strategies for getting healthcare providers (physicians, nurses, pharmacists) to implement evidence-based guidelines. They included 42 RCTs (7 reviews, 57 outcomes) from Cochrane reviews published 2016–2018 and categorised strategies with the MINDSPACE framework (priming, salience and affect, default, incentives, commitment and ego, norms and messenger).
 
-Representative interventions included changes to electronic health record (EHR) defaults, ranked display of options, opt-out rather than opt-in order sets, and automated feedback to clinicians. The pooled picture: these nudges improved adherence to clinical guidelines by on the order of a few to around ten percentage points. These are clinically meaningful changes, but they are not transformative — and the effects are sensitive to intervention specifics, including which cue is altered and the context of presentation.
+The most common strategies were priming (69%) and norms and messenger (40%). Because of heterogeneity the authors did not pool results; 86% of the 57 outcomes moved in the hypothesised direction and 53% of those were statistically significant, with a median effect size of 0.39 (continuous outcomes) and a median odds ratio of 1.62 (dichotomous outcomes). The authors conclude the impact was at least comparable to other implementation interventions, while uncertainty remains.
 
-A methodological point Yoong et al. emphasise is transparency. Nudge trials cannot easily blind participants to the intervention, and whether the intervention is disclosed to participants may affect its measured effect. This is a structural limitation of the field, not a flaw of any particular study.
+A general methodological issue in this field is transparency. Nudge trials cannot easily blind participants to the intervention, and whether the intervention is disclosed to participants may affect its measured effect. This is a structural limitation of the field, not a flaw of any particular study.
 
 ## Hollands 2013 — classifying choice architecture
 
-The 2013 Hollands, Shemilt, Marteau et al. paper in BMC Public Health [PMID 24359583] is a methodological paper that offers a classification scheme for micro-environment nudge interventions. The taxonomy covers five dimensions:
+The 2013 Hollands, Shemilt, Marteau et al. paper in BMC Public Health [PMID 24359583] proposes a definition and a provisional typology of choice architecture interventions in small-scale micro-environments, covering diet, physical activity, alcohol and tobacco use. It groups interventions into nine types, aggregated into two higher-level classes: those that alter the properties of objects or stimuli (such as point-of-choice labelling) and those that alter their placement, with some interventions, such as prompting, involving both. Economic instruments such as taxes and subsidies are excluded by definition.
 
-- **Product** — package size, labelling, calorie information, individual packaging.
-- **Place** — location of items (eye level, near checkout), traffic flow, physical distance to items.
-- **Pricing** — differential pricing, discounts, taxation.
-- **Promotion** — changes to advertising, display, posters.
-- **Prompt** — information at the point of choice, attention cues, reminders.
-
-This 5-P scheme has become the de facto reporting framework for micro-environment nudge trials, and it is used in many of the 2020s systematic reviews to extract intervention components and analyse effect heterogeneity. Its strength is that it describes what was done without prejudging whether it works.
+This typology gave later reviews a common vocabulary for describing intervention components. Its strength is that it describes what was done without prejudging whether it works.
 
 ## COVID-19 vaccination — a large natural test of nudges
 
 The COVID-19 pandemic (2020-2023) became an unusually large-scale test of nudges. Health systems and governments evaluated SMS reminders, default-appointment pre-scheduling, message framing (loss vs. gain), and clinician-endorsement wording for their effect on vaccination rates.
 
-The 2024 Health Psychology meta-analysis on COVID-19 vaccination nudges [PMID 39052381] synthesised these trials and found that combinations of SMS reminders, pre-scheduled appointments, and clinician recommendation messages produced modest but statistically reliable improvements in vaccination rates — on the order of a few percentage points. An important subgroup finding: effects were much larger in populations already leaning toward vaccination than in populations with strong hesitancy. Among the most vaccine-hesitant groups, no meaningful effect was detected.
+Zhang and Jin's 2024 Health Psychology meta-analysis [PMID 39052381] pooled 16 randomized controlled trials (176,125 participants) and found that nudge interventions weakly increased COVID-19 vaccine uptake (risk ratio 1.21, 95% CI 1.07–1.36). Social norms (RR 2.04), defaults (RR 1.32) and salient reminders (RR 1.19) each showed weak positive effects, and interventions combining multiple components were more effective than nudges alone. The effect, however, weakened over time.
 
-This reinforces the picture that emerged from the broader 2022-2024 literature: nudges are more effective as the "final push" for people who already have an intention to act, and less effective when the behaviour depends on belief or value shifts.
+A common reading of the broader literature is that nudges are more effective as the "final push" for people who already have an intention to act, and less effective when the behaviour depends on belief or value shifts.
 
 ## Publication bias and effect inflation — the 2022 debate
 
-The 2020s have featured a public methodological argument about how big nudge effects really are. The Maier et al. 2022 PNAS paper on publication-bias-corrected meta-analysis found that, after adjusting for the over-representation of positive results in published literature, the pooled effect size for many nudge domains collapsed from the moderate range (around 0.4 standardised mean difference) toward near-zero. Mertens et al., in the same journal, analysed a broader corpus without that correction and reported moderate effects. The two accounts have not been fully reconciled.
+The 2020s have featured a public methodological argument about how big nudge effects really are. Maier et al.'s 2022 PNAS letter [PMID 35858389] re-analysed Mertens et al.'s dataset with robust Bayesian meta-analysis (RoBMA) and found that, after adjusting for publication bias, the overall effect fell from d = 0.43 to about 0.04 (95% credible interval 0.00–0.14), leaving no evidence for an average effect. Mertens et al.'s original analysis of the same data had detected moderate publication bias but did not adjust its main estimates for it, and reported a small-to-medium effect [PMID 34983836]. The two accounts have not been fully reconciled.
 
-As of 2026, a reasonable neutral summary is: nudges, on average, have non-zero effects, but those effects are smaller than early reports suggested, and they vary considerably with intervention type and population. The debate has pushed the field toward tighter methodological standards — pre-registration, reporting of negative findings, and more systematic use of Cochrane-style reviews. Yoong et al. [PMID 32611354] frame the Cochrane second-order approach as one response to the transparency problem.
+As of 2026, a reasonable neutral summary is: nudges, on average, have non-zero effects, but those effects are smaller than early reports suggested, and they vary considerably with intervention type and population. The debate has pushed the field toward tighter methodological standards — pre-registration, reporting of negative findings, and more systematic use of Cochrane-style reviews. Yoong et al. [PMID 32611354] identified trials via Cochrane reviews because nudge terminology varies so widely.
 
 ## What works and what doesn't — the current picture
 
@@ -84,7 +78,7 @@ What the evidence as of 2026 supports. These are not prescriptions, just the dir
 
 ### Stronger
 
-Default-option interventions have robust support across multiple domains (organ donation, retirement savings, tax filing, generic prescribing). Yoong et al.'s [PMID 32611354] Cochrane second-order review supports moderate effects of EHR default changes on provider behaviour. The Hollands et al. 5-P taxonomy [PMID 24359583] is a widely adopted classification that has improved the comparability of trial reports.
+Default-option interventions have robust support across multiple domains (organ donation, retirement savings, tax filing, generic prescribing). Yoong et al. [PMID 32611354] report median effects of 0.39 (continuous) and OR 1.62 (dichotomous) for nudges on clinician behaviour across 42 trials. The Hollands et al. typology [PMID 24359583] is a widely adopted classification that has improved the comparability of trial reports.
 
 ### Weaker or still unsettled
 
@@ -109,28 +103,28 @@ Nudge trials cannot usually blind participants to the intervention, which create
 
 - [PMID 32611354](https://pubmed.ncbi.nlm.nih.gov/32611354/) — Yoong SL, Hall A, Stacey F et al. (2020). "Nudge strategies to improve healthcare providers' implementation of evidence-based guidelines, policies and practices: a systematic review of trials included within Cochrane systematic reviews." *Implementation Science*, 15:50. Systematic second-order analysis of nudge interventions drawn from Cochrane reviews.
 
-- [PMID 24359583](https://pubmed.ncbi.nlm.nih.gov/24359583/) — Hollands GJ, Shemilt I, Marteau TM et al. (2013). "Altering micro-environments to change population health behaviour: towards an evidence base for choice architecture interventions." *BMC Public Health*, 13:1218. Proposes the 5-P (Product/Place/Pricing/Promotion/Prompt) taxonomy for classifying micro-environment nudges.
+- [PMID 24359583](https://pubmed.ncbi.nlm.nih.gov/24359583/) — Hollands GJ, Shemilt I, Marteau TM et al. (2013). "Altering micro-environments to change population health behaviour: towards an evidence base for choice architecture interventions." *BMC Public Health*, 13:1218. Proposes a definition and a nine-type typology of choice architecture interventions in micro-environments (diet, physical activity, alcohol, tobacco).
 
-- [PMID 39052381](https://pubmed.ncbi.nlm.nih.gov/39052381/) — "Interventions involving nudge theory for COVID-19 vaccination: A systematic review and meta-analysis." *Health Psychology* (2024). Shows modest average effects, with much stronger effects in populations already inclined to vaccinate.
+- [PMID 39052381](https://pubmed.ncbi.nlm.nih.gov/39052381/) — Zhang J, Jin H (2024). "Interventions involving nudge theory for COVID-19 vaccination: A systematic review and meta-analysis." *Health Psychology*, 43(11), 779-790. Meta-analysis of 16 RCTs: pooled RR 1.21; multi-component nudges outperformed single nudges; effects weakened over time.
 
-# FAQ: Nudge theory
+## FAQ: Nudge theory
 
-## Q1. Do nudges actually work?
+### Q1. Do nudges actually work?
 
 Partially, and not uniformly. Publication-bias-corrected meta-analyses since 2022 find average effect sizes considerably smaller than early reports suggested. Default-option changes and friction-reducing interventions have the most robust effects. Information-framing-only interventions have small average effects. Nudges struggle when the target behaviour is tied to strong belief or identity.
 
-## Q2. Why did early nudge studies report larger effects?
+### Q2. Why did early nudge studies report larger effects?
 
-Publication bias and small-sample overestimation. Nudge trials cannot usually blind participants, and negative results are under-published. The Maier et al. 2022 PNAS analysis, using publication-bias-correction methods and pre-registration-aware analyses, substantially reduced the average effect size estimate in multiple domains.
+Publication bias and small-sample overestimation. Nudge trials cannot usually blind participants, and negative results are under-published. The Maier et al. 2022 PNAS analysis, using robust Bayesian publication-bias correction, reduced the overall estimate from d = 0.43 to about 0.04 and found no remaining evidence for an average effect.
 
-## Q3. Is manipulating defaults ethical?
+### Q3. Is manipulating defaults ethical?
 
 This is a central ethical question. Thaler and Sunstein's libertarian paternalism claims legitimacy from the preservation of formal choice: people can always opt out. Critics point out that when opting out is costly (time, cognitive effort, confrontation with a formal recommendation), the "freedom" is partly nominal. Practical safeguards include disclosing the nudge, ensuring low-friction opt-out, and treating state and corporate nudging asymmetrically from peer nudging.
 
-## Q4. How are nudges different from persuasion or advertising?
+### Q4. How are nudges different from persuasion or advertising?
 
 Thaler and Sunstein's original definition is that nudges do not substantially change economic incentives, do not use prohibition, and work through choice architecture. Financial incentives and legal mandates are not nudges. The boundary with persuasion is fuzzier: information reframing counts as a nudge, but emotionally manipulative messages are debated.
 
-## Q5. Can I use nudges on myself?
+### Q5. Can I use nudges on myself?
 
 In principle yes. "Self-nudging" uses personal environment design — phone notification settings, placement of healthy food at the front of the fridge, laying out running shoes the night before — as a form of friction-reduction and cue control. Note, however, that intervention trials measure average effects across populations, and no specific self-nudge is guaranteed to work for a particular individual. Trial and error within your own context is the realistic framing.
