@@ -4,7 +4,7 @@
 
 import type { ArticleMeta } from '../lib/select-article.js';
 import {
-  absUrl, excerptChars, hashtagsForArticle, readMoreLine, sourceLine,
+  absUrl, clipByUnit, excerptChars, hasPr, hashtagsForArticle, readMoreLine, sourceLinesFor,
 } from '../lib/sns-common.js';
 
 const MAX_BLUESKY = 300;
@@ -16,16 +16,17 @@ export function formatBlueskyPost(
   options: FormatOptions = { includeAffiliate: true },
 ): string {
   const url = absUrl(`/${meta.lang}/${meta.category}/${meta.slug}/`, 'bluesky', 'article');
-  const hasAff = options.includeAffiliate && !!meta.affiliateLinks && meta.affiliateLinks.length > 0;
+  const hasAff = options.includeAffiliate && hasPr(meta);
+  const source = sourceLinesFor(meta, 'bluesky');
   const tags = hashtagsForArticle({ platform: 'bluesky', lang: meta.lang, category: meta.category, hasAffiliate: hasAff });
 
-  const tryFull = (excerptMax: number): string => {
+  const tryFull = (excerptMax: number, fact: string = meta.fact): string => {
     const bodyLine = excerptChars(meta.bodyExcerpt, excerptMax, 'grapheme');
     const lines: string[] = [];
-    lines.push(meta.fact);
+    lines.push(fact);
     if (bodyLine) { lines.push(''); lines.push(bodyLine); }
     lines.push(''); lines.push(readMoreLine('bluesky', meta.lang)); lines.push(url);
-    lines.push(''); lines.push(...sourceLine(meta.pmid, meta.lang, 'bluesky'));
+    if (source.length > 0) { lines.push(''); lines.push(...source); }
     lines.push(''); lines.push(tags.join(' '));
     return lines.join('\n').trim();
   };
@@ -34,5 +35,9 @@ export function formatBlueskyPost(
     const text = tryFull(excerptMax);
     if ([...text].length <= MAX_BLUESKY) return text;
   }
-  return tryFull(0).slice(0, MAX_BLUESKY);
+  // 長い hook (長文記事) は本文抜粋を外しても収まらないので、URL・タグを残して fact 側を詰める
+  const overflow = [...tryFull(0)].length - MAX_BLUESKY;
+  const factMax = [...meta.fact].length - overflow;
+  if (factMax >= 40) return tryFull(0, clipByUnit(meta.fact, factMax, 'grapheme'));
+  return [...tryFull(0)].slice(0, MAX_BLUESKY).join('');
 }

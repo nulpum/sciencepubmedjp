@@ -11,7 +11,7 @@
 //   5. 原典 PMID + URL
 //   6. ハッシュタグ
 
-import type { Category } from '../types.js';
+import type { PostedCategory as Category } from '../lib/posted-tracker.js';
 import type { ArticleMeta } from '../lib/select-article.js';
 import { buildHashtags } from '../lib/hashtags.js';
 

@@ -5,7 +5,7 @@
 
 import type { ArticleMeta } from '../lib/select-article.js';
 import {
-  absUrl, excerptChars, hashtagsForArticle, prBookLine, readMoreLine, sourceLine,
+  absUrl, excerptChars, hasPr, hashtagsForArticle, prLineFor, readMoreLine, sourceLinesFor,
 } from '../lib/sns-common.js';
 
 const MAX_THREADS = 500;
@@ -19,7 +19,9 @@ export function formatThreadsPost(
   options: FormatOptions = { includeAffiliate: true },
 ): string {
   const url = absUrl(`/${meta.lang}/${meta.category}/${meta.slug}/`, 'threads', 'article');
-  const hasAff = options.includeAffiliate && !!meta.affiliateLinks && meta.affiliateLinks.length > 0;
+  const hasAff = options.includeAffiliate && hasPr(meta);
+  const prLine = hasAff ? prLineFor(meta, 'threads') : null;
+  const source = sourceLinesFor(meta, 'threads');
   const tags = hashtagsForArticle({ platform: 'threads', lang: meta.lang, category: meta.category, hasAffiliate: hasAff });
 
   const tryFull = (excerptMax: number): string => {
@@ -27,9 +29,9 @@ export function formatThreadsPost(
     const lines: string[] = [];
     lines.push(meta.fact);
     if (bodyLine) { lines.push(''); lines.push(bodyLine); }
-    if (hasAff) { lines.push(''); lines.push(prBookLine('threads', meta.lang)); }
+    if (prLine) { lines.push(''); lines.push(prLine); }
     lines.push(''); lines.push(readMoreLine('threads', meta.lang)); lines.push(url);
-    lines.push(''); lines.push(...sourceLine(meta.pmid, meta.lang, 'threads'));
+    if (source.length > 0) { lines.push(''); lines.push(...source); }
     lines.push(''); lines.push(tags.join(' '));
     return lines.join('\n').trim();
   };

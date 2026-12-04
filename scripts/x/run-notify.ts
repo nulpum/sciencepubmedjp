@@ -17,7 +17,7 @@ import { getAllPosted } from '../lib/posted-tracker.js';
 import { sendEmail } from '../lib/notify.js';
 import { formatXPost, xWeight } from './format-post.js';
 import type { ArticleMeta } from '../lib/select-article.js';
-import type { Category } from '../types.js';
+import type { PostedCategory as Category } from '../lib/posted-tracker.js';
 
 async function existsLocal(p: string): Promise<boolean> {
   try {

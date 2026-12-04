@@ -7,6 +7,8 @@
 //   npm run post:instagram -- --dry-run
 
 import '../lib/env.js';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { Logger } from '../lib/logger.js';
 import { selectArticleForPost } from '../lib/select-article.js';
 import { recordPost } from '../lib/posted-tracker.js';
@@ -67,6 +69,8 @@ async function main(): Promise<void> {
     lang: args.lang ?? 'ja',
     category: args.category,
     strategy: args.strategy,
+    // IG は画像必須。正方形画像 (public/square/{lang}/{slug}.png) が無い記事は選ばない
+    filter: (a) => existsSync(join(process.cwd(), 'public', 'square', a.lang, `${a.slug}.png`)),
   });
   if (!article) {
     Logger.warn('未投稿の記事がありません');

@@ -58,7 +58,7 @@ function escapeXml(s: string): string {
 
 export interface CardData {
   fact: string;              // メインのフック句 + 結論
-  category: 'psychology' | 'biology';
+  category: 'psychology' | 'biology' | 'relationship' | 'diet';
   size: CardSize;
 }
 
@@ -96,6 +96,8 @@ const LAYOUTS: Record<CardSize, CardLayout> = {
 const CATEGORY_LABEL: Record<CardData['category'], string> = {
   psychology: 'PSYCHOLOGY',
   biology: 'BIOLOGY',
+  relationship: 'RELATIONSHIP',
+  diet: 'DIET',
 };
 
 function buildSvg(data: CardData): string {

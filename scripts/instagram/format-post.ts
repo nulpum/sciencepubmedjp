@@ -5,11 +5,13 @@
 
 import type { ArticleMeta } from '../lib/select-article.js';
 import {
-  excerptSentences, hashtagsForArticle, prBookLine, readMoreLine, sourceLine,
+  excerptSentences, hasPr, hashtagsForArticle, prLineFor, readMoreLine, sourceLinesFor,
 } from '../lib/sns-common.js';
 
 export function formatInstagramCaption(meta: ArticleMeta): string {
-  const hasAff = !!meta.affiliateLinks && meta.affiliateLinks.length > 0;
+  const hasAff = hasPr(meta);
+  const prLine = prLineFor(meta, 'instagram');
+  const source = sourceLinesFor(meta, 'instagram');
   const tags = hashtagsForArticle({ platform: 'instagram', lang: meta.lang, category: meta.category, hasAffiliate: hasAff });
 
   const lines: string[] = [];
@@ -20,13 +22,15 @@ export function formatInstagramCaption(meta: ArticleMeta): string {
   lines.push('');
   lines.push(readMoreLine('instagram', meta.lang));
 
-  if (hasAff) {
+  if (prLine) {
     lines.push('');
-    lines.push(prBookLine('instagram', meta.lang));
+    lines.push(prLine);
   }
 
-  lines.push('');
-  lines.push(...sourceLine(meta.pmid, meta.lang, 'instagram'));
+  if (source.length > 0) {
+    lines.push('');
+    lines.push(...source);
+  }
 
   lines.push('');
   lines.push('.');

@@ -23,11 +23,14 @@ const LEGACY_PATH = join(process.cwd(), 'out', 'posted.json');
 
 export type Platform = 'threads' | 'facebook' | 'instagram' | 'bluesky';
 
+// psychology / biology は PubMed 豆知識記事、relationship / diet は長文記事
+export type PostedCategory = 'psychology' | 'biology' | 'relationship' | 'diet';
+
 export interface PostedRecord {
   platform: Platform;
   slug: string;
   lang: 'ja' | 'en';
-  category: 'psychology' | 'biology' | 'relationship';
+  category: PostedCategory;
   postedAt: string;
   postId?: string;
 }
@@ -93,9 +96,10 @@ export async function getAllPosted(platform?: Platform): Promise<PostedRecord[]>
 export async function getRecentlyPostedSlugs(
   hoursAgo: number,
   excludePlatform?: Platform,
+  now: number = Date.now(),
 ): Promise<Set<string>> {
   const data = await load();
-  const cutoffMs = Date.now() - hoursAgo * 3600 * 1000;
+  const cutoffMs = now - hoursAgo * 3600 * 1000;
   const set = new Set<string>();
   for (const r of data.posts) {
     if (excludePlatform && r.platform === excludePlatform) continue;

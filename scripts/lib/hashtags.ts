@@ -6,7 +6,7 @@
 //
 // カテゴリと言語ごとに用意。
 
-import type { Category } from '../types.js';
+import type { PostedCategory as Category } from './posted-tracker.js';
 
 type Lang = 'ja' | 'en';
 
@@ -27,6 +27,14 @@ const CATEGORY: Record<Lang, Record<Category, string[]>> = {
       '#生物学', '#進化生物学', '#動物行動学', '#生態学',
       '#人類学', '#微生物', '#自然', '#生命',
     ],
+    relationship: [
+      '#恋愛', '#心理学', '#恋愛心理学', '#人間関係',
+      '#婚活', '#マッチングアプリ', '#結婚', '#パートナーシップ',
+    ],
+    diet: [
+      '#ダイエット', '#栄養学', '#健康', '#減量',
+      '#筋トレ', '#食事', '#肥満', '#運動',
+    ],
   },
   en: {
     psychology: [
@@ -36,6 +44,12 @@ const CATEGORY: Record<Lang, Record<Category, string[]>> = {
     biology: [
       '#biology', '#evolution', '#ecology', '#anthropology',
       '#microbiome', '#animals', '#nature',
+    ],
+    relationship: [
+      '#relationships', '#psychology', '#dating', '#love', '#marriage',
+    ],
+    diet: [
+      '#nutrition', '#weightloss', '#health', '#fitness', '#protein',
     ],
   },
 };

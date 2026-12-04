@@ -9,7 +9,7 @@
 //
 // ここ を 通せば 3 本 の 見た目 と 誘導 が 1 つ の ブランド 感 に なる。
 
-import type { Category } from '../types.js';
+import type { PostedCategory as Category } from './posted-tracker.js';
 import { buildHashtags } from './hashtags.js';
 
 export type SnsPlatform = 'threads' | 'facebook' | 'instagram' | 'bluesky';
@@ -54,6 +54,28 @@ export function prBookLine(platform: SnsPlatform, lang: Lang): string {
   return compact ? '📖 Related books in article (#PR)' : '📖 Related books (#PR)';
 }
 
+// 長文記事 (恋愛・ダイエット) は関連書籍ではなく比較表の広告リンクを持つので、文言を分ける
+export function prAdLine(lang: Lang): string {
+  return lang === 'ja' ? '🛒 記事内に広告リンクを含みます (#PR)' : '🛒 Article contains affiliate links (#PR)';
+}
+
+export interface PrSource {
+  lang: Lang;
+  affiliateLinks?: { title: string; url: string }[];
+  hasAds?: boolean;
+}
+
+export function hasPr(meta: PrSource): boolean {
+  return (meta.affiliateLinks?.length ?? 0) > 0 || !!meta.hasAds;
+}
+
+/** 記事に合った #PR 行 (関連書籍 or 広告リンク)。#PR 不要なら null */
+export function prLineFor(meta: PrSource, platform: SnsPlatform): string | null {
+  if ((meta.affiliateLinks?.length ?? 0) > 0) return prBookLine(platform, meta.lang);
+  if (meta.hasAds) return prAdLine(meta.lang);
+  return null;
+}
+
 export function readMoreLine(platform: SnsPlatform, lang: Lang): string {
   if (platform === 'instagram') {
     return lang === 'ja'
@@ -69,6 +91,22 @@ export function sourceLine(pmid: string, lang: Lang, platform: SnsPlatform): str
     return [`📄 ${lang === 'ja' ? '原典' : 'Source'}: PMID ${pmid}`, pubmedUrl(pmid)];
   }
   return [`📄 PMID ${pmid}`];
+}
+
+/** PMID があれば PMID、無ければ DOI、どちらも無ければ空配列 */
+export function sourceLinesFor(
+  meta: { pmid?: string; doi?: string; lang: Lang },
+  platform: SnsPlatform,
+): string[] {
+  if (meta.pmid) return sourceLine(meta.pmid, meta.lang, platform);
+  if (meta.doi) {
+    const isLong = platform === 'facebook' || platform === 'instagram';
+    if (isLong) {
+      return [`📄 ${meta.lang === 'ja' ? '原典' : 'Source'}: DOI ${meta.doi}`, `https://doi.org/${meta.doi}`];
+    }
+    return [`📄 DOI ${meta.doi}`];
+  }
+  return [];
 }
 
 // ---------------------------------------------------------------------------

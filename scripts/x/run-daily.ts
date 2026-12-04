@@ -25,7 +25,7 @@ import { Logger } from '../lib/logger.js';
 import { sendEmail } from '../lib/notify.js';
 import { formatXPost, xWeight } from './format-post.js';
 import type { ArticleMeta } from '../lib/select-article.js';
-import type { Category } from '../types.js';
+import type { PostedCategory as Category } from '../lib/posted-tracker.js';
 
 const CONTENT_DIR = join(process.cwd(), 'src', 'content');
 const X_EMAILED_PATH = join(process.cwd(), 'data', 'x-emailed.json');
