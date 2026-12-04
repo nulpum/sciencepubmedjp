@@ -60,6 +60,17 @@ jobs:
           AMAZON_PARTNER_TAG: ${{ secrets.AMAZON_PARTNER_TAG }}
           MOSHIMO_A_ID: ${{ secrets.MOSHIMO_A_ID }}
 
+      # 公開前チェック(scripts/check-content/)。今回生成した記事だけを確かめる。
+      # 太字崩れ・和文スペース・論文番号の実在のどれかで失敗すると、ここでジョブが止まり、
+      # 後の画像生成とコミット・push は行われない(失敗は GitHub がメールで知らせる)。
+      - name: Content check (new articles only)
+        run: |
+          list="$RUNNER_TEMP/new-articles.txt"
+          git ls-files --others --modified --exclude-standard -- src/content | grep -E '\.md$' > "$list" || true
+          echo "対象の記事:"
+          cat "$list"
+          npm run check:content -- --files-from "$list"
+
       - name: Generate OG images (1200x630) for new articles
         run: npm run generate:og
 

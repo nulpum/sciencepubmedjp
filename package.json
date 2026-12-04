@@ -9,6 +9,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "check": "astro check",
+    "check:content": "node scripts/check-content/index.mjs",
     "gen:fetch": "tsx scripts/pubmed/run-fetch.ts",
     "gen:generate": "tsx scripts/claude/run-generate.ts",
     "gen:fetch-books": "tsx scripts/amazon/run-fetch-books.ts",
@@ -60,8 +61,13 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.4",
+    "@astrojs/compiler": "2.13.1",
     "@types/node": "^22.10.0",
+    "mdast-util-from-markdown": "2.0.3",
+    "mdast-util-gfm": "3.1.0",
+    "micromark-extension-gfm": "3.0.0",
     "tsx": "^4.19.0",
-    "typescript": "^5.7.0"
+    "typescript": "^5.7.0",
+    "yaml": "2.9.0"
   }
 }

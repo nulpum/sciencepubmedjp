@@ -1,0 +1,96 @@
+name: Content check
+
+# 記事の公開前チェック(scripts/check-content/)。
+#   1. 太字崩れ: 描画後に生の ** が残っていないか(記事の原稿と、ビルド後の HTML)
+#   2. 和文スペース: 和文どうしの間の半角スペース(本文・表示される frontmatter・テンプレート)
+#   3. 論文番号: PMID・arXiv ID・DOI の実在、リンクの文字と行き先の一致、題名・年の照合
+# Cloudflare は Git 連携でデプロイするため、ここで公開を止めることはできない。
+# 役目は通知で、失敗すれば GitHub が持ち主にメールで知らせる。
+# push と PR では変わったファイルだけ、週1回と手動実行では全件の論文番号を確かめる。
+# ビルド後の HTML は毎回全ページを確かめる。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/content/**'
+      - 'src/pages/**'
+      - 'src/components/**'
+      - 'src/layouts/**'
+      - 'src/lib/**'
+      - 'src/config/**'
+      - 'scripts/check-content/**'
+      - '.github/workflows/content-check.yml'
+  pull_request:
+    paths:
+      - 'src/content/**'
+      - 'src/pages/**'
+      - 'src/components/**'
+      - 'src/layouts/**'
+      - 'src/lib/**'
+      - 'src/config/**'
+      - 'scripts/check-content/**'
+      - '.github/workflows/content-check.yml'
+  schedule:
+    - cron: '17 0 * * 1' # 毎週月曜 09:17 JST(UTC 月 00:17)に全件
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# PR は新しい push で古い実行を取り消す。main への push は取り消さない
+# (取り消すと、その push で変わったファイルが確かめられないまま残るため)
+concurrency:
+  group: content-check-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          # 変更ファイルを git diff で求めるため履歴を取る(中身は必要な分だけ取得)
+          fetch-depth: 0
+          filter: blob:none
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Decide scope
+        id: scope
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ "$EVENT" = "push" ] && [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ] \
+             && git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            echo "args=--changed ${BEFORE}..HEAD" >> "$GITHUB_OUTPUT"
+          elif [ "$EVENT" = "pull_request" ] && [ -n "$PR_BASE" ]; then
+            echo "args=--changed ${PR_BASE}" >> "$GITHUB_OUTPUT"
+          else
+            echo "args=--all" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check articles and templates
+        env:
+          ARGS: ${{ steps.scope.outputs.args }}
+        run: npm run check:content -- $ARGS
+
+      - name: Build
+        id: build
+        if: ${{ !cancelled() }}
+        run: npm run build
+
+      - name: Check built HTML (dist)
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: npm run check:content -- --dist-only
