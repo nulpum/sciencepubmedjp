@@ -13,8 +13,14 @@
 //   - guard flag で init 処理 は 1 度だけ
 //   - 各 slot は dataset.filled で 二重挿入防止
 //   - 各 slot が 独立 に 重み付き ランダム banner を 表示
+//
+// placement: GA4 の affiliate_click で、どの位置のバナーが押されたかを見分ける値
+interface Props {
+  placement?: string;
+}
+const { placement = 'moshimo-banner' } = Astro.props;
 ---
-<aside class="moshimo-banner" aria-label="スポンサー広告">
+<aside class="moshimo-banner" aria-label="スポンサー広告" data-ad-placement={placement}>
   <p class="moshimo-banner__label">📖 スポンサー</p>
   <div class="moshimo-banner__slot" data-moshimo-slot>
     <!-- lazy-fetched banner が ここに 挿入 -->
@@ -59,6 +65,7 @@
         }
         var b = banners[idx];
         slot.innerHTML = b.html;
+        if (b.id) slot.setAttribute('data-ad-key', String(b.id));
         if (typeof gtag === 'function') {
           gtag('event', 'moshimo_banner_impression', { banner_id: b.id, banner_index: idx });
         }

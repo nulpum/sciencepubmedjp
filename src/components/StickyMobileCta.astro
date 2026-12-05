@@ -5,6 +5,8 @@
 // - × ボタンで閉じられる、閉じたら localStorage に記録して 7日間再表示なし
 // - スクロールで一定量下がってから表示 (即表示だと押し付け感が強い)
 
+import { affiliateOfferKey } from '../lib/affiliate-offer-key';
+
 interface Props {
   links: { title: string; url: string }[];
   lang?: 'ja' | 'en';
@@ -25,7 +27,7 @@ const t = {
 }[lang];
 ---
 {(amazonLink || rakutenLink) && (
-  <div id="sticky-cta" class="sticky-cta" data-hidden hidden aria-hidden="true">
+  <div id="sticky-cta" class="sticky-cta" data-ad-placement="sticky-mobile" data-hidden hidden aria-hidden="true">
     <div class="sticky-cta__inner">
       <span class="sticky-cta__label">{t.label} <small>{t.pr}</small></span>
       <div class="sticky-cta__actions">
@@ -37,6 +39,7 @@ const t = {
             class="sticky-cta__btn sticky-cta__btn--amazon"
             data-affiliate="amazon"
             data-variant="sticky"
+            data-ad-key={affiliateOfferKey(amazonLink.url)}
           >{t.amazon}</a>
         )}
         {rakutenLink && (
@@ -47,6 +50,7 @@ const t = {
             class="sticky-cta__btn sticky-cta__btn--rakuten"
             data-affiliate="rakuten"
             data-variant="sticky"
+            data-ad-key={affiliateOfferKey(rakutenLink.url)}
           >{t.rakuten}</a>
         )}
         <button

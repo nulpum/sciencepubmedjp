@@ -13,7 +13,7 @@ const { slug } = Astro.props as Props;
 const picks = gumroadPicksFor(slug);
 ---
 {picks.length > 0 && (
-  <aside class="gr-picks" aria-label="Tools for students and researchers">
+  <aside class="gr-picks" aria-label="Tools for students and researchers" data-ad-placement="gumroad-picks">
     <p class="gr-picks__label">🧰 Tools for students and researchers</p>
     <p class="gr-picks__sub">Templates made by independent creators, sold on Gumroad:</p>
     <ul class="gr-picks__list">
@@ -26,6 +26,7 @@ const picks = gumroadPicksFor(slug);
             class="gr-picks__link"
             data-affiliate="gumroad"
             data-gumroad-pick={p.id}
+            data-ad-key={p.id}
           >
             <span class="gr-picks__name">{p.name}</span>
             <span class="gr-picks__creator">by {p.creator}</span>

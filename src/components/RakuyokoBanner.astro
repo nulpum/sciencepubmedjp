@@ -26,7 +26,7 @@ const hint = lang === 'en'
   : '大学生・院生・専門学生なら 6ヶ月無料';
 ---
 {b && (
-  <div class="rakuyoko-banner" data-banner-id={b.id}>
+  <div class="rakuyoko-banner" data-banner-id={b.id} data-ad-placement="rakuyoko-banner" data-ad-key={b.id}>
     <div class="rb-header">
       <span class="rb-badge">{lang === 'en' ? 'Sponsored' : 'PR'}</span>
       <strong class="rb-title">{b.title}</strong>

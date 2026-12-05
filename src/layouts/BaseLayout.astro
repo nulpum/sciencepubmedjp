@@ -312,6 +312,116 @@ const siteName = lang === 'ja' ? 'PubMed Trivia' : 'PubMed Trivia';
       })();
     </script>
 
+    {/* 全アフィリエイトリンクのクリック計測 (2026-12-05 追加)
+        ASPの管理画面のクリック数はbotが大半だったため、アフィリエイトの効果はこのイベントで測る。
+        対象: rel に sponsored を含むリンク、または既知のASPドメインへのリンク(部品を問わない)。
+        上の amazon_link_click などは過去の数字と比べるために残している。
+        パラメータ:
+          asp       amazon / moshimo / a8 / valuecommerce / rakuten / gumroad / other
+          placement 一番近い祖先(自身を含む)の data-ad-placement。無ければ位置から推定
+          ad_key    一番近い祖先(自身を含む)の data-ad-key。広告枠の iframe へのフォーカスは 'iframe'
+          page_path / page_lang
+          link_url / link_domain  GA4の組み込みディメンション(リンク先URL・リンク先ドメイン)に入る
+        中クリック(新しいタブで開く)も auxclick で数える。 */}
+    <script is:inline>
+      (function () {
+        if (window.__affiliateClickInit) return;
+        window.__affiliateClickInit = true;
+        // 上から順に判定する。もしも経由の楽天・Amazonリンクは moshimo になる
+        var ASP_HOSTS = [
+          ['moshimo', /(^|\.)moshimo\.com$/],
+          ['a8', /(^|\.)a8\.net$/],
+          ['valuecommerce', /(^|\.)valuecommerce\.(com|ne\.jp)$/],
+          ['amazon', /(^|\.)amazon\.(co\.jp|com)$|^amzn\.(to|asia)$/],
+          ['rakuten', /(^|\.)rakuten\.co\.jp$/],
+          ['gumroad', /(^|\.)gumroad\.com$/],
+        ];
+        function urlOf(link) {
+          try {
+            var href = link.getAttribute('href') || '';
+            if (!href || href.charAt(0) === '#') return null;
+            return new URL(href, location.href);
+          } catch (e) {
+            return null;
+          }
+        }
+        function aspOf(host) {
+          for (var i = 0; i < ASP_HOSTS.length; i++) {
+            if (ASP_HOSTS[i][1].test(host)) return ASP_HOSTS[i][0];
+          }
+          return '';
+        }
+        function isSponsored(link) {
+          return /(^|\s)sponsored(\s|$)/i.test(link.getAttribute('rel') || '');
+        }
+        function placementOf(link) {
+          var el = link.closest('[data-ad-placement]');
+          if (el) return el.getAttribute('data-ad-placement') || 'other';
+          if (link.closest('.search-card')) return 'search-result';
+          if (link.closest('.site-main')) return 'in-content';
+          return 'other';
+        }
+        function langOf() {
+          var l = (document.documentElement.getAttribute('lang') || '').toLowerCase();
+          if (l.indexOf('ja') === 0) return 'ja';
+          if (l.indexOf('en') === 0) return 'en';
+          return location.pathname.indexOf('/en/') === 0 ? 'en' : 'ja';
+        }
+        function track(ev) {
+          if (ev.type === 'auxclick' && ev.button !== 1) return;
+          var link = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+          if (!link) return;
+          var url = urlOf(link);
+          var host = url ? url.hostname.toLowerCase() : '';
+          var asp = aspOf(host);
+          if (!asp && !isSponsored(link)) return;
+          if (typeof gtag !== 'function') return;
+          var keyEl = link.closest('[data-ad-key]');
+          try {
+            gtag('event', 'affiliate_click', {
+              asp: asp || 'other',
+              placement: placementOf(link),
+              ad_key: keyEl ? keyEl.getAttribute('data-ad-key') || '' : '',
+              page_path: location.pathname,
+              page_lang: langOf(),
+              link_url: url ? url.href.slice(0, 100) : '',
+              link_domain: host,
+              transport_type: 'beacon',
+            });
+          } catch (e) {}
+        }
+        document.addEventListener('click', track, { capture: true, passive: true });
+        document.addEventListener('auxclick', track, { capture: true, passive: true });
+
+        // 楽天モーションウィジェットなど、別ドメインの iframe の中のクリックは上では拾えない。
+        // 広告枠(data-ad-placement の中)の iframe にフォーカスが移ったとき(=中をクリックしたとき)を代わりに数える。
+        // スライド送りのボタンなど、リンク以外のクリックも入るため ad_key を 'iframe' にして区別する。
+        window.addEventListener('blur', function () {
+          setTimeout(function () {
+            var frame = document.activeElement;
+            if (!frame || frame.tagName !== 'IFRAME') return;
+            var box = frame.closest('[data-ad-placement]');
+            if (!box || typeof gtag !== 'function') return;
+            var url = null;
+            try { url = new URL(frame.src, location.href); } catch (e) {}
+            var host = url ? url.hostname.toLowerCase() : '';
+            try {
+              gtag('event', 'affiliate_click', {
+                asp: aspOf(host) || 'other',
+                placement: box.getAttribute('data-ad-placement') || 'other',
+                ad_key: 'iframe',
+                page_path: location.pathname,
+                page_lang: langOf(),
+                link_url: url ? (url.origin + url.pathname).slice(0, 100) : '',
+                link_domain: host,
+                transport_type: 'beacon',
+              });
+            } catch (e) {}
+          }, 0);
+        });
+      })();
+    </script>
+
         {/* Google Search Console 認証メタタグ (GA4 経由認証を使う場合は不要、
         HTML タグ認証なら content="..." の値を Search Console 側でコピペ確認用に埋める) */}
     {/* <meta name="google-site-verification" content="ここに認証文字列を入れる" /> */}
@@ -401,7 +511,7 @@ const siteName = lang === 'ja' ? 'PubMed Trivia' : 'PubMed Trivia';
     {/* ヘッダー下のグローバルバナー (全ページ、JA のみ) */}
     {lang === 'ja' && (
       <div class="global-banner">
-        <MoshimoBanner />
+        <MoshimoBanner placement="moshimo-header" />
       </div>
     )}
 
@@ -411,7 +521,7 @@ const siteName = lang === 'ja' ? 'PubMed Trivia' : 'PubMed Trivia';
       </main>
       {lang === 'ja' && (
         <aside class="site-sidebar" aria-label="スポンサー広告">
-          <MoshimoBanner />
+          <MoshimoBanner placement="moshimo-sidebar" />
         </aside>
       )}
     </div>

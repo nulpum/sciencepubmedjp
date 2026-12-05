@@ -27,7 +27,7 @@ const { href, title, cta, prLabel = '#PR' } = Astro.props;
   data-ad-variant="reading-complete"
   data-ad-placement="reading-complete"
 ></div>
-<aside class="reading-cta" hidden>
+<aside class="reading-cta" data-ad-placement="reading-complete" hidden>
   <a class="reading-cta__link" href={href} rel="sponsored nofollow noopener" target="_blank">
     <span class="reading-cta__label">{prLabel}</span>
     <span class="reading-cta__title">{title}</span>

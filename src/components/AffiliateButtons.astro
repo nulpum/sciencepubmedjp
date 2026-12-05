@@ -15,6 +15,8 @@
 //   mid    - 記事中盤 (本文と原典の間)
 //   bottom - 記事末尾 (フル開示 + 補助リンク chip)
 
+import { affiliateOfferKey } from '../lib/affiliate-offer-key';
+
 interface Props {
   links: { title: string; url: string }[];
   variant: 'top' | 'mid' | 'bottom';
@@ -120,7 +122,7 @@ const disclosureFull = lang === 'ja'
   : '#PR / This site participates in Amazon Associates and Rakuten Books (via Moshimo Affiliate). Purchases or free-trial signups via these links may earn us a small commission at no extra cost to you.';
 ---
 {primaries.length > 0 && (
-  <aside class={`aff-cta aff-cta--${variant}`}>
+  <aside class={`aff-cta aff-cta--${variant}`} data-ad-placement={`aff-cta-${variant}`}>
     <p class="aff-cta__label">{t.emoji} {t.title}</p>
     <p class="aff-cta__sub">{t.sub}</p>
     <div class="aff-cta__buttons">
@@ -132,6 +134,7 @@ const disclosureFull = lang === 'ja'
           class={`aff-cta__btn aff-cta__btn--${p.kind}`}
           data-affiliate={p.kind}
           data-variant={variant}
+          data-ad-key={affiliateOfferKey(p.url)}
         >
           <span class="aff-cta__btn-text">{p.label}</span>
           <span class="aff-cta__btn-arrow">→</span>
@@ -151,6 +154,8 @@ const disclosureFull = lang === 'ja'
                 target="_blank"
                 class={`aff-cta__chip ${isAmz ? 'aff-cta__chip--amazon' : 'aff-cta__chip--rakuten'}`}
                 data-affiliate={isAmz ? 'amazon-extra' : 'rakuten-extra'}
+                data-ad-placement={`aff-cta-${variant}-chip`}
+                data-ad-key={affiliateOfferKey(link.url)}
               >
                 {link.title}
               </a>

@@ -22,8 +22,11 @@ const baseCta = variant ? CAREER_CTAS[variant] : null;
 function resolveCta(base: typeof baseCta, s?: string) {
   if (!base) return null;
   const alts = base.alternatives ?? [];
-  if (alts.length === 0) return base;
-  const pool = [base, ...alts.map(a => ({ ...base, ...a }))];
+  // adKey: GA4 の affiliate_click で、どの案件が押されたかを見分ける(本体は id、代替は id-alt1 から)
+  const pool = [
+    { ...base, adKey: base.id },
+    ...alts.map((a, i) => ({ ...base, ...a, adKey: `${base.id}-alt${i + 1}` })),
+  ];
   return pool[hashSlug(s) % pool.length];
 }
 const cta = resolveCta(baseCta, slug);
@@ -37,6 +40,8 @@ const shouldRender = cta && (!cta.placeholder || previewMode);
   <aside
     class={`career-cta career-cta--${cta.variant} ${cta.placeholder ? 'is-placeholder' : ''}`}
     data-variant={cta.variant}
+    data-ad-placement="career-cta"
+    data-ad-key={cta.adKey}
     data-placeholder={cta.placeholder ? '1' : '0'}
     aria-label={cta.title}
   >
