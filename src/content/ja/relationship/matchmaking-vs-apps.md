@@ -113,7 +113,7 @@ comparison:
 
 ## 選択肢が多すぎると人は決められない ― Iyengar 2000の jam 実験
 
-結婚相談所とマッチングアプリの違いを心理学的に読む最短の論文は、**Iyengar & Lepper 2000 "When choice is demotivating"** (PMID [11138768](https://pubmed.ncbi.nlm.nih.gov/11138768/))。 選択肢過多(choice overload)研究の定番で、現代の消費者行動・意思決定研究で5,000回以上引用されている。
+結婚相談所とマッチングアプリの違いを心理学的に読む最短の論文は、**Iyengar & Lepper 2000 "When choice is demotivating"** (PMID [11138768](https://pubmed.ncbi.nlm.nih.gov/11138768/))。選択肢過多(choice overload)研究の定番で、現代の消費者行動・意思決定研究で5,000回以上引用されている。
 
 彼らの一番有名な実験(jam experiment) :
 

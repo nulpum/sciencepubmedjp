@@ -87,9 +87,8 @@ function* walk(dir) {
 
 /**
  * dist 以下の全 HTML を調べる。
- * knownBold(text, idx) は ** が既知の問題に当たるとき、その id を返す。
  */
-export function checkDist(distDir, { knownBold } = {}) {
+export function checkDist(distDir) {
   const findings = [];
   let pages = 0;
   for (const file of walk(distDir)) {
@@ -103,7 +102,6 @@ export function checkDist(distDir, { knownBold } = {}) {
         line: 0,
         rule: 'bold',
         level: 'error',
-        known: knownBold?.(text, i) || undefined,
         message: `描画後に生の ** が残っている: ${snippet(text, i)}`,
       });
     }
@@ -117,7 +115,6 @@ export function checkDist(distDir, { knownBold } = {}) {
           line: 0,
           rule: 'bold',
           level: 'error',
-          known: knownBold?.(a.text, i) || undefined,
           message: `生の ** (${a.where}): ${snippet(a.text, i)}`,
         });
       }

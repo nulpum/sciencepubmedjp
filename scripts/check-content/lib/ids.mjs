@@ -108,8 +108,10 @@ const ncbiThrottle = makeThrottle(400);
 // arXiv は3秒に1回を求めている
 const arxivThrottle = makeThrottle(3100);
 const crossrefThrottle = makeThrottle(250);
+// API が混んでいるときに使う arxiv.org/abs/<id> への HEAD
+const arxivAbsThrottle = makeThrottle(1000);
 
-async function fetchRetry(url, init, throttle, { tries = 4, okStatuses = [] } = {}) {
+async function fetchRetry(url, init, throttle, { tries = 4, okStatuses = [], backoffMs = 1500 } = {}) {
   let lastErr;
   for (let i = 0; i < tries; i++) {
     await throttle();
@@ -122,13 +124,16 @@ async function fetchRetry(url, init, throttle, { tries = 4, okStatuses = [] } = 
       if (res.ok || okStatuses.includes(res.status)) return res;
       if (res.status === 429 || res.status >= 500) {
         lastErr = new Error(`HTTP ${res.status}`);
-        await sleep(1500 * (i + 1));
+        // Retry-After(秒)があれば従う。長すぎる待ちは60秒で打ち切る
+        const ra = Number(res.headers.get('retry-after'));
+        const wait = Math.min(60000, Math.max(Number.isFinite(ra) ? ra * 1000 : 0, backoffMs * 2 ** i));
+        if (i < tries - 1) await sleep(wait);
         continue;
       }
       return res;
     } catch (e) {
       lastErr = e;
-      await sleep(1500 * (i + 1));
+      if (i < tries - 1) await sleep(backoffMs * 2 ** i);
     }
   }
   throw lastErr || new Error('fetch failed');
@@ -169,20 +174,36 @@ function xmlText(s) {
     .trim();
 }
 
-/** arXiv ID をまとめて引く。Map<id, {title, year} | null> */
+/** arXiv ID をまとめて引く。Map<id, {title, year} | null>。API が使えなければ abs ページで実在だけ確かめる */
 export async function lookupArxiv(ids) {
+  try {
+    return await lookupArxivApi(ids);
+  } catch (e) {
+    console.warn(`arXiv API が使えない(${e.message})ので、arxiv.org/abs で実在だけ確かめる`);
+    const result = new Map();
+    for (const id of new Set(ids)) {
+      const res = await fetchRetry(`https://arxiv.org/abs/${id}`, { method: 'HEAD' }, arxivAbsThrottle, { okStatuses: [404], backoffMs: 3000 });
+      if (res.ok) result.set(id, { title: null, year: null });
+      else if (res.status === 404) result.set(id, null);
+      else throw new Error(`arxiv.org/abs HTTP ${res.status} (${id})`);
+    }
+    return result;
+  }
+}
+
+async function lookupArxivApi(ids) {
   const result = new Map();
   const list = [...new Set(ids)];
   for (let i = 0; i < list.length; i += 50) {
     const batch = list.slice(i, i + 50);
     const url = `${ARXIV}?id_list=${batch.map(encodeURIComponent).join(',')}&max_results=${batch.length + 5}`;
-    const res = await fetchRetry(url, {}, arxivThrottle);
+    const res = await fetchRetry(url, {}, arxivThrottle, { tries: 3, backoffMs: 5000 });
     const xml = await res.text();
     if (!res.ok) {
       // 書式の誤った ID が混ざると 400 になる。1件ずつ引き直す
       if (res.status === 400 && batch.length > 1) {
         for (const id of batch) {
-          const one = await lookupArxiv([id]);
+          const one = await lookupArxivApi([id]);
           result.set(id, one.get(id) ?? null);
         }
         continue;

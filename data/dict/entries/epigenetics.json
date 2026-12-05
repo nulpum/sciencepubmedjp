@@ -14,7 +14,7 @@
     "en": "Epigenetics is the study of changes in gene activity and expression that do not involve alterations to the DNA sequence itself, yet can be maintained through cell divisions. Chemical marks such as DNA methylation and histone modifications regulate whether genes are turned on or off. This field highlights how environmental factors and lifestyle can influence gene expression patterns."
   },
   "usage": {
-    "ja": "論文では「epigenetic modifications」や「DNA methylation analysis」として、がん研究・発生生物学・老化研究などで広く登場します。バイサルファイト シーケンスやChIP-seqといった手法でメチル化パターンやヒストン修飾を測定し、疾患との関連や世代を超えた影響を調べます。",
+    "ja": "論文では「epigenetic modifications」や「DNA methylation analysis」として、がん研究・発生生物学・老化研究などで広く登場します。バイサルファイトシーケンスやChIP-seqといった手法でメチル化パターンやヒストン修飾を測定し、疾患との関連や世代を超えた影響を調べます。",
     "en": "In research papers, terms like 'epigenetic modifications' and 'DNA methylation analysis' appear frequently in cancer studies, developmental biology, and aging research. Techniques such as bisulfite sequencing and ChIP-seq are used to measure methylation patterns and histone modifications, exploring disease associations and transgenerational effects."
   },
   "synonyms": {

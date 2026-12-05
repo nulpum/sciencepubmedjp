@@ -10,6 +10,7 @@ import AdUnit from '../../../components/AdUnit.astro';
 import ShareX from '../../../components/ShareX.astro';
 import RakutenMotionWidget from '../../../components/RakutenMotionWidget.astro';
 import MoshimoBanner from '../../../components/MoshimoBanner.astro';
+import { stripEditorNoteLabel } from '../../../lib/editor-note.mjs';
 
 export async function getStaticPaths() {
   const posts = await getCollection('ja_psychology');
@@ -215,10 +216,10 @@ export const prerender = true;
         <p class="article__quick-answer-head">💡 Quick Answer (この研究の結論を一言で)</p>
         <p class="article__fact"><strong>{post.data.fact}</strong></p>
       </aside>
-      {post.data.editor_note && (
+      {stripEditorNoteLabel(post.data.editor_note) && (
         <aside class="article__editor-note" aria-label="編集ノート">
           <p class="article__editor-note-head">📝 編集ノート</p>
-          <p>{post.data.editor_note}</p>
+          <p>{stripEditorNoteLabel(post.data.editor_note)}</p>
         </aside>
       )}
     </header>

@@ -168,26 +168,26 @@ interface FeaturedBook {
 
 const FEATURED_PSYCHOLOGY_JA: FeaturedBook[] = [
   { title: 'ファスト&スロー 上 (ダニエル・カーネマン)', asin: 'B009TKR346',
-    blurb: '行動経済学 ノーベル賞 の 原点、2 つの 思考システム の 見取り図' },
+    blurb: '行動経済学ノーベル賞の原点、2つの思考システムの見取り図' },
   { title: '予想どおりに不合理 (ダン・アリエリー)', asin: 'B00AVDR66S',
-    blurb: '人は 合理的に 選べない — 行動経済学の 入門定番' },
+    blurb: '人は合理的に選べない — 行動経済学の入門定番' },
   { title: '嫌われる勇気 (岸見一郎・古賀史健)', asin: '4478025819',
-    blurb: 'アドラー心理学 の 対話本、累計 200 万部 の 定番' },
+    blurb: 'アドラー心理学の対話本、累計200万部の定番' },
   { title: 'サピエンス全史 上 (ユヴァル・ノア・ハラリ)', asin: 'B01JTYMH1S',
-    blurb: '認知革命 と ホモ・サピエンス の 進化史、心理の 起源' },
+    blurb: '認知革命とホモ・サピエンスの進化史、心理の起源' },
   { title: 'スイッチ! (チップ&ダン・ハース)', asin: 'B00AU7AWS6',
-    blurb: '行動変容の 心理メカニズム、象 と 象使い の 比喩' },
+    blurb: '行動変容の心理メカニズム、象と象使いの比喩' },
 ];
 
 const FEATURED_BIOLOGY_JA: FeaturedBook[] = [
   { title: '利己的な遺伝子 (リチャード・ドーキンス、40周年記念版)', asin: 'B01N00RE9P',
-    blurb: '遺伝子中心視点 の 進化論、現代生物学 の 必読書' },
+    blurb: '遺伝子中心視点の進化論、現代生物学の必読書' },
   { title: '生物と無生物のあいだ (福岡伸一)', asin: 'B003TU14IQ',
-    blurb: '動的平衡 の 生命観、サントリー学芸賞 受賞 の 名著' },
+    blurb: '動的平衡の生命観、サントリー学芸賞受賞の名著' },
   { title: 'サピエンス全史 上 (ハラリ)', asin: 'B01JTYMH1S',
-    blurb: 'ホモ・サピエンス の 進化史、生物学と 歴史の 架橋' },
+    blurb: 'ホモ・サピエンスの進化史、生物学と歴史の架橋' },
   { title: 'カラー図解 生物学の基礎', asin: '4062919796',
-    blurb: '大学 1 年生 向け の 定番 入門、研究の 前提知識 を 一気に' },
+    blurb: '大学1年生向けの定番入門、研究の前提知識を一気に' },
 ];
 
 const FEATURED_PSYCHOLOGY_EN: FeaturedBook[] = [
@@ -304,7 +304,7 @@ function buildFallbackLinks(
     });
     if (aId && topicKw) {
       links.push({
-        title: `「${topicKw}」で 楽天ブックス 検索`,
+        title: `「${topicKw}」で楽天ブックス検索`,
         url: buildRakutenSearchLink({ aId, keyword: topicKw, category: 'books' }),
       });
     }

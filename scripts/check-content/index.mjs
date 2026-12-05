@@ -27,13 +27,13 @@ import {
   TITLE_SIMILARITY_MIN,
   YEAR_TOLERANCE,
   KNOWN_ISSUES,
-  isKnownBoldPrefix,
   knownIssueFor,
 } from './config.mjs';
 import { findJaSpaces, snippet } from './lib/ja-space.mjs';
 import { splitFrontmatter, readFrontmatter, bodyTextBlocks } from './lib/markdown.mjs';
 import { checkAstroFile, checkScriptFile } from './lib/templates.mjs';
 import { checkDist } from './lib/dist.mjs';
+import { stripEditorNoteLabel } from '../../src/lib/editor-note.mjs';
 import {
   extractMentions,
   normalizeArxiv,
@@ -145,14 +145,14 @@ function checkArticle(file) {
     for (const e of fm.errors) add({ file, line: 1, rule: 'frontmatter', level: 'error', message: `frontmatter を読めない: ${e}` });
     for (const s of fm.scalars) {
       if (!DISPLAY_FIELDS.has(s.path) || typeof s.value !== 'string') continue;
-      const v = s.value;
+      // editor_note の先頭の見出し(**Editor's note:** など)は、テンプレートが外して表示する
+      const v = s.path === 'editor_note' ? stripEditorNoteLabel(s.value) : s.value;
       for (let i = v.indexOf('**'); i !== -1; i = v.indexOf('**', i + 2)) {
         add({
           file,
           line: s.line,
           rule: 'bold',
           level: 'error',
-          known: isKnownBoldPrefix(v, i),
           message: `${s.path} に生の **(frontmatter は装飾されずにそのまま表示される): ${snippet(v, i)}`,
         });
       }
@@ -316,7 +316,7 @@ if (opts.dist) {
   if (!existsSync(opts.dist)) {
     add({ file: opts.dist, line: 0, rule: 'internal', level: 'error', message: `${opts.dist} が無い。先に npm run build を実行する` });
   } else {
-    const r = checkDist(opts.dist, { knownBold: isKnownBoldPrefix });
+    const r = checkDist(opts.dist);
     distPages = r.pages;
     findings.push(...r.findings);
   }

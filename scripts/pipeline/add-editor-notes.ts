@@ -18,6 +18,7 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import Anthropic from '@anthropic-ai/sdk';
 import { Logger } from '../lib/logger.js';
+import { stripEditorNoteLabel } from '../../src/lib/editor-note.mjs';
 
 const CONTENT_DIR = join(process.cwd(), 'src', 'content');
 
@@ -146,6 +147,7 @@ function buildSystemPrompt(lang: 'ja' | 'en'): string {
 - 医学的助言 / 「必ず治る」等 の 薬機法 違反表現 禁止
 - 「〜ではないでしょうか」「〜と 思います」等 の 曖昧な 自己言及 禁止
 - 事実に 基づく 淡々とした 編集者 トーン ("ですます"調 or 常体 どちらでも OK、記事に合わせる)
+- 「編集ノート:」などの見出しや接頭辞、**や#などのMarkdown記法は付けない(本文だけをプレーンテキストで書く)
 
 **出力形式**: 編集ノート本文 のみ (前置き・後置き なし、150 字 程度)`;
   }
@@ -160,6 +162,7 @@ for readers (grad students, researchers, informed laypeople).
 - No medical advice, no claims that would violate pharmaceutical-affairs law ("guaranteed cure", etc.)
 - Avoid vague self-reference ("in my opinion", "perhaps"); use a factual editor tone
 - Natural prose, not bullet points
+- Plain text only: do not start with a label such as "Editor's note:" and do not use Markdown (no ** or #)
 
 **Output**: just the note (no preamble, no epilogue), ~80 words`;
 }
@@ -195,7 +198,8 @@ async function generate(t: Target, patternHint: string): Promise<string> {
   });
   const block = res.content.find((b) => b.type === 'text');
   if (!block || block.type !== 'text') throw new Error('no text block');
-  return block.text.trim();
+  // テンプレートは editor_note をそのまま表示するので、先頭の見出しは必ず外す
+  return stripEditorNoteLabel(block.text);
 }
 
 function pickPatternHint(path: string, lang: 'ja' | 'en'): string {
