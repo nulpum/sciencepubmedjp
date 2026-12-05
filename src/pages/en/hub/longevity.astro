@@ -15,7 +15,7 @@ export const prerender = true;
 ---
 <BaseLayout
   title="Longevity Research Hub: Aging Biology, Telomeres, Mitochondria｜PubMed Trivia"
-  description="Curated evidence on human longevity — telomere biology, mitochondrial function, cellular senescence, autophagy, and lifestyle factors associated with extended healthspan. Based on peer-reviewed systematic reviews."
+  description="An editorial overview of aging biology — telomeres, mitochondrial function, cellular senescence and autophagy — and lifestyle factors associated with longer healthspan, with links to our research-review articles."
   lang="en"
 >
   {/* CollectionPage + ItemList schema (Rich Result 用, 2026-11-09) */}
@@ -23,7 +23,7 @@ export const prerender = true;
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     'name': 'Longevity Research Hub: Aging Biology, Telomeres, Mitochondria｜PubMed Trivia',
-    'description': 'Curated evidence on human longevity — telomere biology, mitochondrial function, cellular senescence, autophagy, and lifestyle factors associated with extended healthspan. Based on peer-reviewed systematic reviews.',
+    'description': 'An editorial overview of aging biology — telomeres, mitochondrial function, cellular senescence and autophagy — and lifestyle factors associated with longer healthspan, with links to our research-review articles.',
     'url': 'https://sciencepubmed.net/en/hub/longevity/',
     'inLanguage': 'en-US',
     'isPartOf': { '@type': 'WebSite', 'name': 'PubMed Trivia', 'url': 'https://sciencepubmed.net' },
@@ -45,7 +45,7 @@ export const prerender = true;
       <h1>🧬 Longevity Research: An Evidence Hub</h1>
       <p class="hub__lede">
         Longevity science has transformed from fringe speculation to a major translational research field.
-        This hub curates <strong>peer-reviewed systematic reviews</strong> on the biology of aging —
+        This hub gives an editorial overview, grounded in <strong>peer-reviewed research</strong>, of the biology of aging —
         telomere dynamics, mitochondrial decline, cellular senescence, autophagy, and the lifestyle
         factors most strongly associated with extended healthspan.
       </p>
@@ -56,13 +56,13 @@ export const prerender = true;
       <h2>🌟 Featured Deep-Dive Reviews</h2>
       <div class="hub__feature">
         <p class="hub__feature-tag">🌟 Deep-dive review (2026-11)</p>
-        <h3><a href="/en/biology/20260924-alzheimer-prevention-evidence/">Alzheimer Prevention Lifestyle: Diet, Exercise, and Cognitive Activity Evidence</a></h3>
-        <p class="hub__feature-desc">8-study synthesis on modifiable risk factors — Mediterranean diet, aerobic exercise, cognitive stimulation, sleep, and social engagement.</p>
+        <h3><a href="/en/biology/20260924-alzheimer-prevention-evidence/">Can Lifestyle Changes Prevent Alzheimer's? What the Evidence Shows</a></h3>
+        <p class="hub__feature-desc">Evidence review drawing on three recent publications, including a meta-umbrella review of 203 meta-analyses, on modifiable factors — Mediterranean diet, physical activity, sleep, and cardiovascular risk factors — and the limits of observational evidence.</p>
       </div>
       <div class="hub__feature">
         <p class="hub__feature-tag">🌟 Deep-dive review (2026-11)</p>
-        <h3><a href="/en/biology/20261007-omega3-brain-mental-evidence/">Omega-3 (EPA/DHA) for Brain and Mental Health: What 6 Meta-Analyses Actually Show</a></h3>
-        <p class="hub__feature-desc">Evidence review on omega-3 fatty acids and their effects on depression, ADHD, cognition, and neurodegeneration.</p>
+        <h3><a href="/en/biology/20261007-omega3-brain-mental-evidence/">Omega-3 for Depression and Brain Health: What the Evidence Shows</a></h3>
+        <p class="hub__feature-desc">Review of six evidence summaries (meta-analyses, a Cochrane review, a systematic review and a clinical guideline) on omega-3 fatty acids for depression — EPA-rich formulations, perinatal depression, and children and adolescents.</p>
       </div>
     </section>
 
@@ -90,18 +90,14 @@ export const prerender = true;
       </p>
       <p>
         The practical implication: aging-related decline is not inevitable at any specific rate. Interventions
-        that modulate these pathways — caloric restriction, exercise, specific pharmacological agents — can
-        extend <em>healthspan</em> (the period of life free from major disease), even without necessarily
-        extending maximum lifespan.
+        that modulate these pathways — caloric restriction, exercise, specific pharmacological agents — are being studied for their potential to extend <em>healthspan</em> (the period of life free from major disease); in humans, evidence so far comes mainly from risk-factor and biomarker changes — for example, caloric restriction modestly slowed a DNA-methylation measure of the pace of aging in the CALERIE trial.
       </p>
     </section>
 
     <section id="hallmarks">
       <h2>2. The hallmarks of aging</h2>
       <p>
-        A landmark 2013 review (updated in 2023) identified <strong>twelve hallmarks of aging</strong>,
-        each a measurable biological process that worsens with age and whose experimental modulation
-        affects aging outcomes:
+        A landmark 2013 review proposed nine hallmarks of aging; its 2023 update expanded the list to <strong>twelve hallmarks of aging</strong>, each a biological process that appears with age, accelerates aging when experimentally aggravated, and slows aging when experimentally ameliorated:
       </p>
       <ul>
         <li><strong>Genomic instability</strong> — accumulated DNA damage</li>
@@ -113,7 +109,7 @@ export const prerender = true;
         <li><strong>Mitochondrial dysfunction</strong> — energy production decline</li>
         <li><strong>Cellular senescence</strong> — zombie cells accumulating</li>
         <li><strong>Stem cell exhaustion</strong> — tissue repair failing</li>
-        <li><strong>Altered intercellular communication</strong> — chronic inflammation</li>
+        <li><strong>Altered intercellular communication</strong> — disrupted signaling between cells and tissues</li>
         <li><strong>Chronic inflammation</strong> ("inflammaging")</li>
         <li><strong>Dysbiosis</strong> — gut microbiome degradation</li>
       </ul>
@@ -128,9 +124,7 @@ export const prerender = true;
         though direction of causation remains debated.
       </p>
       <p>
-        Interventions showing modest telomere-protective effects in meta-analyses include regular exercise
-        (particularly aerobic), Mediterranean-pattern diets, meditation practices, and reduced chronic stress.
-        The size of these effects is small but consistent across studies.
+        Meta-analyses link regular exercise (particularly aerobic exercise for 6 months or longer), meditation and Mediterranean-pattern diets with somewhat longer telomeres, and higher perceived stress with very slightly shorter telomeres. The evidence is limited: the diet findings come from cross-sectional studies, the meditation effect shrank after an outlier was removed, and publication bias may inflate the stress association.
       </p>
     </section>
 
@@ -143,8 +137,7 @@ export const prerender = true;
       </p>
       <p>
         For more detail, see our deep-dive on the <a href="/en/biology/20260921-inner-mitochondrial-membrane-evidence/">inner mitochondrial membrane and cristae structure</a>,
-        which synthesizes 10 recent reviews on how mitochondrial architecture supports (or fails to support)
-        cellular energy demands throughout the lifespan.
+        which synthesizes 10 reviews (2013–2024) on how cristae architecture, cardiolipin and protein import support cellular energy production.
       </p>
     </section>
 
@@ -165,23 +158,21 @@ export const prerender = true;
     <section id="lifestyle">
       <h2>6. Lifestyle factors with strongest evidence</h2>
       <p>
-        Four interventions have the most robust meta-analytic evidence for extending healthspan in humans:
+        Alongside not smoking, four lifestyle factors are consistently associated with lower mortality and disease risk, mostly in large meta-analyses of observational studies (plus the PREDIMED trial for diet):
       </p>
       <ul>
-        <li><strong>Regular physical activity</strong> — reduces all-cause mortality 20-30% at moderate doses</li>
-        <li><strong>Dietary quality</strong> — Mediterranean and plant-forward patterns reduce cardiovascular mortality</li>
-        <li><strong>Social connection</strong> — strong effects on dementia prevention and mental health</li>
+        <li><strong>Regular physical activity</strong> — about 150 minutes/week of moderate activity is associated with roughly 30% lower all-cause mortality (RR 0.69)</li>
+        <li><strong>Dietary quality</strong> — a Mediterranean diet lowered the incidence of major cardiovascular events in the PREDIMED trial (HR about 0.7 vs a reduced-fat diet)</li>
+        <li><strong>Social connection</strong> — stronger social relationships are associated with higher survival (about 50% higher odds in a meta-analysis of 148 studies), and loneliness or infrequent social contact with higher dementia risk (RR about 1.4–1.6)</li>
         <li><strong>Sleep adequacy</strong> — 7-8 hours associated with lower mortality than &lt;6 or &gt;9</li>
       </ul>
       <p>
-        These effects are additive. People following all four typically show mortality rates 50-70% lower
-        than peers following none, even after adjusting for socioeconomic confounders.
+        Healthy behaviors also appear to add up: in a meta-analysis of 15 prospective studies (531,804 people), combining at least four healthy lifestyle factors (from not smoking, healthy weight, moderate alcohol, healthy diet and physical activity) was associated with 66% lower all-cause mortality. These are observational associations, so residual confounding cannot be excluded.
       </p>
       <p>
         Pharmacological approaches to metabolic longevity are also expanding — see our deep-dive on
         <a href="/en/biology/20260921-glp1-appetite-craving-evidence/">GLP-1 drugs (semaglutide,
-        tirzepatide) and appetite regulation</a>, which have emerging evidence from the SELECT trial
-        for cardiovascular mortality benefits beyond weight loss.
+        tirzepatide) and appetite regulation</a>. For semaglutide, the SELECT trial in adults with overweight or obesity and established cardiovascular disease (without diabetes) found a 20% lower risk of major adverse cardiovascular events (HR 0.80), a benefit a prespecified analysis found to be largely independent of weight loss; the reduction in cardiovascular death alone was not statistically significant.
       </p>
     </section>
 

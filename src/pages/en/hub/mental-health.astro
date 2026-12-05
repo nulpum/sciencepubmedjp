@@ -15,7 +15,7 @@ export const prerender = true;
 ---
 <BaseLayout
   title="Mental Health Evidence Hub: Depression, Anxiety, PTSD, Treatment Research｜PubMed Trivia"
-  description="Peer-reviewed systematic reviews on mental health: depression and anxiety biology, PTSD treatment efficacy, stress response, and evidence-based psychotherapy and pharmacotherapy."
+  description="An editorial overview of mental health research — depression and anxiety, PTSD treatment, stress biology, and evidence-based psychotherapy and medication — with links to our research-review articles."
   lang="en"
 >
   {/* CollectionPage + ItemList schema (Rich Result 用, 2026-11-09) */}
@@ -23,7 +23,7 @@ export const prerender = true;
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     'name': 'Mental Health Evidence Hub: Depression, Anxiety, PTSD, Treatment Research｜PubMed Trivia',
-    'description': 'Peer-reviewed systematic reviews on mental health: depression and anxiety biology, PTSD treatment efficacy, stress response, and evidence-based psychotherapy and pharmacotherapy.',
+    'description': 'An editorial overview of mental health research — depression and anxiety, PTSD treatment, stress biology, and evidence-based psychotherapy and medication — with links to our research-review articles.',
     'url': 'https://sciencepubmed.net/en/hub/mental-health/',
     'inLanguage': 'en-US',
     'isPartOf': { '@type': 'WebSite', 'name': 'PubMed Trivia', 'url': 'https://sciencepubmed.net' },
@@ -46,8 +46,7 @@ export const prerender = true;
       <p class="hub__lede">
         Mental health research has advanced substantially — from a time when depression and anxiety were
         poorly understood to today, when we have <strong>robust meta-analytic evidence</strong> on biological
-        mechanisms, treatment efficacy, and recovery trajectories. This hub curates systematic reviews on
-        the most studied mental health conditions.
+        mechanisms, treatment efficacy, and recovery trajectories. This hub summarizes that evidence for the most studied mental health conditions and links to our related articles.
       </p>
     </header>
 
@@ -67,25 +66,18 @@ export const prerender = true;
     <section id="burden">
       <h2>1. Global mental health burden</h2>
       <p>
-        Mental health conditions affect approximately <strong>one in four people globally</strong> at some
-        point in their lifetime, according to WHO estimates. Depression is the leading cause of disability
-        worldwide, while anxiety disorders are the most prevalent mental health conditions in high-income
-        countries.
+        Mental health conditions are common: WHO estimates that <strong>nearly 1 in 7 people worldwide</strong> (about 1.2 billion) were living with a mental disorder in 2023, and cross-national surveys suggest roughly half of people will develop at least one mental disorder by age 75. Anxiety disorders (about 470 million people in 2023) and depression (about 322 million) are the most common, and mental disorders as a group remain among the top ten leading causes of health burden worldwide.
       </p>
       <p>
         The economic and social burden is substantial: lost productivity, healthcare costs, and reduced
-        quality of life. However, mental health conditions are also <strong>highly treatable</strong> —
-        evidence-based interventions produce response rates of 50-70% for most common conditions.
+        quality of life. However, mental health conditions are also <strong>treatable</strong>: evidence-based treatments clearly outperform control conditions, although response is far from universal — meta-analyses report average response rates of about 41% for psychotherapy for depression and about 50% for CBT for anxiety disorders.
       </p>
     </section>
 
     <section id="depression">
       <h2>2. Depression: biology and treatment</h2>
       <p>
-        Depression is a <strong>heterogeneous condition</strong> rather than a single disease. Current
-        research identifies multiple biological subtypes based on inflammation markers, HPA-axis function,
-        neuroimaging patterns, and genetic variants. This heterogeneity explains why single treatments
-        don't work for everyone.
+        Depression is a <strong>heterogeneous condition</strong> rather than a single disease. Researchers have proposed biological subtypes based on inflammation markers, HPA-axis function, neuroimaging patterns, and genetic variants, although none is yet validated for clinical use. This heterogeneity may help explain why no single treatment works for everyone.
       </p>
       <p>
         Evidence-based treatments include <strong>SSRIs/SNRIs</strong> (effective for moderate-severe cases,
@@ -112,15 +104,13 @@ export const prerender = true;
     <section id="ptsd">
       <h2>4. PTSD and trauma</h2>
       <p>
-        Post-traumatic stress disorder develops in approximately <strong>10-20% of trauma-exposed individuals</strong>,
-        with higher rates after interpersonal violence or combat exposure. PTSD affects memory consolidation,
+        Post-traumatic stress disorder develops in a minority of people exposed to trauma — in the WHO World Mental Health Surveys, lifetime PTSD prevalence was <strong>5.6% among trauma-exposed adults</strong> — with higher risk after sexual violence. PTSD affects memory consolidation,
         threat processing, and emotion regulation at measurable biological levels.
       </p>
       <p>
         Treatments with strong evidence include <strong>trauma-focused CBT</strong>, <strong>Eye Movement
         Desensitization and Reprocessing (EMDR)</strong>, and <strong>prolonged exposure therapy</strong>.
-        Pharmacological options (SSRIs, prazosin for nightmares) provide adjunctive benefit but are less
-        effective as monotherapy. See our deep-dive on <a href="/en/psychology/">PTSD treatment evidence</a>.
+        Medications such as the SSRIs paroxetine and sertraline also reduce PTSD symptoms, though with smaller effect sizes than trauma-focused psychotherapies, and prazosin reduced nightmare severity in a network meta-analysis, although the largest single trial found no benefit. Browse our <a href="/en/psychology/">psychology articles</a> for related reviews.
       </p>
     </section>
 
@@ -137,30 +127,25 @@ export const prerender = true;
         exercise, mindfulness meditation (particularly MBSR), adequate sleep, and social support.
       </p>
       <p>
-        At the cellular level, chronic stress also disrupts neuronal energy supply — see our deep-dive on
-        the <a href="/en/biology/20260921-inner-mitochondrial-membrane-evidence/">inner mitochondrial
-        membrane and cristae structure</a> for how mitochondrial architecture shapes cognitive resilience.
+        At the cellular level, animal studies suggest chronic stress can also alter mitochondrial function, particularly in the brain — see our deep-dive on the <a href="/en/biology/20260921-inner-mitochondrial-membrane-evidence/">inner mitochondrial membrane and cristae structure</a> for background on how mitochondrial architecture supports cellular energy production.
       </p>
     </section>
 
     <section id="treatment">
       <h2>6. What works: evidence-based treatments</h2>
       <p>
-        For most common mental health conditions, <strong>combined psychotherapy + medication</strong>
-        produces better outcomes than either alone — particularly for moderate to severe presentations.
+        For depression, panic disorder and OCD, <strong>combined psychotherapy + medication</strong> has outperformed medication alone in meta-analyses, and combined treatment is generally recommended for moderate to severe depression.
         For mild cases, psychotherapy or exercise alone often suffices.
       </p>
       <p>
-        Treatment matching matters: the strongest predictor of outcome is often <strong>therapist-patient
-        alliance</strong> rather than specific technique. Multiple evidence-based options exist for most
+        Treatment matching matters: across therapy types, the quality of the <strong>therapist-patient alliance</strong> is one of the most consistently replicated predictors of outcome (r ≈ 0.28 across 295 studies). Multiple evidence-based options exist for most
         conditions; finding a provider the person can engage with productively is as important as the
         specific modality.
       </p>
       <p>
         Newer pharmacological research is also crossing into mental health from unexpected directions —
         see our deep-dive on <a href="/en/biology/20260921-glp1-appetite-craving-evidence/">GLP-1 drugs
-        (semaglutide, tirzepatide) and the dopamine reward pathway</a>, which has emerging relevance for
-        compulsive eating, addiction, and mood.
+        (semaglutide, tirzepatide), appetite and reward</a>, which covers how these drugs act on brain appetite and reward circuits and early reports of reduced cravings for alcohol and other substances.
       </p>
     </section>
 
@@ -182,37 +167,31 @@ export const prerender = true;
         <h3><a href="/en/biology/20261108-best-probiotic-strains-for-mood-evidence/">Best Probiotic Strains for Mood: What Science Actually Shows</a></h3>
         <p class="hub__feature-desc">
           Which specific bacterial strains have real mood evidence (vs. generic "probiotics"). Covers
-          Lactobacillus plantarum JYLP-326, Bifidobacterium breve CCFM1025, and clinical trial findings.
+          Bifidobacterium breve CCFM1025, a 2025 meta-analysis of 23 randomized trials, and the tryptophan/indole-3-lactic acid mechanism.
         </p>
       </div>
 
       <div class="hub__feature" style="margin-top:16px;">
         <p class="hub__feature-tag">🌟 Deep-dive review (2026-11)</p>
-        <h3><a href="/en/psychology/20261108-multiple-myeloma-cognitive-impairment-evidence/">Multiple Myeloma Treatment and Cognitive Changes: What We Know</a></h3>
+        <h3><a href="/en/psychology/20261108-multiple-myeloma-cognitive-impairment-evidence/">Multiple Myeloma and Cognitive Impairment: Chemo-Fog Evidence Review</a></h3>
         <p class="hub__feature-desc">
-          The cognitive side effects of myeloma treatment ("chemo brain" specifics):
-          systematic review of 4 studies covering memory, attention, executive function,
-          and recovery timelines.
+          Cognitive changes during myeloma treatment: an evidence review of four papers, including a 2025 meta-analysis of 18 studies showing mostly self-reported decline in the first six months — and why domain-specific and longer-term data are still lacking.
         </p>
       </div>
 
       <div class="hub__feature" style="margin-top:16px;">
         <p class="hub__feature-tag">🌟 Deep-dive review (2026-09)</p>
-        <h3><a href="/en/biology/20260921-glp1-appetite-craving-evidence/">GLP-1 Drugs and Appetite: Semaglutide, Tirzepatide, and the Dopamine Reward Pathway</a></h3>
+        <h3><a href="/en/biology/20260921-glp1-appetite-craving-evidence/">GLP-1 for Appetite and Cravings: How Semaglutide & Tirzepatide Work (Evidence Review)</a></h3>
         <p class="hub__feature-desc">
-          GLP-1 agonists act on brain reward and satiety circuits — effects extending beyond
-          blood sugar to food cravings, dopamine signaling, and potentially addictive behaviors
-          directly relevant to mood and compulsive eating.
+          GLP-1 drugs act on brain pathways that control reward and satiety — effects extending beyond blood sugar to food cravings, gastric emptying, and possibly addictive behaviors; real-world data reviewed show no increased risk of depression or self-harm.
         </p>
       </div>
 
       <div class="hub__feature" style="margin-top:16px;">
         <p class="hub__feature-tag">🌟 Deep-dive review (2026-09)</p>
-        <h3><a href="/en/biology/20260921-inner-mitochondrial-membrane-evidence/">Inner Mitochondrial Membrane, Cristae and Brain Energy: 10-Review Synthesis</a></h3>
+        <h3><a href="/en/biology/20260921-inner-mitochondrial-membrane-evidence/">Inner Mitochondrial Membrane and Cristae: Structure, Function, and Cardiolipin — 10-Review Evidence Synthesis</a></h3>
         <p class="hub__feature-desc">
-          Mitochondrial dysfunction is increasingly implicated in depression and cognitive
-          decline. This deep-dive synthesizes 10 recent reviews on cristae architecture,
-          cardiolipin, and how membrane integrity shapes neuronal energy supply.
+          A synthesis of 10 reviews on how the inner mitochondrial membrane is built and maintained — cristae architecture, cardiolipin, protein import and mitochondrial dynamics — and how these structures support cellular energy production.
         </p>
       </div>
     </section>

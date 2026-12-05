@@ -45,7 +45,7 @@ export const prerender = true;
       <p class="hub__lede">
         「腸内フローラ (腸内細菌叢、gut microbiome) 」は、<strong>ヒト遺伝子の 100 倍以上</strong>の遺伝子を持つ
         「もう 1 つの臓器」として、この 15 年で医学の主流テーマに変わりました。
-        当サイトでは PubMed 掲載の系統的レビューを基に、腸内フローラと<strong>メンタル・免疫・代謝・食事</strong>の
+        当サイトでは PubMed 掲載のメタ解析・レビュー論文を基に、腸内フローラと<strong>メンタル・免疫・代謝・食事</strong>の
         関係を横断的に整理した記事を継続的に追加しています。
       </p>
       <p class="hub__lede">
@@ -69,13 +69,13 @@ export const prerender = true;
     <section id="basics">
       <h2>1. 腸内フローラとは何か</h2>
       <p>
-        腸内フローラは<strong>約 1,000 種類・100 兆個</strong>の微生物が腸内で形成する生態系です。
+        腸内フローラは、<strong>推計約 38 兆個</strong>の細菌を中心とする微生物が腸内で形成する生態系です (1 人あたりの細菌は少なくとも 160 種)。
         個人差が極めて大きく、生後 3 年で概ね骨格が決まり、成人以降は<strong>食事・環境・薬剤</strong>で
-        変動しますが、大きな変化には長期の介入が必要とされます。
+        変動します。食事を変えると構成は 1 日程度で変化し得る一方、大まかなタイプ (エンテロタイプ) は長期的な食習慣と結びついていると報告されています。
       </p>
       <p>
         「腸活」というと特定の食品やサプリが話題になりがちですが、
-        エビデンス上最も影響が大きいのは<strong>食物繊維の総摂取量</strong>と<strong>抗生物質の使用歴</strong>です。
+        大規模コホート研究で腸内フローラの個人差と特に強く関連していたのは<strong>便の硬さ</strong>と<strong>抗生物質などの薬剤の使用</strong>でした。
       </p>
       <p class="hub__callout">
         📌 <strong>編集メモ</strong>: 腸内フローラ検査は各社から販売されていますが、
@@ -94,8 +94,8 @@ export const prerender = true;
         <p class="hub__feature-tag">🌟 深掘りレビュー</p>
         <h3><a href="/ja/biology/20260921-gut-microbiome-mental-health/">腸内フローラとメンタルヘルス:うつ・不安との関連を大規模研究から読み解く</a></h3>
         <p class="hub__feature-desc">
-          10 本の系統的レビューを統合。腸脳軸のメカニズム、うつ病患者と健常者のフローラ差、
-          プロバイオティクス介入の RCT、食物繊維の役割まで包括。
+          系統的レビュー 1 本を含むレビュー論文 10 本を統合したナラティブレビュー。腸脳軸のメカニズム、うつ・不安のある人とない人のフローラの違い、
+          プロバイオティクス研究の現状と課題、食物繊維の役割を整理。
         </p>
       </div>
     </section>
@@ -113,7 +113,7 @@ export const prerender = true;
         <h3><a href="/en/biology/20260916-probiotics-diarrhea-evidence/">Probiotics for Diarrhea: What Science Says About Efficacy and Use</a></h3>
         <p class="hub__feature-desc">
           10 論文を統合し、抗生物質関連下痢・感染性下痢・慢性下痢の 3 場面でエビデンスを検証。
-          Lactobacillus rhamnosus GG と Saccharomyces boulardii の効果を数値で提示。
+          Saccharomyces boulardii の効果を数値で示し、Lactobacillus rhamnosus GG の作用機序も解説。
         </p>
       </div>
     </section>
@@ -121,7 +121,7 @@ export const prerender = true;
     <section id="diet">
       <h2>4. 食事・断食が腸内フローラに与える影響</h2>
       <p>
-        食物繊維 (特に発酵性食物繊維) は<strong>短鎖脂肪酸</strong>を産生し、腸粘膜と全身炎症に好影響を与えます。
+        食物繊維 (特に発酵性食物繊維) は腸内細菌に発酵されて<strong>短鎖脂肪酸</strong>を生み、腸粘膜と全身炎症に好影響を与えます。
         一方で、<strong>インターミッテント断食</strong>による腸内フローラの変化も研究が進行中です。
       </p>
 
@@ -129,7 +129,7 @@ export const prerender = true;
         <p class="hub__feature-tag">🌟 深掘りレビュー</p>
         <h3><a href="/ja/biology/20260922-intermittent-fasting-evidence/">インターミッテント断食（IF）、代謝と体重への効果を大規模メタ解析で検証</a></h3>
         <p class="hub__feature-desc">
-          断食が腸内フローラ・インスリン感受性・体重・脳に与える影響を 8 本のメタ解析で整理。
+          断食が体重・体脂肪・インスリン感受性・食欲に与える影響を、系統的レビュー・メタ解析 8 本で整理。腸内フローラへの影響は扱っていません。
         </p>
       </div>
     </section>
@@ -137,7 +137,7 @@ export const prerender = true;
     <section id="immunity">
       <h2>5. 免疫・炎症との関係</h2>
       <p>
-        腸には体全体の免疫細胞の約 70% が集中しており、腸内フローラのバランスは
+        腸には抗体を産生する形質細胞の約 70% が集まっており (免疫細胞全体に占める割合は数%との推計)、腸内フローラのバランスは
         <strong>免疫応答・アレルギー・自己免疫疾患</strong>に影響します。
       </p>
       <p>その他の関連記事 (最新順):</p>

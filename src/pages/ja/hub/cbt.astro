@@ -11,16 +11,16 @@ const related = psy
 export const prerender = true;
 ---
 <BaseLayout
-  title="認知行動療法 (CBT) をエビデンスで理解する｜ PubMed Trivia"
-  description="CBT の仕組み、うつ・不安・慢性痛・ADHD への応用、効果量、限界を系統的レビュー・メタ解析で整理したハブページ。"
+  title="認知行動療法 (CBT) をエビデンスで理解する｜PubMed Trivia"
+  description="CBT の仕組み、うつ・不安・慢性痛・ADHD への応用、効果量、限界をメタ解析・レビュー論文で整理したハブページ。"
   lang="ja"
 >
   {/* CollectionPage + ItemList schema (Rich Result 用, 2026-11-09) */}
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    'name': '認知行動療法 (CBT) をエビデンスで理解する｜ PubMed Trivia',
-    'description': 'CBT の仕組み、うつ・不安・慢性痛・ADHD への応用、効果量、限界を系統的レビュー・メタ解析で整理したハブページ。',
+    'name': '認知行動療法 (CBT) をエビデンスで理解する｜PubMed Trivia',
+    'description': 'CBT の仕組み、うつ・不安・慢性痛・ADHD への応用、効果量、限界をメタ解析・レビュー論文で整理したハブページ。',
     'url': 'https://sciencepubmed.net/ja/hub/cbt/',
     'inLanguage': 'ja-JP',
     'isPartOf': { '@type': 'WebSite', 'name': 'PubMed Trivia', 'url': 'https://sciencepubmed.net' },
@@ -41,8 +41,8 @@ export const prerender = true;
       <p class="hub__breadcrumb"><a href="/ja/">ホーム</a> › <a href="/ja/hub/">ハブ</a> › 🧘 CBT ハブ</p>
       <h1>🧘 認知行動療法 (CBT) をエビデンスで理解する</h1>
       <p class="hub__lede">
-        認知行動療法 (Cognitive Behavioral Therapy, CBT) は、うつ病・不安障害・慢性痛など幅広い症状に
-        <strong>薬物療法と同等 or 上回る効果</strong>が系統的レビューで示されている心理療法です。
+        認知行動療法 (Cognitive Behavioral Therapy, CBT) は、うつ病では
+        <strong>薬物療法とおおむね同等の効果</strong>がメタ解析で示され、不安障害や慢性痛などにも効果が報告されている心理療法です。
         本ハブでは、CBT の仕組み、疾患別のエビデンス、限界を整理しました。
       </p>
     </header>
@@ -53,7 +53,7 @@ export const prerender = true;
       <div class="hub__feature">
         <p class="hub__feature-tag">🌟 深掘りレビュー (2026-11)</p>
         <h3><a href="/ja/psychology/20260922-cognitive-behavioral-therapy-evidence/">認知行動療法（CBT）、うつ・不安への効果を臨床エビデンスで読み解く</a></h3>
-        <p class="hub__feature-desc">効果量、 SSRI/SNRI との比較、デジタル CBT の限界まで 8 メタ解析で整理。</p>
+        <p class="hub__feature-desc">効果量と出版バイアスの影響、薬物療法との比較、ガイド付き/非ガイド型のオンライン CBT まで、9 本のメタ解析・総説で整理。</p>
       </div>
       <div class="hub__feature">
         <p class="hub__feature-tag">🌟 深掘りレビュー (2026-11)</p>
@@ -79,7 +79,7 @@ export const prerender = true;
       <h2>1. CBT とは何か</h2>
       <p>
         「認知 (考え方)」と「行動」を変えることで、感情・体調・生活の質を改善する構造化された心理療法です。
-        通常<strong>週 1 回 × 12-20 回</strong>のセッションで、宿題 (行動実験・思考記録) が特徴。
+        通常は<strong>週 1 回程度、数か月にわたる</strong>セッション (英国 NICE のうつ病ガイドラインでは個人 CBT は通常 8〜16 回) で、宿題 (行動実験・思考記録) が特徴。
       </p>
       <p>技法の例:</p>
       <ul>
@@ -97,8 +97,8 @@ export const prerender = true;
         <p class="hub__feature-tag">🌟 深掘りレビュー</p>
         <h3><a href="/ja/psychology/20260922-cognitive-behavioral-therapy-evidence/">認知行動療法（CBT）、うつ・不安への効果を臨床エビデンスで読み解く</a></h3>
         <p class="hub__feature-desc">
-          9 本の系統的レビューを統合。うつ病・不安障害・PTSD への効果量、抗うつ薬との比較、
-          再発予防効果、オンライン CBT の台頭まで。
+          9 本のメタ解析・総説を統合。うつ病・不安症状・周産期のメンタルヘルスへの効果量、薬物療法との比較、
+          MBCT による再発予防、オンライン CBT まで。
         </p>
       </div>
     </section>
@@ -115,16 +115,16 @@ export const prerender = true;
     <section id="adhd-pain">
       <h2>4. ADHD・慢性痛への応用</h2>
       <ul>
-        <li><strong>大人 ADHD</strong>: 薬物療法と併用で実行機能・時間管理を改善。<a href="/ja/psychology/20260921-adult-adhd-evidence/">大人ADHD 深掘り →</a></li>
-        <li><strong>慢性痛</strong>: 痛みの認知 (破局化) を変え、活動性を保つ。<a href="/ja/psychology/20260922-chronic-pain-psychology-evidence/">慢性痛×心理療法深掘り →</a></li>
+        <li><strong>大人 ADHD</strong>: 服薬中でも症状が残る成人を対象にした RCT で、CBT が症状を改善したと報告されている (エビデンスの確実性はまだ限定的)。<a href="/ja/psychology/20260921-adult-adhd-evidence/">大人ADHD 深掘り →</a></li>
+        <li><strong>慢性痛</strong>: コクランレビューでは、痛み・生活上の支障・苦痛を小さいながら改善するとされる。<a href="/ja/psychology/20260922-chronic-pain-psychology-evidence/">慢性痛×心理療法深掘り →</a></li>
       </ul>
     </section>
 
     <section id="online">
       <h2>5. オンライン CBT (iCBT)</h2>
       <p>
-        インターネット・アプリ経由の自習型 CBT (iCBT) は、対面 CBT に匹敵する効果が一部の症状で示されています。
-        <strong>導入コストが低い</strong>のが大きな利点。
+        セラピストの支援付きのインターネット CBT (iCBT) は、対面 CBT と同程度の効果が直接比較試験のメタ解析で示されています (疾患ごとの試験はまだ少数)。
+        <strong>場所や時間の制約を受けにくい</strong>のが利点。
       </p>
     </section>
 
@@ -132,7 +132,7 @@ export const prerender = true;
       <h2>6. 限界と適応外</h2>
       <ul>
         <li>重症の精神病症状 (統合失調症の陽性症状等) には単独では不十分</li>
-        <li>治療関係の構築が前提。相性が悪いセラピストとの CBT は効果薄い</li>
+        <li>治療関係の構築が前提。セラピストとの関係 (治療同盟) の良さと治療効果の関連が報告されている</li>
         <li>宿題を実行するモチベーションが必要 (実行機能が大幅に低下している場合難しい)</li>
       </ul>
     </section>
