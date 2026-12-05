@@ -132,7 +132,7 @@ Sleep deprivation significantly impacts heart health across multiple conditions.
 
 ### Does sleep deprivation affect emotional well-being and mental health?
 
-Yes, sleep loss has profound effects on emotional functioning and psychological health, though the article excerpt provided focuses primarily on physical health outcomes. The evidence review mentions a "groundbreaking" analysis of emotional and psychological impacts, suggesting that systematic research has documented significant connections between sleep deprivation and emotional regulation, mood disorders, and mental health outcomes. Given that the review synthesizes data from over 50 years of experimental research and multiple systematic reviews, the emotional consequences of sleep loss appear to be as well-documented as the physical health risks, though specific statistics weren't included in the excerpt provided.
+Yes. A 2024 meta-analysis of 154 experimental studies (5,717 healthy participants aged 7 to 79) found that every form of sleep loss it examined — total sleep deprivation, partial sleep restriction, and fragmented sleep — reduced positive affect (standardized mean difference −0.27 to −1.14) and increased anxiety symptoms (SMD 0.57 to 0.63) [PMID 38127505]. Findings for negative mood and depressive symptoms were mixed and depended on the type of sleep loss. Because these were short-term experiments in healthy volunteers, they show how sleep loss affects day-to-day emotions rather than establishing that it causes mood disorders.
 
 ## Studies referenced
 

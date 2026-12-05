@@ -3,7 +3,7 @@ pmid: "32010640"
 category: biology
 lang: en
 title: "Best Probiotic Strains for Mood: What Science Actually Shows"
-fact: "Specific probiotic strains reduce depression symptoms by up to 96% in clinical trials, working through gut-brain pathways that influence neurotransmitter production and inflammation."
+fact: "A 2025 meta-analysis of randomized trials in people with diagnosed depression or anxiety found that probiotics reduced depression symptoms versus placebo (SMD -0.96), though results varied widely between trials."
 source_url: "https://pubmed.ncbi.nlm.nih.gov/32010640/"
 journal: "Frontiers in cellular and infection microbiology"
 year: 2019
@@ -27,7 +27,7 @@ This review synthesizes evidence from recent randomized controlled trials, meta-
 
 ## The evidence — what studies actually found
 
-The most comprehensive recent analysis comes from a 2025 systematic review and meta-analysis examining 23 randomized controlled trials involving 1,401 patients with clinically diagnosed depression or anxiety [PMID 39731509]. The findings were striking: probiotics demonstrated a substantial reduction in depression symptoms with a standardized mean difference (SMD) of -0.96, representing a large effect size. For context, this effect is comparable to or exceeds many conventional antidepressant medications in head-to-head comparisons. Probiotics also showed moderate reductions in anxiety symptoms (SMD: -0.59).
+The most comprehensive recent analysis comes from a 2025 systematic review and meta-analysis examining 23 randomized controlled trials involving 1,401 patients with clinically diagnosed depression or anxiety [PMID 39731509]. The findings were striking: probiotics demonstrated a substantial reduction in depression symptoms with a standardized mean difference (SMD) of -0.96, representing a large effect size. Heterogeneity between trials was high, however, so the pooled estimate should be read with caution. Probiotics also showed moderate reductions in anxiety symptoms (SMD: -0.59).
 
 Importantly, these weren't studies of generally healthy people feeling a bit blue—these were patients with formal psychiatric diagnoses. The analysis found that single-strain probiotics showed the strongest benefits, though multi-strain formulations also proved effective. Prebiotics (non-digestible fibers that feed beneficial bacteria) showed a non-significant trend toward reducing depression, suggesting they may play a supporting role but aren't sufficient on their own.
 
@@ -45,7 +45,7 @@ A 2024 mechanistic study identified exactly how certain Bifidobacterium species 
 
 ILA appears to work through the aryl hydrocarbon receptor (AhR), a cellular signaling system that regulates inflammation and immune responses [PMID 39471819]. This connects to another key mechanism: neuroinflammation.
 
-**Immune modulation and inflammation**: Depression is increasingly recognized as having an inflammatory component, with elevated levels of pro-inflammatory cytokines like TNF-α and IL-1β found in many depressed patients. The gut houses approximately 70% of the immune system, and gut microbiota composition directly influences systemic inflammation [PMID 31864419]. Specific anti-inflammatory probiotic strains can reduce inflammatory markers and improve gut barrier integrity, potentially preventing the "leaky gut" that allows inflammatory compounds to enter circulation and reach the brain [PMID 28844808].
+**Immune modulation and inflammation**: Depression is increasingly recognized as having an inflammatory component, with elevated levels of pro-inflammatory cytokines like TNF-α and IL-1β found in many depressed patients. The gut is home to roughly 70% of the body's antibody-producing plasma cells, although it holds only a few percent of all immune cells by one recent estimate [PMID 37871201], and gut microbiota composition can influence systemic inflammation. Specific anti-inflammatory probiotic strains can reduce inflammatory markers and improve gut barrier integrity, potentially preventing the "leaky gut" that allows inflammatory compounds to enter circulation and reach the brain [PMID 28844808].
 
 **Vagal nerve stimulation**: Some bacterial strains and their metabolites can directly stimulate the vagus nerve, which connects the gut to the brain stem and influences mood-regulating brain regions [PMID 28844808]. This provides a direct neural pathway for gut microbes to influence central nervous system function without requiring metabolites to cross the blood-brain barrier.
 
@@ -113,7 +113,7 @@ Future research needs to establish optimal dosing protocols, identify which pati
 
 ### Can probiotics actually treat clinical depression?
 
-Current evidence suggests certain probiotic strains can significantly reduce depression symptoms when used alongside standard treatments, but they shouldn't replace conventional therapy. A 2025 meta-analysis of 23 randomized controlled trials found probiotics reduced depression symptoms with an effect size (SMD: -0.96) comparable to some antidepressant medications in patients with clinically diagnosed depression [PMID 39731509]. However, most studies examined probiotics as adjunctive treatments—meaning they were used in addition to, not instead of, standard psychiatric care. Always consult your healthcare provider before using probiotics for mental health purposes.
+Current evidence suggests certain probiotic strains can significantly reduce depression symptoms when used alongside standard treatments, but they shouldn't replace conventional therapy. A 2025 meta-analysis of 23 randomized controlled trials found probiotics reduced depression symptoms with a large pooled effect size (SMD: -0.96) in patients with clinically diagnosed depression or anxiety, although results varied widely between trials [PMID 39731509]. However, most studies examined probiotics as adjunctive treatments—meaning they were used in addition to, not instead of, standard psychiatric care. Always consult your healthcare provider before using probiotics for mental health purposes.
 
 ### Which specific probiotic strains have the strongest evidence for improving mood?
 
@@ -156,4 +156,6 @@ The probiotics with the most trusted clinical evidence for stress and mood are t
 - [PMID 39471819](https://pubmed.ncbi.nlm.nih.gov/39471819/) — Identifies the aromatic lactate dehydrogenase (Aldh) gene in Bifidobacterium breve as responsible for producing indole-3-lactic acid, which reduces depression through aryl hydrocarbon receptor signaling and reduced neuroinflammation.
 
 - [PMID 34875345](https://pubmed.ncbi.nlm.nih.gov/34875345/) — Randomized clinical trial showing Bifidobacterium breve CCFM1025 (10 billion CFU daily for 4 weeks) significantly improved major depression disorder scores through mechanisms involving gut microbiome changes and tryptophan metabolism.
+
+- [PMID 37871201](https://pubmed.ncbi.nlm.nih.gov/37871201/) — 2023 census of immune cells across the human body, estimating their number and mass by tissue; reports that around 70% of plasma cells are in the gastrointestinal tract.
 
