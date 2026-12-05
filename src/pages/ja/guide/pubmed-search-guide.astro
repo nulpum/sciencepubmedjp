@@ -12,9 +12,9 @@ export const prerender = true;
     <p class="guide__breadcrumb"><a href="/ja/">ホーム</a> › <a href="/ja/guide/">ガイド</a> › PubMed 検索ガイド</p>
     <h1>PubMed を日本語で使いこなす — 実践ガイド</h1>
     <p class="guide__lede">
-      PubMed は世界最大の生物医学文献データベース (約 3,700 万件、2024 年時点) で、無料で誰でも利用できます。
-      本ガイドは<strong>日本語話者が効率的に PubMed で論文を探す</strong>ための実践ノウハウをまとめたものです。
-    </p>
+      PubMed は、米国国立医学図書館(NLM)の NCBI が開発・運営している、生物医学・生命科学の文献データベースです。4,000万件を超える文献の書誌情報と抄録を、誰でも無料で検索できます。本ガイドは<strong>日本語話者が効率的に PubMed で論文を探す</strong>ための実践ノウハウをまとめたものです。検索の基本に加えて、無料で全文を読む方法、結果の保存、新着論文のメール通知、日本の文献データベースとの使い分けまで扱います。</p>
+    <p class="guide__callout guide__callout--info">
+      📘 <strong>この記事は基本編です</strong>。<code>[tiab]</code> などのフィールドタグ、Advanced Search Builder、検索履歴の組み合わせ(<code>#1 AND #2</code>)は、発展編の<a href="/ja/guide/pubmed-advanced-search/">PubMed 高度検索 — 演算子・フィールドタグ完全攻略</a>で解説しています。</p>
 
     <nav class="guide__toc" aria-label="目次">
       <p class="guide__toc-title">目次</p>
@@ -26,108 +26,258 @@ export const prerender = true;
         <li><a href="#mesh">MeSH タームで精度を上げる</a></li>
         <li><a href="#operators">検索演算子 (AND / OR / NOT)</a></li>
         <li><a href="#reviews">レビュー・メタ解析を選び分ける</a></li>
-        <li><a href="#save">検索結果を保存 / 通知設定</a></li>
+        <li><a href="#fulltext">無料で全文を読む方法</a></li>
+        <li><a href="#save">結果の保存と書き出し</a></li>
+        <li><a href="#alerts">検索式の保存と新着メール通知</a></li>
+        <li><a href="#databases">医中誌Web・J-STAGE・CiNii・Google Scholar との使い分け</a></li>
+        <li><a href="#troubleshooting">よくある失敗と対処</a></li>
         <li><a href="#next">論文を見つけた後の読み方</a></li>
       </ol>
     </nav>
 
     <h2 id="start">1. 最初の一歩: PubMed にアクセスする</h2>
     <p>
-      <a href="https://pubmed.ncbi.nlm.nih.gov/" rel="noopener" target="_blank">https://pubmed.ncbi.nlm.nih.gov/</a> が公式サイトです。
-      アカウント登録は不要ですが、<strong>NCBI アカウント</strong>を作ると検索履歴・保存機能が使えます。
-      Google アカウントで連携ログイン可能。
-    </p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/" rel="noopener" target="_blank">https://pubmed.ncbi.nlm.nih.gov/</a> が公式サイトです。検索するだけならアカウントは要りません。無料の <strong>My NCBI</strong> アカウントでログインすると、検索式の保存と新着メール通知、論文リストの保存(Collections)、検索結果のメール送信が使えるようになります(<a href="#save">9節</a>・<a href="#alerts">10節</a>)。</p>
+    <p>ログインには、NCBI のアカウントのほか、Google アカウント、ORCiD、Microsoft アカウントなどが使えます。ログイン画面の「more login options」からは所属機関のアカウントも探せて、日本の大学も数多く登録されています(2026年12月5日にログイン画面で確認)。</p>
 
     <h2 id="basic-search">2. 基本的な検索</h2>
-    <p>トップ画面の検索窓にキーワードを入れて Enter するだけ。ただし、以下のコツで<strong>ノイズを減らせます</strong>:</p>
+    <p>トップ画面の検索窓にキーワードを入れて、Enter を押すか Search をクリックするだけです。多くの検索では、特別な記号や書式は要りません。PubMed には次のような補助機能があります。</p>
     <ul>
-      <li><strong>複数語は AND 検索</strong>: 「diabetes exercise」→ 両方含む論文のみヒット</li>
-      <li><strong>フレーズは "" で囲む</strong>: 「"cognitive behavioral therapy"」→ 3 語一致</li>
-      <li><strong>大文字小文字は区別しない</strong>: 「PUBMED」も「pubmed」も同じ</li>
+      <li><strong>複数の語は自動で AND になる</strong>: <code>vitamin c common cold</code> と入れると、<code>vitamin c AND common cold</code> として検索されます。</li>
+      <li>
+        <strong>同義語や MeSH を自動で足す</strong>: 入力した語を MeSH(<a href="#mesh">5節</a>)などの対応表と照らし合わせ、関連する語も加えて検索します(Automatic Term Mapping)。たとえば <code>gut microbiome</code> と入れると、MeSH の Gastrointestinal Microbiome も検索に含まれます。</li>
+      <li><strong>入力候補とスペルチェック</strong>: 入力中に候補が表示され、つづりを間違えると別のつづりが提案されます。</li>
+      <li>
+        <strong>フレーズは "" で囲む</strong>: <code>"kidney allograft"</code> のように囲むと、言い換えをせずに、その並びのまま検索します。ただし PubMed のフレーズ索引に無い語句だと引用符は無視され、結果の上に「Quoted phrase not found in phrase index」と表示されます。</li>
     </ul>
+    <p>結果は標準で1ページ10件、<strong>Best match</strong>(検索語との関連が高い順)に並びます。並び順は結果の上の Sort by で、表示形式と1ページの件数は Display options で変えられます。フレーズ検索や前方一致(<code>*</code>)の細かい規則は、<a href="/ja/guide/pubmed-advanced-search/#phrase">高度検索ガイドの「フレーズ検索と自動語幹展開」</a>にまとめています。</p>
 
     <h2 id="japanese">3. 日本語キーワードの扱い</h2>
     <p class="guide__callout">
-      ⚠️ <strong>重要</strong>: PubMed は論文タイトル・abstract を主に<strong>英語</strong>で保持しているため、
-      <em>日本語で検索するとヒットしない</em>ことが大半です。日本語のトピックを英訳して検索するのが基本。
-    </p>
-    <p>日本語で論文検索したい場合の選択肢:</p>
-    <ol>
-      <li><strong>英訳して PubMed</strong>: 「うつ病」→「depression」、「腸内フローラ」→「gut microbiome」</li>
-      <li><strong>J-STAGE</strong> (国立情報学研究所): 日本語論文に特化したデータベース</li>
-      <li><strong>Google Scholar</strong>: 日本語論文もインデックス、PubMed と併用が便利</li>
-      <li><strong>当サイトの 🔬 Lab</strong>: 日本語で PubMed 検索できる実験ツール</li>
-    </ol>
+      ⚠️ <strong>重要</strong>: 「うつ病」「腸内細菌」のように日本語の文字で検索すると、PubMed の結果は0件です(2026年12月5日に確認。画面には「No results were found.」と表示されます)。検索語は英語にするのが基本です。</p>
     <p>
-      当サイトの <a href="/ja/lab/">🔬 PubMed Lab</a> は、日本語キーワードを AI で英訳 → PubMed 検索する実験機能です。
-    </p>
+      PubMed は、出版社から英語のタイトルと抄録が提供されていれば、それを表示します。日本語で書かれた論文も収録されていて、検索式に <code>japanese[la]</code> を足すと、日本語の論文に絞れます。</p>
+    <p>英語の検索語の見つけ方:</p>
+    <ol>
+      <li><strong>辞書で英訳する</strong>: 「うつ病」→ depression、「腸内細菌叢」→ gut microbiota / gut microbiome。英語の言い方が複数あるときは OR でつなぎます(<a href="#operators">6節</a>)。</li>
+      <li><strong>MeSH Database で正式な用語を確かめる</strong>: 統制語彙の見出し語と、その同義語が分かります(<a href="#mesh">5節</a>)。</li>
+      <li>
+        <strong>良い論文から語を借りる</strong>: 狙いどおりの論文が1本見つかったら、抄録ページに出る MeSH terms や、抄録の言い回しを次の検索語にします。MeSH terms が表示されるのは、MEDLINE の索引付けが済んだ論文です。</li>
+      <li>
+        <strong>医中誌Web の「日本語によるPubMed検索」を使う</strong>: 日本語で入力すると、医中誌のシソーラスや翻訳 API で英訳して PubMed を検索する機能です。医中誌Web は有料のサービスです(<a href="#databases">11節</a>)。</li>
+      <li><strong>当サイトの <a href="/ja/lab/">🔬 PubMed Lab</a> を使う</strong>: 日本語で入力したテーマを AI が英語に直して、PubMed を検索する実験的なツールです。</li>
+    </ol>
 
     <h2 id="filters">4. フィルターを使いこなす</h2>
-    <p>検索結果画面の左サイドバーにフィルターが並びます。特によく使うもの:</p>
-    <table class="guide__table">
-      <thead>
-        <tr><th>フィルター</th><th>用途</th></tr>
-      </thead>
-      <tbody>
-        <tr><td><strong>Article Type</strong></td><td>Meta-Analysis / Systematic Review / RCT で絞る</td></tr>
-        <tr><td><strong>Publication Date</strong></td><td>「1 year」「5 years」「10 years」等で新しい研究に絞る</td></tr>
-        <tr><td><strong>Species: Humans</strong></td><td>動物実験を除外</td></tr>
-        <tr><td><strong>Language: English</strong></td><td>読める言語で絞る</td></tr>
-        <tr><td><strong>Ages / Sex</strong></td><td>子ども限定・成人限定等</td></tr>
-        <tr><td><strong>Free full text</strong></td><td>本文が無料で読める論文だけに絞る</td></tr>
-      </tbody>
-    </table>
+    <p>検索結果画面のサイドバーにフィルターが並びます。主なものは次のとおりです。</p>
+    <div class="guide__table-wrap">
+      <table class="guide__table">
+        <thead>
+          <tr><th>フィルター</th><th>選べる項目と用途</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Publication date</strong></td><td>1 year / 5 years / 10 years / Custom Range。新しい研究に絞る(電子版と印刷版の発行日の両方が対象)</td></tr>
+          <tr><td><strong>Text availability</strong></td><td>Abstract / Free full text / Full text。抄録がある論文、全文へのリンクがある論文に絞る(<a href="#fulltext">8節</a>)</td></tr>
+          <tr><td><strong>Article type</strong></td><td>Clinical Trial / Meta-Analysis / Randomized Controlled Trial / Review / Systematic Review など。「See all article type filters」で種類を追加できる</td></tr>
+          <tr><td><strong>Article Language</strong></td><td>English などの言語で絞る。「See all article language filters」で他の言語を追加できる</td></tr>
+          <tr><td><strong>Species</strong></td><td>Humans(ヒト)/ Other Animals(動物)</td></tr>
+          <tr><td><strong>Sex / Age</strong></td><td>性別、年齢層(例: Adult: 19+ years、Aged: 65+ years)。「See all age filters」で細かい年齢層を追加できる</td></tr>
+          <tr><td><strong>Other</strong></td><td>Exclude preprints(プレプリントを除く)、MEDLINE(MEDLINE に索引付けされた論文だけ)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Article Language から下の4つは、サイドバーの「Additional filters」の中にあります。</p>
+    <p class="guide__callout">
+      ⚠️ <strong>フィルターは次の検索にも残ります</strong>。オフにするか、ブラウザのデータを消すまで有効です。かかっている間は結果の上に緑色の「Filters applied」が出るので、テーマを変えて検索するときは確かめましょう。全部外すには、その表示の「Clear all」か、サイドバー下部の「Clear applied filters」を押します。</p>
+    <p>
+      Species・Sex・Age など Additional filters の多くは、MEDLINE の索引付けで付く MeSH を使って絞り込みます。そのため、索引付けがされていないプレプリントや、オンライン先行公開(Online Ahead of Print)の論文などは、内容が合っていても外れることがあります。</p>
 
     <h2 id="mesh">5. MeSH タームで精度を上げる</h2>
     <p>
-      MeSH (Medical Subject Headings) は米国国立医学図書館が論文に付与する<strong>統制語彙</strong>です。
-      同義語を網羅して検索できるため、<strong>キーワード検索より精度が高い</strong>のが特徴です。
-    </p>
-    <p>使い方: PubMed 検索窓の下の「MeSH Database」から MeSH タームを探し、そのまま検索に追加。</p>
+      MeSH(Medical Subject Headings)は、NLM が MEDLINE の論文の主題を表すために使っている<strong>統制語彙</strong>(シソーラス)です。著者がどんな言葉で書いていても、同じ主題の論文には同じ MeSH が付くので、言い回しの違いによる取りこぼしを減らせます。</p>
+    <ul>
+      <li>MeSH には同義語が登録されています。たとえば odontalgia と入れると、MeSH の Toothache も含めて検索されます。</li>
+      <li>MeSH は階層になっていて、MeSH の用語で検索すると、その下にあるより細かい用語も含めて検索されます。</li>
+    </ul>
+    <p>使い方: PubMed のトップページにある「Explore」欄の <strong>MeSH Database</strong> で用語を検索します。使いたい用語にチェックを入れて「Add to search builder」を押し、「Search PubMed」をクリックすると PubMed で検索できます。</p>
     <p>例:</p>
     <ul>
       <li>「gut microbiome」→ MeSH: <code>Gastrointestinal Microbiome[Mesh]</code></li>
       <li>「ADHD」→ MeSH: <code>Attention Deficit Disorder with Hyperactivity[Mesh]</code></li>
     </ul>
+    <p>ただし <code>[Mesh]</code> で絞ると、MeSH が付いた論文だけが対象になります。出たばかりの論文やプレプリントには MeSH が付いていないことがあるので、新しい研究も拾いたいときは <code>(Gastrointestinal Microbiome[Mesh] OR gut microbiome[tiab])</code> のように、キーワードと OR でつなぎます。</p>
 
     <h2 id="operators">6. 検索演算子 (AND / OR / NOT)</h2>
     <ul>
-      <li><code>AND</code>: 両方含む (デフォルト、スペース区切りと同じ)</li>
-      <li><code>OR</code>: どちらかを含む (例: <code>ADHD OR autism</code>)</li>
-      <li><code>NOT</code>: 除外 (例: <code>diabetes NOT type 1</code>)</li>
-      <li><code>[]</code>: フィールド指定 (例: <code>2020[dp]</code> = 2020 年発表)</li>
+      <li><code>AND</code>: すべての語を含む(語を並べただけでも AND になります)</li>
+      <li><code>OR</code>: どれかを含む(例: <code>ADHD OR autism</code>)。言い方が複数ある概念をまとめるのに使います</li>
+      <li><code>NOT</code>: 除外(例: <code>depression NOT postpartum</code>)。必要な論文まで落としやすいので、使うのは最小限にします</li>
     </ul>
-    <p>複雑な検索は <code>(A OR B) AND C</code> のように括弧で優先順を明示できます。</p>
+    <p>演算子は<strong>大文字</strong>で書きます。PubMed は検索式を左から右へ順に処理するので、ひとまとまりにしたい部分は括弧で囲みます(例: <code>(depression OR anxiety) AND exercise</code>)。発表年は <code>2020[dp]</code>、期間は <code>2020:2024[dp]</code> のように指定できます。演算子の組み立て方は<a href="/ja/guide/pubmed-advanced-search/#operators">高度検索ガイドの「Boolean 演算子の優先順位と括弧」</a>、フィールドタグの一覧は同じガイドの<a href="/ja/guide/pubmed-advanced-search/#fields">「フィールドタグ一覧」</a>を参照してください。</p>
 
     <h2 id="reviews">7. レビュー・メタ解析を選び分ける</h2>
     <p class="guide__callout">
-      💡 <strong>編集メモ</strong>: 単発の RCT より<strong>系統的レビュー / メタ解析</strong>の方が
-      エビデンスの信頼度が高いです。まずこれらを探すことを推奨。
-    </p>
+      💡 <strong>編集メモ</strong>: 同じ問いを扱った複数の研究をまとめた<strong>系統的レビュー</strong>や<strong>メタ解析</strong>から読むと、その分野で何が分かっているかを早くつかめます。ただし結論の確かさは、まとめられた個々の研究の質に左右されます。</p>
+    <p>サイドバーの <strong>Article type</strong> で <code>Systematic Review</code> や <code>Meta-Analysis</code> を選ぶか、検索式の最後に <code>AND systematic[sb]</code> を足します(例: <code>lyme disease AND systematic[sb]</code>)。Systematic Review フィルターは、論文種別(<code>systematic review[pt]</code>)に加えて独自の検索式も使います。論文種別だけで絞ると索引付けが済んでいない論文が漏れるので、フィルターのほうが取りこぼしが少なくなります。</p>
+    <p>メタ解析の結果の読み方(forest plot、異質性、出版バイアス)は、<a href="/ja/guide/meta-analysis-guide/">メタ解析ガイド</a>で解説しています。</p>
+
+    <h2 id="fulltext">8. 無料で全文を読む方法</h2>
     <p>
-      左サイドバーで <strong>Article Type</strong> → <code>Systematic Review</code> や <code>Meta-Analysis</code> を選ぶだけで、
-      該当論文のみに絞れます。または検索式に <code>systematic[sb]</code> を追加。
-    </p>
+      PubMed に入っているのは書誌情報と抄録で、論文の本文(全文)そのものは入っていません。抄録ページの <strong>Full Text Links</strong> から、出版社のサイトや PubMed Central(PMC)の全文に移れます。出版社のサイトでは有料のこともあります。無料で読む方法は次のとおりです。</p>
+    <ol>
+      <li>
+        <strong>Free full text フィルターで絞る</strong>: サイドバーの Text availability で「Free full text」を選ぶと、PMC、NCBI Bookshelf、出版社のサイトなど、Web 上で無料で読める論文に絞れます。検索式なら <code>free full text[sb]</code> を足します。</li>
+      <li>
+        <strong>PMC で読む</strong>: PMC は、NIH の NLM が運営する生物医学・生命科学の論文の無料の全文アーカイブで、1,000万件を超える全文記録があります。PMC に全文がある論文は、抄録ページの Full Text Links に「Free in PMC」のアイコンが出ます。PMC に全文がある論文だけに絞るなら <code>"pubmed pmc"[sb]</code> を足します。</li>
+      <li>
+        <strong>出版社のサイトで読む</strong>: 出版社によって、無料、登録すれば無料、有料のいずれかです。無料で読める場合は、アイコンにその旨が出ていることが多いです。</li>
+      <li>
+        <strong>大学・病院の図書館を使う</strong>: 抄録ページに所属先の図書館のアイコンが出ていれば、図書館経由で読めるか、取り寄せられる可能性があります。出ていない場合も、他の機関からの取り寄せ(相互貸借)を図書館員に相談できます。</li>
+    </ol>
+    <p>無料で読める論文にも著作権はあります。図表を転載したり配布したりする前に、その論文の提供元が示している利用条件を確かめましょう。</p>
 
-    <h2 id="save">8. 検索結果を保存 / 通知設定</h2>
+    <h2 id="save">9. 結果の保存と書き出し</h2>
+    <p class="guide__callout guide__callout--info">
+      ℹ️ 2026年12月5日に確認した時点で、PubMed の画面上部に「Clipboard、Search History などの一部の機能が一時的に使えない」という告知が出ています。下の機能が動かないときは、時間をおいて試してください。</p>
+    <p>結果一覧のチェックボックスで論文を選んでから、結果の上のボタンを使います。何も選ばずに押すと、「All results on this page」(表示中のページ)か「All results」(すべて)を選べます。</p>
+    <div class="guide__table-wrap">
+      <table class="guide__table">
+        <thead>
+          <tr><th>ボタン</th><th>できること</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Save</strong></td><td>ファイルに保存する。形式は Summary (text)・PubMed・PMID・Abstract (text)・CSV。「All results」は最大10,000件</td></tr>
+          <tr><td><strong>Email</strong></td><td>結果をメールで送る(My NCBI へのログインが必要。最大1,000件)</td></tr>
+          <tr><td><strong>Send to → Clipboard</strong></td><td>一時的な置き場。最大500件。ブラウザの cookie に保存され、8時間操作しないと消える</td></tr>
+          <tr><td><strong>Send to → Collections</strong></td><td>My NCBI に期限なしで保存する(ログインが必要)。一度に最大1,000件。コレクションの数に上限はなく、公開して共有もできる</td></tr>
+          <tr><td><strong>Send to → Citation manager</strong></td><td>文献管理ソフトに取り込める .nbib ファイルを作る(最大10,000件)。保存したファイルを文献管理ソフトで読み込む</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>論文1本の引用文が欲しいときは、抄録ページの <strong>Cite</strong> ボタンを使います。AMA・MLA・APA・NLM の4つの形式で引用文をコピーでき、.nbib ファイルもダウンロードできます。ただし大文字・小文字の使い分けなどは機械では完全に整えられないので、提出先の書式に合っているかは自分で確かめましょう。</p>
+    <p>論文や検索結果を指導教員や共同研究者に共有するときは、URL を使います。論文は抄録ページの右側にある <strong>Permalink</strong> の「Copy」で、検索結果はブラウザのアドレスバーの URL をそのままコピーすれば共有できます。</p>
+
+    <h2 id="alerts">10. 検索式の保存と新着メール通知</h2>
+    <p>同じテーマの新しい論文を追い続けたいときは、検索式を My NCBI に保存して、新着をメールで受け取れます。</p>
+    <ol>
+      <li>テーマの検索式で検索し、狙いどおりの論文が出ているかを確かめます。必要なら検索語を調整します。</li>
+      <li>検索窓の下の <strong>Create alert</strong> を押します。My NCBI へのログインが必要で、アカウントが無ければ無料で作るよう案内されます。</li>
+      <li>表示される画面で、保存する検索の名前と、新着をメールで受け取るかどうか、その頻度(Monthly / Weekly / Daily)を設定して保存します。</li>
+    </ol>
     <p>
-      NCBI アカウントでログイン後:
-    </p>
-    <ul>
-      <li><strong>Save</strong>: 個別論文をコレクションに保存</li>
-      <li><strong>Create alert</strong>: 検索式に新しい論文が追加されたらメール通知</li>
-    </ul>
-    <p>特定テーマを継続的にフォローしたい研究者・学生に有用。</p>
+      RSS リーダーを使っている人は、検索窓の下の <strong>Create RSS</strong> で、その検索の RSS フィードも作れます。アラートにする検索式は、ヒットが多すぎると届くメールを読み切れなくなります。検索語を具体的にして、件数を絞ってから保存しましょう。</p>
 
-    <h2 id="next">9. 論文を見つけた後の読み方</h2>
-    <p>タイトル + abstract で大枠を掴んだら、次のステップ:</p>
+    <h2 id="databases">11. 医中誌Web・J-STAGE・CiNii・Google Scholar との使い分け</h2>
+    <p>PubMed は英語の生物医学・生命科学の文献に強い一方、日本の文献を探すときや、分野をまたいで探すときは、他のデータベースも併用します。</p>
+    <div class="guide__table-wrap">
+      <table class="guide__table">
+        <thead>
+          <tr><th>データベース</th><th>運営</th><th>収録と特徴</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>PubMed</strong></td>
+            <td>米国国立医学図書館(NLM)の NCBI</td>
+            <td>生物医学・生命科学の文献4,000万件超。MeSH による主題検索や、論文種別・対象(ヒト/動物)のフィルターが使える。無料</td>
+          </tr>
+          <tr>
+            <td><strong><a href="https://www.jamas.or.jp/" rel="noopener" target="_blank">医中誌Web</a></strong></td>
+            <td>医学中央雑誌刊行会</td>
+            <td>日本国内で発行された医学・歯学・薬学・看護学・公衆衛生学などの文献。日本語による PubMed 検索の機能もある。有料(法人・機関版と、個人版の医中誌パーソナルWeb)</td>
+          </tr>
+          <tr>
+            <td><strong><a href="https://www.jstage.jst.go.jp/" rel="noopener" target="_blank">J-STAGE</a></strong></td>
+            <td>科学技術振興機構(JST)</td>
+            <td>日本の学協会などが発行するジャーナルや会議録を公開する電子ジャーナルのプラットフォーム。自然科学から人文・社会科学まで。公開記事の9割以上は無料で読める</td>
+          </tr>
+          <tr>
+            <td><strong><a href="https://cir.nii.ac.jp/" rel="noopener" target="_blank">CiNii Research</a></strong></td>
+            <td>国立情報学研究所(NII)</td>
+            <td>日本の論文に加えて、研究データや研究プロジェクト(KAKEN)も横断検索できる。大学図書館の本も探せる。旧 CiNii Articles へのアクセスは CiNii Research に転送される</td>
+          </tr>
+          <tr>
+            <td><strong><a href="https://scholar.google.com/" rel="noopener" target="_blank">Google Scholar</a></strong></td>
+            <td>Google</td>
+            <td>分野を問わず、論文・学位論文・書籍・抄録などを広く検索できる。ある論文を引用している論文(Cited by)をたどれる</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>使い分けの目安:</p>
     <ul>
-      <li>Full text へのリンクを確認 (PMC は無料、それ以外は有料の場合あり)</li>
-      <li>批判的に読む — 次の<a href="/ja/guide/paper-critique/">論文を批判的に読むチェックリスト</a>を参照</li>
-      <li>統計用語で迷ったら<a href="/ja/guide/glossary/">研究用語集</a>を参照</li>
+      <li><strong>英語の医学・生命科学の論文を、主題で漏れなく探す</strong> → PubMed</li>
+      <li><strong>国内の症例報告や、国内の学会の診療ガイドラインを日本語で探す</strong> → 医中誌Web(大学や病院が契約していれば利用できる。医中誌Web を使える公共図書館も公式サイトで案内されている)</li>
+      <li><strong>日本の学会誌の論文の本文を読む</strong> → J-STAGE</li>
+      <li><strong>日本の論文に加えて、本や研究プロジェクトもまとめて調べる</strong> → CiNii Research</li>
+      <li><strong>分野をまたいで広く探す、古い重要論文から新しい論文をたどる</strong> → Google Scholar</li>
     </ul>
+    <p>
+      Google Scholar と PubMed は並び順の考え方が違います。Google Scholar は、本文、掲載誌、著者に加えて、どれだけ多く、どれだけ最近引用されているかを重みづけして並べます。PubMed の Best match は、検索語がいくつ、どの項目に出てくるかと、発表の新しさで重みをつけたうえで、機械学習で並べ直します。また、Google Scholar が1つの検索で表示できるのは1,000件まで、PubMed は10,000件までです。論文種別や対象で厳密に絞りたいときは PubMed、分野横断で探したり、引用関係をたどったりしたいときは Google Scholar、と使い分けると効率的です。</p>
 
-    <p class="guide__updated">最終更新: 2026-09-22</p>
+    <h2 id="troubleshooting">12. よくある失敗と対処</h2>
+    <p>検索式の書き方の失敗(小文字の and、括弧の省略など)は、<a href="/ja/guide/pubmed-advanced-search/#pitfalls">高度検索ガイドの「よくある失敗パターン」</a>にまとめています。ここでは画面の操作や設定でつまずきやすい点を挙げます。</p>
+    <div class="guide__table-wrap">
+      <table class="guide__table">
+        <thead>
+          <tr><th>困ったこと</th><th>原因と対処</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>日本語で検索したら0件だった</td>
+            <td>PubMed では、日本語の文字で検索しても見つかりません。英語の検索語にします(<a href="#japanese">3節</a>)。</td>
+          </tr>
+          <tr>
+            <td>前と同じ語で検索したのに件数が少ない</td>
+            <td>前回のフィルターが残っている可能性があります。結果の上の緑色の「Filters applied」を確かめ、「Clear all」で外します。</td>
+          </tr>
+          <tr>
+            <td>新しい論文を探したいのに古い論文が上に来る</td>
+            <td>標準の並び順は Best match(関連の高い順)です。Sort by で Publication date(発行日の新しい順)か Most recent(PubMed に登録された日の新しい順)に変えます。変えた並び順は、cookie を消すまで次の検索にも引き継がれます。</td>
+          </tr>
+          <tr>
+            <td>ヒットが多すぎて読み切れない</td>
+            <td>一般的な語を具体的な語に変える(例: back pain → low back pain)、語を足す、フィルターで絞る、のいずれかを試します。系統的レビューから読むのも手です(<a href="#reviews">7節</a>)。</td>
+          </tr>
+          <tr>
+            <td>ヒットが少なすぎる</td>
+            <td>余計な語を外す、別の言い方を試す、のほか、狙いどおりの論文の抄録ページにある Similar articles(似た論文の一覧)を見ます。</td>
+          </tr>
+          <tr>
+            <td>結果が1万件を超えて最後まで見られない</td>
+            <td>PubMed が表示できるのは10,000件までです。並び順を逆にする、発行年で区切る、検索を絞る、のいずれかで対応します。</td>
+          </tr>
+          <tr>
+            <td>Humans などのフィルターをかけたら、新しい論文が消えた</td>
+            <td>これらのフィルターは MeSH の索引付けに頼るため、索引付け前の論文は外れます。最新の論文も確かめたいときは、フィルターを外した結果も見ます(<a href="#filters">4節</a>)。</td>
+          </tr>
+          <tr>
+            <td>引用符で囲んだのに思った結果にならない</td>
+            <td>フレーズ索引に無い語句は、引用符が無視されます。語を隣り合わせで探したいときは、<code>"cognitive impairment in multiple sclerosis"[tiab:~0]</code> のような近接検索を使います。</td>
+          </tr>
+          <tr>
+            <td>全文が有料で読めない</td>
+            <td>Free full text フィルター、PMC、所属先の図書館を試します(<a href="#fulltext">8節</a>)。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="next">13. 論文を見つけた後の読み方</h2>
+    <p>タイトルと抄録で大枠をつかんだら、次のステップに進みます。</p>
+    <ul>
+      <li>研究デザイン(RCT、コホート研究など)や統計の用語で迷ったら → <a href="/ja/guide/glossary/">研究用語集</a></li>
+      <li>相関と因果の違い、撤回論文への注意など、読むときの考え方 → <a href="/ja/guide/how-to-read-research/">論文の読み方ガイド</a></li>
+      <li>鵜呑みにしないための確認項目 → <a href="/ja/guide/paper-critique/">論文を批判的に読むチェックリスト</a></li>
+      <li>p 値だけでなく効果の大きさを見る → <a href="/ja/guide/effect-size-guide/">効果量ガイド</a>と<a href="/ja/guide/effect-size-calculator/">効果量計算機</a></li>
+      <li>英語の抄録を自分の AI(ChatGPT・Claude・Gemini)で整理したい → <a href="/ja/lab/toolkit/">論文と壁打ちするためのプロンプト</a></li>
+    </ul>
+    <p class="guide__callout guide__callout--info">
+      🔍 <strong>次に読む</strong>: 検索をもう一段精密にしたくなったら、<a href="/ja/guide/pubmed-advanced-search/">PubMed 高度検索 — 演算子・フィールドタグ完全攻略</a>へ。日本語で手早く論文を探したいときは <a href="/ja/lab/">🔬 PubMed Lab</a>、その他のガイドは<a href="/ja/guide/">ガイド一覧</a>にあります。</p>
+
+    <p class="guide__sources">
+      PubMed の機能と画面の名前は、NLM の <a href="https://pubmed.ncbi.nlm.nih.gov/help/" rel="noopener" target="_blank">PubMed User Guide</a>(2026年9月30日更新版)、<a href="https://pubmed.ncbi.nlm.nih.gov/about/" rel="noopener" target="_blank">About PubMed</a>、<a href="https://pmc.ncbi.nlm.nih.gov/about/intro/" rel="noopener" target="_blank">About PMC</a>、PubMed の画面で確認しました(2026年12月5日)。他のデータベースは各公式サイトの説明によります。画面や機能は変わることがあります。</p>
+
+    <p class="guide__updated">最終更新: 2026-12-05</p>
   </article>
 
   <style>
@@ -142,11 +292,14 @@ export const prerender = true;
     .guide__toc a { color: var(--link); }
     .guide h2 { font-size: 1.3rem; color: var(--navy); margin: 36px 0 14px; padding-left: 12px; border-left: 5px solid var(--navy); scroll-margin-top: 16px; }
     .guide p, .guide ul, .guide ol { line-height: 1.85; }
-    .guide code { background: #f0f4fa; padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em; }
+    .guide code { background: #f0f4fa; padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em; overflow-wrap: anywhere; }
     .guide__callout { background: #fff8e1; border-left: 4px solid #f0b429; padding: 12px 16px; border-radius: 6px; margin: 20px 0; }
-    .guide__table { width: 100%; border-collapse: collapse; margin: 12px 0; }
-    .guide__table th, .guide__table td { border: 1px solid #d5dceb; padding: 8px 12px; text-align: left; }
-    .guide__table th { background: #f0f4fa; color: var(--navy); }
+    .guide__callout--info { background: #eef4fb; border-left-color: var(--navy); }
+    .guide__table-wrap { overflow-x: auto; margin: 12px 0; }
+    .guide__table { width: 100%; border-collapse: collapse; margin: 0; }
+    .guide__table th, .guide__table td { border: 1px solid #d5dceb; padding: 8px 12px; text-align: left; vertical-align: top; line-height: 1.7; }
+    .guide__table th { background: #f0f4fa; color: var(--navy); white-space: nowrap; }
+    .guide__sources { color: var(--muted); font-size: 0.85rem; line-height: 1.7; margin-top: 32px; }
     .guide__updated { color: var(--muted); font-size: 0.8rem; text-align: center; margin-top: 36px; }
   </style>
 </BaseLayout>
